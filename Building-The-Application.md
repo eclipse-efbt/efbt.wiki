@@ -29,6 +29,8 @@ On the top left corner choose advanced mode and choose to keep the installer in 
 A link should appear on your desktop if you are using windows.
 Click on <User Products>. Click on + in the top right, and then choose ‘browse file system’ to choose the following file from the ZIP that you downloaded and extracted from GitHub “efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup”
 
+Note that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
+
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/2eclipsesetup.png)
  
 
@@ -37,12 +39,17 @@ You should then see freebirdtools Profile added. Choose product version ‘lates
 ![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/3eclipsesetup2.png)
  
 
-Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDTools.setup . Select this project by pressing the checkbox as follows:
+Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
+
+Note that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
+
+Select this project by pressing the checkbox as follows:
 
 ![setup3](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/4eclipsesetup3.png)
  
 
 Click Next.
+
 Choose a local installation directory, and click on “look at all variables”.
  for the freebirdtools Github repository field click the dropdown and choose “HTTP readonly /anonymous” as follows:
 
