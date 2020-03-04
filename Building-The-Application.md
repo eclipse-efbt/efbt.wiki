@@ -133,29 +133,50 @@ Select the efbt repo and click add:
 
  
 Click on open perspective and choose modelling.
+
+![modelling](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/modelling_perspective.PNG)
  
 Then in the model explorer right click and choose import->git->Projects from Git.
+![projects_from_git](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/8projectsfromgit.png)
  
-Then choose “ existing local repository” , click next
+Then choose “ existing local repository” , click next.
+
 Choose efbt, then click next.
-“import existing eclipse projects” checkbox should be clicked
-Highlighted should be “Working tree”, click next
+
+“import existing eclipse projects” checkbox should be clicked.
+
+Highlighted should be “Working tree”, click next.
+
 Choose deselect all.
+
 Select org.eclipse.efbt.model.design  , org.eclipse.efbt.scala_output,   , org.eclipse.efbt.regmodules.example
- 
-Click finish
+ ![project_selection](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/9projectselection.png)
+
+Click finish.
+
 Select org.eclipse.efbt.regmodules.example\extra\example_release.transformation
+
+![release](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/91releaseselection.png)
  
 Can you see an arrow next to it?
-If not it may be that the model nature is not yet applied.
-If you find this is the case then you can remove and reapply the modelling nature by right clicking on the org.eclipse.efbt.regmodules.example project and choosing configure->remove Modelling Project nature. Then right clicking on the project  again and choosing “configure->convert to modelling project”
-Click the arrow and then Right Click on release4.
-Choose “new representation” and then “Platform Call” or “Other”, whichever appears.
-If given a choice choose VersionedComponent Set and choose from the one with the folder and sunshine icon, not just the sunshine, and click finish after you chose.
-Click OK
-It should appear, if not try right click and “new representation” again
-You should see one of many visual representations from FreeBIRDTools:
- 
 
-A further video describes how to create and use the representations. 
+If not it may be that the model nature is not yet applied.
+
+If you find this is the case then you can remove and reapply the modelling nature by right clicking on the org.eclipse.efbt.regmodules.example project and choosing configure->remove Modelling Project nature. 
+
+Then right clicking on the project  again and choosing “configure->convert to modelling project”
+Click the arrow and then Right Click on release4.
+
+Choose “new representation” and then “Platform Call” or “Other”, whichever appears.
+
+If given a choice choose VersionedComponent Set and choose from the one with the folder and sunshine icon, not just the sunshine, and click finish after you chose.
+
+Click OK.
+
+It should appear, if not try right click and “new representation” again.
+
+You should see one of many visual representations from Eclipse Free BIRD Tools:
+ 
+![show diagram](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/92showdiagram.png)
+A further document will describe how to create and use the representations. 
 
