@@ -102,7 +102,7 @@ So after you should see :
 
 The project called org.eclipse.efbt.parser.vtl  is dependant upon a jar file called antlr-runtime-4.7.2.jar you can get this from the Antlr website https://www.antlr.org/ via the downloads link https://www.antlr.org/download/index.html . Follow the same procedure above to add that external jar to the build path, this time start by right clicking on the  org.eclipse.efbt.parser.vtl  project.
 
-Run the application
+## Run the application
 from top menu choose Run -> run configurations
 Double click on Eclipse Application
 Change the name to FreeBIRDTools
