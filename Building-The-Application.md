@@ -3,10 +3,10 @@
 This document describes the steps to build and run the Eclipse Free BIRD Tools (efbt) project.
 It is split into 4 steps, some of these are automated, some are manual but are planned for automation in the future.
 
-1.)	Set up the development environment.
-2.)	Create the Java files from the XSD Model files.
-3.)	Ensure the build path is correct.
-4.)	Run the application.
+1. Set up the development environment.
+2. Create the Java files from the XSD Model files.
+3. Ensure the build path is correct.
+4. Run the application.
 
 If you have any problems with these setup steps feel free to ask for help by emailing  info@birdsoftwaresolutions.com
 Requirements 
@@ -16,7 +16,8 @@ You will require admin privileges to install software on your machine and you wi
 ## Set up the development environment
 
 We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go to https://github.com/eclipse/efbt in a web browser, choose the develop branch, and click on ‘clone or download’ and choose download as ZIP.
- 
+
+ ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/downloadZIP.PNG)
 
 Extract this zip file to some location.
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
