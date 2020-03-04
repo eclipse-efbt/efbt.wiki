@@ -174,7 +174,7 @@ If you find this is the case then you can remove and reapply the modelling natur
 Then right clicking on the project  again and choosing “configure->convert to modelling project”
 Click the arrow next to example_release.transformation and then Right Click on example_release.
 
-Choose “new representation” and then “Platform Call” or “Other”, whichever appears.
+Choose “new representation” and then “new VersionedComponent Set” or “Other”, whichever appears.
 
 If given a choice choose VersionedComponent Set and choose from the one with the folder and sunshine icon, not just the sunshine, and click finish after you chose.
 
