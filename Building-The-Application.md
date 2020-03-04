@@ -84,7 +84,7 @@ You might see an error dialog stating “Could not create content describer for 
 This completes the build of the generated java code.
 
 ## Ensure build path is correct
-As we do not yet have an automated Maven build, for now we need to download 3 dependant jar files and add them to the build path Manually.
+As we do not yet have an automated Maven build, for now we need to download 2 dependant jar files and add them to the build path Manually.
 
 The org.eclipse.efbt.importer.birdaccessdb package needs a jar file called jackcess-3.0.1 to compile.
 
