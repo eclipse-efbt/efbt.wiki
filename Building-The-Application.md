@@ -172,7 +172,7 @@ If not it may be that the model nature is not yet applied.
 If you find this is the case then you can remove and reapply the modelling nature by right clicking on the org.eclipse.efbt.regmodules.example project and choosing configure->remove Modelling Project nature. 
 
 Then right clicking on the project  again and choosing “configure->convert to modelling project”
-Click the arrow and then Right Click on release4.
+Click the arrow next to example_release.transformation and then Right Click on example_release.
 
 Choose “new representation” and then “Platform Call” or “Other”, whichever appears.
 
