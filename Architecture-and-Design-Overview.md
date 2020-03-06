@@ -80,9 +80,8 @@ We don’t use very complex features of this framework, the most important thing
 ## What is a model
 A model is an abstract description of something. It can be expressed in UML Class Diagrams, so for example we have from the Eclipse Free BIRD Tools diagrams the core model, 
 
-IMAGE TO BE ADDED SHORTLY
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/uml_pic.jpg)
 
- 
 which says, amongst other things , that a VARIABLE is associated with one  domain, and that a MEMBER is associated with one DOMAIN. This particular model is representative of  the SMCubes Information model used in BIRD and described at https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/smcube/html/index.en.html. Note that the Classes in the model have associations with other classes and that classes have attributes. Classes could have methods/functions /operations associated with them, but we never add these in Free BIRD Tools because we don’t want to mix behaviour into our model.
 
 ## What is an Ecore Model
