@@ -1,4 +1,4 @@
-# A process focussed description of what happens to run a VTL program on Input data
+# A process-focussed description of what happens to run a VTL program on Input data
 
 Here is an overview of the processing required to run a VTL program on Input data, below we will go into more detail about each stage.
 
