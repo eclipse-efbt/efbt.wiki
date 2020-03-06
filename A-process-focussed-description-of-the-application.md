@@ -1,6 +1,6 @@
-# A process-focussed description of what happens to run a VTL program on Input data
+# A process-focussed description of what happens to run a VTL program with input data
 
-Here is an overview of the processing required to run a VTL program on Input data, below we will go into more detail about each stage.
+Here is an overview of the processing required to run a VTL program on input data, below we will go into more detail about each stage.
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/process_focus.PNG)
 
