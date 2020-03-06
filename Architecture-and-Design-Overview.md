@@ -47,14 +47,25 @@ We plan to expose the controller as a webservice also so that the behaviour is n
 The main activities of the controller are currently to:
 
 1)	Create an Attribute Lineage Model from the Bird Artefacts (like the VTL transformations, and mappings)
+
 2)	Run the code generator which reads the Attribute Lineage Model and some Input data (like loans and counterparties) and produces a program in an executable language (Currently Scala) 
+
 a)	The code generator uses and Xtend Template, which is in the org.eclipse.efbt.generator.scala project, org.eclipse.efbt.generator.scala.templates.JavaBeanTemplet.xtend
+
 b)	Note that the input data, like a specific  5% loan and a AAA counterparty, is used to generate code also, so we actually create a Scala class which represents that input data. This is fine for test data which may include 10 transactions, but does not scale well to millions of positions in a production environment. Issue 22 “Load Input Data from an External Source”( https://github.com/eclipse/efbt/issues/22 ) addresses this to move to a way of getting data from an external source, perhaps from a relational database or more common input format.
+
 3)	Run the generated code , which creates a data lineage model with the results and all the data lineage information about the results.
 
 ## Direct View and  Manipulation of the Model : View+Controller
-As we are using the Eclipse Modelling Framework, We can directly manipulate the model with the Eclipse UI for Model editing. This can be useful if we want to know and amend our model precisely, but provides a very low level technical  view of our model as opposed to neat abstractions according to a particular view point, and opposed to  changing the model as per a particular controlled use case. 
-The implementation of the direct manipulation is quite tightly coupled to the Eclipse RCP platform. It uses a set of code generated form the Ecore models and stored in a package know as EMF.Edit. There are many examples of getting the equivalent to work in a web framework, such as JSON forms and a number of initiatives in EMF.cloud project and EMF Rest. These can be looked at if this behaviour is required, however it is better if it is just not used. Currently the “Direct View and Manipulation” approach  is used for providing example data on which to run VTL programs (like a specific  5% loan and a AAA counterparty), however this functionality is planned to be removed as part of Issue 22 “Load Input Data from an External Source”( https://github.com/eclipse/efbt/issues/22 ) .Since we want Eclipse Free BIRD Tools to easily integrate with web front ends we are ensuring that this direct manipulation of the model is not required to run the functionality of the application.
+As we are using the Eclipse Modelling Framework, We can directly manipulate the model with the Eclipse UI for Model editing. 
+
+This can be useful if we want to know and amend our model precisely, but provides a very low level technical  view of our model as opposed to neat abstractions according to a particular view point, and opposed to  changing the model as per a particular controlled use case. 
+
+The implementation of the direct manipulation is quite tightly coupled to the Eclipse RCP platform. It uses a set of code generated form the Ecore models and stored in a package know as EMF.Edit. There are many examples of getting the equivalent to work in a web framework, such as JSON forms and a number of initiatives in EMF.cloud project and EMF Rest. 
+
+These can be looked at if this behaviour is required, however it is better if it is just not used. Currently the “Direct View and Manipulation” approach  is used for providing example data on which to run VTL programs (like a specific  5% loan and a AAA counterparty), however this functionality is planned to be removed as part of Issue 22 “Load Input Data from an External Source”( https://github.com/eclipse/efbt/issues/22 ) .
+
+Since we want Eclipse Free BIRD Tools to easily integrate with web front ends we are ensuring that this direct manipulation of the model is not required to run the functionality of the application.
 
 An example of Direct manipulation of an attribute of a model instance (value = 5000)  is shown here, It uses the concept of property editing which is quite common in many applications:
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/direct_manipulation.PNG)
