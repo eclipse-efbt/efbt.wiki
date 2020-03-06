@@ -43,8 +43,6 @@ Since we are following a computational model with a completely functional style,
 Code location: org.eclipse.efbt.scala_output
 
 
-The Lineage Models + Models of Computation.
-
 
 
 
