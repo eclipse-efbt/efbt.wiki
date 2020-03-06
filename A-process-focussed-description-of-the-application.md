@@ -8,7 +8,8 @@ Here is an overview of the processing required to run a VTL program on Input dat
 Import information from BIRD Access DB regarding Transformations, Mappings, Cubes, Domains, Members, Variables etc. into the model, stores them as XML.
 
 Code location : org.eclipse.efbt.importer.birdaccessdb + org.eclipse.efbt.importer
-VTL Parser + Lineage Model Creator
+
+## VTL Parser + Lineage Model Creator
 
 The VTL Parser is an Antlr (https://www.antlr.org/) based Parer which allows us to access the Abstract Syntax Tree (AST) of Transformations written in VTL. 
 
