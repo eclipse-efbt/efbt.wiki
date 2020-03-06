@@ -2,7 +2,9 @@
 At a high level we can say that  the Eclipse Free BIRD Tools follows the Model View Controller Architecture. https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
 
 •  The model is responsible for managing the data of the application. It receives user input from the controller. 
+
 •  The view means presentation of the model in a particular format. 
+
 •  The controller responds to the user input and performs interactions on the data model objects.
 
 We can visualize the architecture like this:
