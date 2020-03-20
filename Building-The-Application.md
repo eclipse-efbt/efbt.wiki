@@ -41,7 +41,7 @@ You should then see freebirdtools Profile added. Choose product version ‘lates
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
 
-Note that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
+**Note **that if you had an older version of the profile file, you would need to delete the reference to it here first, then add the more recent one.
 
 Select this project by pressing the checkbox as follows:
 
