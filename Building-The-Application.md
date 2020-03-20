@@ -29,7 +29,7 @@ On the top left corner choose advanced mode and choose to keep the installer in 
 A link should appear on your desktop if you are using windows.
 Click on <User Products>. Click on + in the top right, and then choose ‘browse file system’ to choose the following file from the ZIP that you downloaded and extracted from GitHub “efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup”
 
-Note that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
+**Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/2eclipsesetup.png)
  
