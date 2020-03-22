@@ -147,12 +147,12 @@ Again, right click and choose new->Column Function and click OK
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_AggregateFunction.PNG)
 
-this shows us a representation of the Aggregate Function used to calculate that column from the multiple Source Rows that is associated with it.
+this shows us a representation of the Aggregate Function used to calculate that column from the multiple source rows that is associated with it.
 
 ## Understanding the Arrows in the Attribute Lineage Model Visualisation
 The grey arrows in the diagram show how cubes are related. To be precise we should say that a “Cube Transformation Logic” has sources which are either other “Cube Transformation Logics” or BaseRowStructures.
 
-The red arrows show the source of Column functions, the source is either columns in base Row structures or other column functions. In the case where the source of Columnfunction A is another other column function (say ColumnFunction B) we note that it is always the case that column function B will be  associated with a “Cube Transformation Logic” which is the source of the “Cube Transformation Logic” associated with ColumnfunctionB. Put more loosely the red arrows always point to columns from source cubes. 
+The red arrows show the source of Column functions, the source is either columns in "base row structures" or other column functions. In the case where the source of Columnfunction A is another other column function (say ColumnFunction B) we note that it is always the case that column function B will be  associated with a “Cube Transformation Logic” which is the source of the “Cube Transformation Logic” associated with ColumnFunction A. Put more loosely the red arrows always point to columns from source cubes. 
 
 The yellow dashed arrows show the column or column functions upon which the RowCreationApproach depends upon, so for example columns that are grouped by or filtered by.
 
