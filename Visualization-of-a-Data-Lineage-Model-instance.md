@@ -61,7 +61,7 @@ If you click on a white part of the diagram you should see the layer checkbox wh
 
  This shows that, as we alluded to in the “Visualization of an Attribute Lineage Model instance” section of the wiki, that each row is aware of what the source rows are from which it calculates its column data. 
 
-Above each set of columns you will see a star shape representing the whole row, if you hover over this you will see a tooltip which shows the rowID, this rowID will be the same as the input data from supplied Input Data and will be generated for the non-input data.
+Above each set of columns you will see a star shape representing the whole row, if you hover over this you will see a tooltip which shows the rowID, this rowID will be the same as the input data for supplied Input Data and will be generated for the non-input data.
 
 Note that the combination of this star shape and the cell values makes up a row, so that we can see the row lineage a bit more easily.
 
