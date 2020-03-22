@@ -71,7 +71,7 @@ So in this example we can see the source rows of a row from the aggregateLoansAn
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_RowLineage.PNG)
 
-In some cases it’s a bit hard to see the row lineage due to overlapping lines, the solution to this would be to move single dataset in the visualization slightly . However there is currently a bug in the visualization framework used (Sirius) which is documented at https://bugs.eclipse.org/bugs/show_bug.cgi?id=543946 . This bug means that moving dataset visualisation will make some lines invisible.
+In some cases it’s a bit hard to see the row lineage due to overlapping lines, the solution to this would be to move a single dataset in the visualization slightly . However there is currently a bug in the visualization framework used (Sirius) which is documented at https://bugs.eclipse.org/bugs/show_bug.cgi?id=543946 . This bug means that moving a dataset visualisation will make some lines invisible.
 
 The grey arrows are showing which are the source datasets of a dataset.
 The Orange ‘row lineage’ arrows show the source rows of a row, the source row is either a row in an input layer dataset or a derived dataset.
@@ -107,6 +107,8 @@ The long cell identifier is showing the dataset, then a colon, then the row iden
 The row identifiers for derived data sets are usually strange looking hexadecimal numbers as the are generated to be unique in a dataset.
 
 Although this visualization can be improved, the actual concepts involved are exactly the same as a spreadsheets with tables of formula, which have as source cells either other cells with values, or other cells which have formula of other cells.
+
+Note that for large input data sets of millions of trades this visualization technique will not be practical. Hovever it is quite possible to put another visualization on top of the same model, for example drilling down into source rows or cells just one step at a time to keep the screen tidy.
 
 
 
