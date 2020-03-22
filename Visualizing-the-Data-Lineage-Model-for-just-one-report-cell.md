@@ -8,7 +8,7 @@ We described  in the wiki article called “Visualizing of a Data Lineage Model 
 
 We show here briefly that we can use the smaller Attribute Lineage Model described in the wiki article “Visualizing the Attribute Lineage Model Instance for just one Report Cell”  and link this to a smaller subset of input data (which just has the input cubes and columns that we need for the smaller input layer requirements) and so have  leaner data lineage model which does not include the data or calculations which are not required for the report cell that we are interested in.
 
- Particularly it is very useful to know the smallsubset of cubes and columns that are required in the input layer when we are focussed on just one report cell (or a small group of report cells)
+ Particularly it is very useful to know the small subset of cubes and columns that are required in the input layer when we are focussed on just one report cell (or a small group of report cells)
 
 We note that if we are interested degugging , writing tests for, or doing system interfacing for just one report cell (or a small set of report cells) then  being able to deal with a much smaller set of cubes, columns, and calculations  can make us much more focussed on our taks without the distraction of calculations/columns, and cubes which are not needed for that task.
 
