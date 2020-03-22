@@ -56,5 +56,5 @@ It should look like this
 
 Note that in this case the only things not greyed out are the items which have red OR YELLOW  lineage lines from the report cell TotalJPMktValue, recursively .
 
-Note that the second Attribute Lineage Model is the platform call results is empty. This is because ALM_JPY_Mkt_Value is an EXACT  subset of ALM1. If there were some elements that where in ALM_JPY_Mkt_Value but not in ALM1 then they would be shown in this second Attribute Lineage model.
+Note that the second Attribute Lineage Model in the platform call results is empty. This is because ALM_JPY_Mkt_Value is an EXACT  subset of ALM1. If there were some elements that where in ALM_JPY_Mkt_Value but not in ALM1 then they would be shown in this second Attribute Lineage model.
 
