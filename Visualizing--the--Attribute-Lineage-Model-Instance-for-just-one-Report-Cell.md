@@ -16,26 +16,26 @@ If you are creating the environment from scratch, and have previously created on
 
 In the application that you run (this should be the newly started eclipse window) ,  go to the file which contains the model instance related to the platform call, this is called getAttributeLineageForJustOneCell.platform_call. This file represents an instance of a PlatformCall model, and the result of that call which is an instance of an AttributeLineageModel
 
-[CC_ALMOC_File]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/CC_ALMOC_File.PNG)
 
 Since we have enabled a modelling nature for the org.eclipse.efbt.regmodules.example project we can drill down a bit into the model instance as a tree structure under the file, and look at the properties of model instance elements in the bottom right properties panel. 
 
 So let’s drilldown a bit further to look at the Get Attribute Lineage Model Platform Call.
 
-[CC_Platform_call]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/CC_PlatformCall.PNG)
 
 We can see that the platform call is creating an attribute lineage model for the example_release which we looked at before when we first run the application, and specifying a single report cell called totalJPYMktValue 
 This platform call has already been run, and the results is stored beneath it as Attribute Lineage Model ALM_JPY_MktValue
 
 so drilldown one step further
 
-[CC_ALM_Node]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/CC_ALM_Node.PNG)
 
 Right click on “Attribute Lineage Model ALM_JPY_Mkt_Vale” and choose new representation -> new Attribute Lineage Model, then click OK.
 
 You should see a visualization of the Attribute Lineage Model like this:
 
-[CC_ALM_Vis]	
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/CC_ALM_Vis.PNG)	
 
 Make sure you turn on the visual layers for col2col an cube2col, by clicking in a white area of the diagram and ensuring that the layers are chosen by clicking on the layers checkbox circled in the pic above.
 
