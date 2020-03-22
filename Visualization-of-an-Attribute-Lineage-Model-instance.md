@@ -18,23 +18,23 @@ AttributeLineageModels are always created from other artefacts using a platform 
 
 In the application that you run (this should be the newly started eclipse window) ,  go to the file which contains the model instance related to the platform call, this is called getAttributeLineage1.platform_call. This file represents an instance of a PlatformCall model, and the result of that call which is an instance of an AttributeLineageModel
 
-[AA_ALM]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_ALM.PNG)
 
 Since we have enabled a modelling nature for the org.eclipse.efbt.regmodules.example project we can drill down a bit into the model instance as a tree structure under the file, and look at the properties of model instance elements in the bottom right properties panel. So lets drilldown a bit further to look at the Get Attribute Lineage Model Platform Call.
 
-[AA_Platform_call]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_PlatformCall.PNG)
 
 We can see that the platform call is creating an attribute lineage model for the example_release which we looked at before when we first run the application.
 
 This platform call has already been run, and the results is stored beneath it as Attribute Lineage Model ALM1 so drilldown one step further
 
-[AA_ALM_Node]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_ALM_Node.PNG)
 
 Right click on “Attribute Lineage Model ALM1” an choose new representation -> new Attribute Lineage Model, then click OK
 
 You should see a visualization of the Attribute Lineage Model like this:
 
-[AA_ALM_Vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_ALM_Vis.PNG)
 
 Make sure you turn on the visual layers for col2col an cube2col, by clicking in a white area of the diagram and ensuring that the layers are chosen by clicking on the layers checkbox circled in the pic above.
 
@@ -44,14 +44,13 @@ Note that all visualizations are showing a part of the model from a particular p
 The complete model can be navigated in the left panel by users who are familiar with the entire model, but this should never be necessary, we focus on a neat visual experience just showing the parts of the model that we need according to what point of view we are interested in for a task. We allow the user to navigate between different visualizations to get deeper insight into parts of the model.
 
 Note that clicking the 2-way arrow at the top right will check whatever element is clicked on in the visualization ,and highlight this element the left panel which contains the full model. We don’t recommend this particularly, but it can be useful for developers of visualizations.
-
-[AA_2Way_arrow]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_2Way_arrow.PNG)
 
 ## Understanding the Attribute Lineage Model
 
 For each cube that we saw on the example_release :
 
-[AA_Example_release]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_example_release.PNG)
 
 The Attribute Lineage Model visualization has  a red “Cube Transformation Logic” for the each Transformation in red, and a yellow “BaseRowStructure” for the input layer cubes in yellow, and a green “Cube Transformation Logic” for each report cell in green.
 
@@ -75,24 +74,25 @@ For users familiar with SQL this approach is VERY similar to stating that the �
 To visualize the “Row Creation Approach” that is associated with a “Cube Transformation Logic”  we right click on the top part of a  “Cube Transformation Logic”  (not an individual ColumnFunction) and pick “New->Row Creation Approachs” . 
 first try this with aggregate loans
 
-[AA_AggregateLoans]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_AgregateLoans.PNG)
 
 You should see a new tab opened
 
-[AA_GroupbyApproach]
+![](https://github.com/eclipse/efbt/tree/develop/org.eclipse.efbt.doc/images)
 
 This shows in the red box that the type of Row Creation Approach is a GroupByRowCreation approach. And shows that the field that it will group by is ECB2_ENTITY_LEI on the dataset of the source cube (which is loans). Not that ECB2_ENTITY_LEI is the code ID of the variable with name  Entity LEI .
 
 Let’s try the same for the aggregateLoansAndCounterparties  “Cube Transformation Logic”  which has a Join  Row Creation Approach  
 
-[AA_Join1]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_Join1.PNG)
 
 We should see:
 
-[AA_JoinApproach]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_JoinApproach.PNG)
 
 Which shows it is a join approach, we can then right click on the “Where Function” circle and choose “new Where Clause function “ to visualize what the join condition is for joining rows of the source datasets at the time of execution.
-[AA_WhereFunction]
+
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_WhereFunction.PNG)
 
 In red we see some text which describes the function, and we also see a visualization of the tree of the function.
 Let us look at how report cells are calculated. 
@@ -115,37 +115,37 @@ At the time of execution we will create one row for the cube, which is created b
 
 Lets look at the visualization of the RowCreationApproach for the report cell. Right click on the top of the “Cube Transformation Logic”  for NotionalOfUS_AAA
 
-[AA_TrippleAReportCell]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_TrippleAReportCell.PNG)
 
 As before right click and choose new-> RowCreationApproachs, and click ok,
 You should see this:
 
-[AA_Filter_andGroupBy]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_Filter_andGroupBy.PNG)
 
 Which shows that we are group by Country-Of-Residence (note we are showing the name and not ID here). Right click on the grey FilterFunction circle and choose new->filter function and click OK. This will show:
 
-[AA_FilterFunction1]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_FilterFunction1.PNG)
 
 This shows that we are first filtering by Country = US. Note that by applying a traditional SQL ‘group by  country’, to a set where there is ONLY one country (because we filtered the set where country = US) this will always lead to one row. Remember that we are summing the numeric measure (trippleA_notionalAmount) for all these rows to produce that numeric column in the single row.
 
 ### Visualizing the column functions
 Lets now have a look at some of the column functions, first lets right click on trippleA_NotionalAmount on the enrichedExposures “Cube Transformation Logic”   , 
 
-[AA_Tripple_A_onExposures]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_Tripple_A_onExposures.PNG)
 
 and choose new->ColumnFunction and click OK, you should see this:
 
-[AA_BasicFunction]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_BasicFunction.PNG)
 
 this shows us a representation of the Basic Function which will be used during execution to calculate that column on each row from the single Source Row that will be  associated with it. We know that each row in the generated dataset for this cube will each have just one single source Row associated with it because the “Row Creation Approach” associated with the “Cube Transformation Logic”    is “oneToOneRowCreationApproach”.
 
 Now lets look at the Market Value column function on the aggregateLoans “Cube Transformation Logic”   
 
-[AA_Market_value]	
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_Market_Value.PNG)
 
 Again, right click and choose new->Column Function and click OK
 
-[AA_AggregateFunction]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_AggregateFunction.PNG)
 
 this shows us a representation of the Aggregate Function used to calculate that column from the multiple Source Rows that is associated with it.
 
