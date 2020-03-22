@@ -10,7 +10,7 @@ This section also describes what the Data Lineage Models are and how they can be
 
 Steps:
 
-Build, and run ,  the application as described in the Wiki section “Building the Application”
+If you have not done so already then build, and run ,  the application as described in the Wiki section “Building the Application”
 
 If you are creating the environment from scratch, and have previously created one, remember to make sure that you point to the new oomph setup files, not out-of-date ones.
 
