@@ -80,7 +80,7 @@ You should see a new tab opened
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/AA_GroupbyApproach.PNG)
 
-This shows in the red box that the type of Row Creation Approach is a GroupByRowCreation approach. And shows that the field that it will group by is ECB2_ENTITY_LEI on the dataset of the source cube (which is loans). Not that ECB2_ENTITY_LEI is the code ID of the variable with name  Entity LEI .
+This shows in the red box that the type of Row Creation Approach is a GroupByRowCreation approach. And shows that the field that it will group by is ECB2_ENTITY_LEI on the dataset of the source cube (which is loans). Not that ECB2_ENTITY_LEI is the ID of the variable with name  Entity LEI .
 
 Let’s try the same for the aggregateLoansAndCounterparties  “Cube Transformation Logic”  which has a Join  Row Creation Approach  
 
