@@ -19,6 +19,7 @@ AttributeLineageModels are always created from other artefacts using a platform 
 In the application that you run (this should be the newly started eclipse window) ,  go to the file which contains the model instance related to the platform call, this is called getAttributeLineage1.platform_call. This file represents an instance of a PlatformCall model, and the result of that call which is an instance of an AttributeLineageModel
 
 [AA_ALM]
+
 Since we have enabled a modelling nature for the org.eclipse.efbt.regmodules.example project we can drill down a bit into the model instance as a tree structure under the file, and look at the properties of model instance elements in the bottom right properties panel. So lets drilldown a bit further to look at the Get Attribute Lineage Model Platform Call.
 
 [AA_Platform_call]
@@ -94,7 +95,23 @@ Which shows it is a join approach, we can then right click on the “Where Funct
 [AA_WhereFunction]
 
 In red we see some text which describes the function, and we also see a visualization of the tree of the function.
-Let us look at how report cells are calculated. Report Cells are considered as a cube like any other, sometimes we call them TargetCubes because no other cubes use them as a source. The ReportCellCubes use a RowCreationApproach of type FilterAndGroupToOneRow. This approach follows an approach which is called Combinations in BIRD, and will be familiar to users of the Regulatory DataPointModel or XBRL. A cube for a report cell will have columns each with an associated variable, however  one and only one of these columns is associated with a numeric (non-enumerated) dimension (which we often call a measure or metric or observation). The other columns are associated with enumerated dimensions (e.g. country which can only take values form a list like GB,US,JP). Also for each column associated with an enumerate dimension we state which member of the list is used (e.g. country = US). At the time of execution we will create one row for the cube, which is created by first filtering all the rows from the source cubes dataset with the dimension conditions (such as ‘country=US’) and then summing the numeric measure (such as trippleA_notionalAmount) for all these rows to get the column value associated with the numeric measure. The value of the columns associated with enumerated dimensions are just set simply to the member chosen for the cell (e.g US).
+Let us look at how report cells are calculated. 
+
+Report Cells are considered as a cube like any other, sometimes we call them TargetCubes because no other cubes use them as a source. 
+
+The ReportCellCubes use a RowCreationApproach of type FilterAndGroupToOneRow.
+
+This approach follows an approach which is called Combinations in BIRD, and will be familiar to users of the Regulatory DataPointModel or XBRL. 
+
+A cube for a report cell will have columns each with an associated variable, however  one and only one of these columns is associated with a numeric (non-enumerated) dimension (which we often call a measure or metric or observation). 
+
+The other columns are associated with enumerated dimensions (e.g. country which can only take values from a list like GB,US,JP). 
+
+Also for each column associated with an enumerate dimension we state which member of the list is used (e.g. country = US). 
+
+At the time of execution we will create one row for the cube, which is created by first filtering all the rows from the source cubes dataset with the dimension conditions (such as ‘country=US’) and then summing the numeric measure (such as trippleA_notionalAmount) for all these rows to get the column value associated with the numeric measure.
+
+ The value of the columns associated with enumerated dimensions are just set simply to the member chosen for the cell (e.g US).
 
 Lets look at the visualization of the RowCreationApproach for the report cell. Right click on the top of the “Cube Transformation Logic”  for NotionalOfUS_AAA
 
