@@ -1,4 +1,4 @@
-# # Comparing   Attribute Lineage Model Instances
+# Comparing   Attribute Lineage Model Instances
 
 In the folowing 2  wiki articles 
  
@@ -16,35 +16,35 @@ It happens to be that in this case one Attribute Lineage Model Instance is a sub
 
 First let’s look at the platform call, it is described here
 
-[DD_platfrom_call]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_PlatformCall.PNG)
 
 We are showing that we are comparing the full AttributeLineage model called ALM1 with the AttributeLineage Model that we created for just one cell called ALM_JPY_Mkt_Value.
 
 The result of the platfrom call is stored here:
 
-[DD_PlatfromCallResults]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_PlatfromCallResults.PNG)
 
 The fact that we  see an item  “Is Subset”, means that ALM_JPY_Mkt_Value is a subset of ALM1.
 
-The item Attribute Lineage Model ALM1 is showing the first model ALM1 and a description of which elements are part of the  Attribute Lineage Model that we created for  just one cell called ALM_JPY_Mkt_Value.  
+The item Attribute Lineage Model ALM1 in the results  is showing the first model ALM1 and a description of which elements are part of the  Attribute Lineage Model that we created for  just one cell called ALM_JPY_Mkt_Value.  
 
 This is shown through visualization.
 
 Right click on Attribute Lineage Model ALM1 shown in this image
 
-[D DD_ALM1_selection ]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_ALM1_selection.PNG) 
 
 and choose “new representation” -> “new AttributeLineageModel” and click OK.
 
 This will show the full Attribute Lineage model like this :
 
-[DD_ALM_vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_ALM_vis.PNG)
 
 Click on the “filter” dropdown circled above (it looks like a funnel) and choose myFilter, this will show the subset attribute Lineage mode which is ALM_JPY_Mkt_Value.
 
 It should look like this
 
-[DD_subset_vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_Subset_Vis.PNG)
 
 Now toggle between Standard Mode and Visibilty mode by clicking on the icon circled in the image above (with 3  small squares) and choosing “Visibility mode”. 
 
@@ -52,7 +52,7 @@ This shows all the items that are in  the Attribute Lineage Model ALM_JPY_Mkt_Va
 
 It should look like this
 
-[DD_FilteR_vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/DD_Vismode.PNG)
 
 Note that in this case the only things not greyed out are the items which have red OR YELLOW  lineage lines from the report cell TotalJPMktValue, recursively .
 
