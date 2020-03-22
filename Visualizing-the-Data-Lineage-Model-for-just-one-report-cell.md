@@ -1,6 +1,6 @@
 # Visualizing the Data Lineage Model for just one report cell
 
-We saw in the Wiki Article called “Visualizing the Attribute Lineage Model Instance for just one Report Cell” how to create an Attribute Lineage Model instance showing the lineage for just one report cell.
+We saw in the Wiki Article called “Visualizing the Attribute Lineage Model Instance for just one Report Cell” how we have created an Attribute Lineage Model instance showing the lineage for just one report cell.
 
 We noted there that, in comparison to the full Attribute Lineage Model for all report cells, we have less columns to populate in the input layer cubes.
 
