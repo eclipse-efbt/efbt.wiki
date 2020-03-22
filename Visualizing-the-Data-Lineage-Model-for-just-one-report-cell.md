@@ -10,7 +10,7 @@ We show here briefly that we can use the smaller Attribute Lineage Model describ
 
  Particularly it is very useful to know the small subset of cubes and columns that are required in the input layer when we are focussed on just one report cell (or a small group of report cells)
 
-We note that if we are interested in degugging , writing tests for, or doing system interfacing for just one report cell (or a small set of report cells) then  being able to deal with a much smaller set of cubes, columns, and calculations  can make us much more focussed on our taks without the distraction of calculations/columns, and cubes which are not needed for that task.
+We note that if we are interested in degugging , writing tests for, or doing system interfacing for just one report cell (or a small set of report cells) then  being able to deal with a much smaller set of cubes, columns, and calculations  can make us much more focussed on our task without the distraction of calculations/columns, and cubes which are not needed for that task.
 
 We can look at the platform call to execute the model we reviewed in the wiki article “Visualizing the Attribute Lineage Model Instance for just one Report Cell” here:
 
