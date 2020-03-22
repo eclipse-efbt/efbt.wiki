@@ -28,6 +28,6 @@ If we visualize this by right clicking on “Data Lineage Model” and choosing 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/EE_DLM_Vis.PNG)
 
 which is much leaner than the Data Lineage Model for the  entire example model with 3 report cells.
-When the Full model is for thousands of report cell, this is VERY useful to be able to look at the lineage model for 1 report cell.
+When the Full model is for thousands of report cells, this is VERY useful to be able to look at the lineage model for 1 report cell.
 
 
