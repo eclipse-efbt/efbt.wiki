@@ -1,7 +1,7 @@
 # Visualization of an Attribute Lineage Model instance
 
 
-This Section of the wiki shows how to navigate the Lineage models which have been precalculated for the example model. 
+This section of the wiki shows how to navigate the Lineage models which have been precalculated for the example model. 
 Another section will show how to re-create these attribute lineage models for the example model, or create them for other models.
 
 This section also describes what the Attribute Lineage Models are and how they can be used.
