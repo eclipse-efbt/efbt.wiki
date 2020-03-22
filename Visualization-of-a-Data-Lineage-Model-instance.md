@@ -19,12 +19,12 @@ Data Lineage Models are always created from an Attribute Lineage Model and some 
 
 In the application that you run (this should be the newly started eclipse window) ,  go to the file which contains the model instance related to the platform call, this is called executeAttributeLineageModel1.platform_call. This file represents an instance of a PlatformCall model,
 
-[BB_DLM_File]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_DLM_File.PNG)
 
 Since we have enabled a modelling nature for the org.eclipse.efbt.regmodules.example project we can drill down a bit into the model instance as a tree structure under the file, and look at the properties of model instance elements in the bottom right properties panel.
 So let’s drilldown a bit further to look at the Execute Attribute Lineage Model Platform Call.
 
-[BB_DLM_PlatfromCall]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_DLM_PlatfromCall.PNG)
 
 We can see that the platform call is creating a Data Lineage Model for the Attribute Lineage Model that we looked at in the wiki section  “Visualization of an Attribute Lineage Model instance”  
 
@@ -32,30 +32,30 @@ Also we can see that it is using input data called input_loans.
 
 We can have a look at that input data by going to the file that contains the data here:
 
-[BB_InputData]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_InutData.PNG)
 
 If we drilldown further through this we can see that it is made of “cube data” which has multiple “row data”, which has  multiple cells. 
 
 By clicking on the cells we can see the see the column of the row for which the data is for and the actual value. 
 
-[BB_Input_Data_Drilldown]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_Input_Data_Drilldown.PNG)]
+
 This way of providing data is ok for tests as it  provides a generic way to provide data for multiple tables. https://github.com/eclipse/efbt/issues/22 looks at other ways to provide the input data.
 
 The platform call has already been executed and the results are available in the file example/results/ ALM1_generated.data_lineage. Drilldown on this file to see “Data Lineage Model” as below
 
-[DLM_Node]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_DLM_Node.PNG)
 
 Right click on “Data Lineage Model” and choose “new representation”->”new Data Lineage Model”
 This should open a diagram like this:
 
-
-[BB_DLM_Vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_DLM_Vis.PNG)
 
 This is showing a populated data for each BaseRowStructure in the Attribute Lineage Model, populated with the input data. Then it is showing a populated DataSet for each “Cube Transformation Logic” in the Attribute Lineage Model.
 
 The layout is not perfect but we will show that this is representative of a standard spreadsheet, unfortunately we don’t yet have column headers for a data set in the visualization. If you hover over any cell in the dataset you will see as a ‘tooltip’ what column it represents. For one dataset the value are always in the same column order.
 
-##Visualizing the row lineage
+## Visualizing the row lineage
 
 If you click on a white part of the diagram you should see the layer checkbox which is circled in the picture above. Click it and choose Row2RowLinks.
 
@@ -69,7 +69,7 @@ Something that could be clearer is that the orange lines showing row lineage sta
 
 So in this example we can see the source rows of a row from the aggregateLoansAndCounterparties  data set.
 
-[BB_RowLineage]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_RowLineage.PNG)
 
 In some cases it’s a bit hard to see the row lineage due to overlapping lines, the solution to this would be to move single dataset in the visualization slightly . However there is currently a bug in the visualization framework used (Sirius) which is documented at https://bugs.eclipse.org/bugs/show_bug.cgi?id=543946 . This bug means that moving dataset visualisation will make some lines invisible.
 
@@ -88,19 +88,19 @@ We can look at the formula for each cell by right-clicking on it and choosing �
 
 Let’s do this for the Market Value in the Aggregate loans data set:
 
-[BB_MarketValueCell]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_MarketValueCell.PNG)
 
 this shows us a text and a visual representation of the function used 
 
-[BB_Mkt_ValueCell_formula]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_Mkt_ValueCell_formula.PNG)
 
 another interesting one is trippleANotionalAmount in enriched exposure.
 
-[BB_TrippleACell]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_TrippleACell.PNG)
 
 The visualization looks like this
 
-[BB_TrippleACell_formula]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/BB_TrippleACell_formula.PNG)
 
 The long cell identifier is showing the dataset, then a colon, then the row identifier, then a colon, then the columnID. 
 
