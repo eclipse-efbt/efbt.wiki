@@ -14,18 +14,18 @@ We note that if we are interested degugging , writing tests for, or doing system
 
 We can look at the platform call to execute the model we reviewed in the wiki article “Visualizing the Attribute Lineage Model Instance for just one Report Cell” here:
 
-[EE_ExecutePlatformCall]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/EE_ExecutePlatfromCall.PNG)
 
 Note that is uses the Attribute Lineage Model called ALM_JPY_MktValue, which is the Attribute Lineage Model instance created just for one report cell. 
 
 Note also that it uses Input Data called loans_data_for _JPY_Mkt_Value, which only provides the subset of data required (i.e. it does not provide notional value for loans as this is not required for the report cell JPYMktValue)
 The result of executing the  Attribute Lineage Model we reviewed in the wiki article “Visualizing the Attribute Lineage Model Instance for just one Report Cell” is available here:
 
-[EE_DLM_Node]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/EE_DLM_Node.PNG)
 
 If we visualize this by right clicking on “Data Lineage Model” and choosing “new representation-> new DataLineage Model” then you should see a Data Lineage Model like this
 
-[EE_DLM_vis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/EE_DLM_Vis.PNG)
 
 which is much leaner than the Data Lineage Model for the  entire example model with 3 report cells.
 When the Full model is for thousands of report cell, this is VERY useful to be able to look at the lineage model for 1 report cell.
