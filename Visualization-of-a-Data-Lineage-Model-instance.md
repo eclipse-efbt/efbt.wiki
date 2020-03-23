@@ -53,7 +53,7 @@ This should open a diagram like this:
 
 This is showing a populated dataset for each BaseRowStructure in the Attribute Lineage Model, populated with the input data. Then it is showing a populated DataSet for each “Cube Transformation Logic” in the Attribute Lineage Model.
 
-The layout is not perfect but we will show that this is representative of a standard spreadsheet, unfortunately we don’t yet have column headers for a data set in the visualization. If you hover over any cell in the dataset you will see as a ‘tooltip’ what column it represents. For one dataset the value are always in the same column order.
+The layout is not perfect but we will show that this is representative of a standard spreadsheet, unfortunately we don’t yet have column headers for a data set in the visualization. If you hover over any cell in the dataset you will see as a ‘tooltip’ which column it represents. For each row in one dataset the values are always in the same column order.
 
 ## Visualizing the row lineage
 
