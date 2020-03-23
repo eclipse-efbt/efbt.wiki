@@ -1,16 +1,16 @@
-# Visualizing  the  Attribute Lineage Model Instance for just one Report Cell
+# Visualizing  the  Attribute Lineage Model instance for just one report cell
 
-This Section of the wiki shows how to navigate the Attribute Lineage model for just one report cell, This  has been precalculated for the example model. 
+This Section of the wiki shows how to navigate the Attribute Lineage Model generated for just one report cell, this  has been precalculated for the example model. 
 
-Another section will show how to re-create these attribute lineage models for just one report cell on the example model, or create them for other models.
+Another section will show how to re-create these Attribute Lineage Models for just one report cell on the example model, or create them for other models.
 
 ## Opening the pre-calculated Attribute Lineage Model instance
 
 Steps:
 
-You may want to first run through the “Visualization of an Attribute Lineage Model instance” article of the wiki, since it is beneficial to understand the Attribute Lineage Model instances before the Attribute Lineage Model Instance for just one Report Cell.
+You may want to first run through the “Visualization of an Attribute Lineage Model instance” article of the wiki, since it is beneficial to understand the Attribute Lineage Model instances before the Attribute Lineage Model instance for just one report cell.
 
-If you have not done so already then Build, and run ,  the application as described in the Wiki section Building the Application.
+If you have not done so already then build, and run ,  the application as described in the Wiki section Building the Application.
 
 If you are creating the environment from scratch, and have previously created one, remember to make sure that you point to the new oomph setup files, not out-of-date ones.
 
@@ -24,7 +24,7 @@ So let’s drilldown a bit further to look at the Get Attribute Lineage Model Pl
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/CC_PlatformCall.PNG)
 
-We can see that the platform call is creating an attribute lineage model for the example_release which we looked at before when we first run the application, and specifying a single report cell called totalJPYMktValue 
+We can see that the platform call is creating an Attribute Lineage Model for the example_release which we looked at before when we first run the application, and specifying a single report cell called totalJPYMktValue 
 This platform call has already been run, and the results is stored beneath it as Attribute Lineage Model ALM_JPY_MktValue
 
 so drilldown one step further
@@ -41,7 +41,7 @@ Make sure you turn on the visual layers for col2col an cube2col, by clicking in 
 
 You will see that this is smaller than the AttributeLineageModel created for all 3 example report cell. It is very interesting to compare the differences and we show how to do this visually in the Wiki Article “Comparing Attribute Lineage Model instances”
 
-Also We can note that actually some columns from the input layer that were required for the full Attribute Lineage Model are not required in the Attribute Lineage Model for just this one report cell.
+Also we can note that actually some columns from the input layer that were required for the full Attribute Lineage Model are not required in the Attribute Lineage Model for just this one report cell.
 
 This means that we can create a Data Lineage Model by providing just the smaller subset of Input columns. We show this is a short wiki article “Visualizing Data Lineage Model instances for Just One cell”
 
