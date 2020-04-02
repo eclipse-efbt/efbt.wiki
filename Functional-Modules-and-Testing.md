@@ -5,11 +5,11 @@ Functional Modules provide a way to describe the functional composition of a set
 
 We show a visualization of example functional modules in the Eclipse Free BIRD Project below
 
-[exampleFunctionalModules]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_exampleProcessing.PNG)
 
 And also  fuller example from the FRTB_in_VTL open source project ( at https://github.com/BirdSoftwareSolutions/FRTB_in_VTL ) 
 
-[FRTB funtional modules]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_FRTB_vis.png)
 
 ## Functional modules and sub-functional modules
 
@@ -18,7 +18,7 @@ With our model of Functional Modules we can link modules to the appropriate regu
 
 If you build and run the application as described in the “Building the Application” wiki then you can open the visualization of the functional modules by navigating to “Serial Functional Module example processing”, right-clicking and choosing new representation -> new Functional Module, and clicking ok.
 
-[exampleProcessing]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_exampleProcessing.PNG)
 
 If you right click on processExampledata, and choose new TransformationTagsAndRequirements, then you should see the tag “ProcessExampleDatTag, which has tagged the functional module with asset of Requirements seen in Blue.
 
@@ -26,7 +26,7 @@ If you click on one of the requirements you are taken to the tree view of the Re
 
 Generally we try not to use the left panel as a UI tool, so we will look to replace this behaviour but it works well for now.
 
-[requirementsVis]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_requiremntsVis.PNG)
 
 ## Leaf Modules
 
@@ -62,7 +62,7 @@ We can link the functional modules to technical implementation models using the 
 
 We can traverse from functional modules to technical modules by right clicking on a processing leaf module in red, and choosing “new transformationsDataSetTransformations” this will show you a technical module representing the data set transformations, you can then right click on that technical module and choose “new createSQLViewModuleRep” to see more details of the technical datset transformations as below
 
-[datset_transformations_for_fm]
+![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_datset_transformations_for_fm.PNG)
 
 ## Linking Scenarios for Functional Modules to Tests
 
