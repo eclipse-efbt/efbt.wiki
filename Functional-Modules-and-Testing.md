@@ -20,9 +20,9 @@ If you build and run the application as described in the “Building the Applica
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_exampleProcessing.PNG)
 
-If you right click on processExampledata, and choose new TransformationTagsAndRequirements, then you should see the tag “ProcessExampleDatTag, which has tagged the functional module with asset of Requirements seen in Blue.
+If you right click on the processExampledata functional module in the visualization, and choose new TransformationTagsAndRequirements, then you should see the tag “ProcessExampleDatTag, which has tagged the functional module with a set of Requirements seen in Blue.
 
-If you click on one of the requirements you are taken to the tree view of the Requirements in the left panel. Where you can navigate further into sub sections and sub articles.
+If you click on one of the requirements you are taken to the tree view of the Requirements in the left panel. Where you can navigate further into sub sections and sub articles. You can see the regulatory text of the tree node in the bottom right panel.
 
 Generally we try not to use the left panel as a UI tool, so we will look to replace this behaviour but it works well for now.
 
