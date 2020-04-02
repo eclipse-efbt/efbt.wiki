@@ -1,4 +1,4 @@
-# Functional Modules
+# Functional Modules and Testing
 
 ## Introduction
 Functional Modules provide a way to describe the functional composition of a set of regulatory calculations, this is a useful way for domain experts in financial regulations to visualize sets of regulatory calculations.
