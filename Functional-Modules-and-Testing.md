@@ -31,8 +31,11 @@ Generally we try not to use the left panel as a UI tool, so we will look to repl
 ## Leaf Modules
 
 Leaf Modules (Modules which don’t have submodules)  represent 3 types of processing
+
 1.)	The reading in of data (which we visualize as yellow boxes)
+
 2.)	The running of calculations (which we visualize as red boxes)
+
 3.)	The populating of report cells. (which we visualize as green boxes)
 
 Note that they do not contain the executable code for calculations or the field names of input data or the names of report cells, but we do have a mechanism to link them to technical modules.
