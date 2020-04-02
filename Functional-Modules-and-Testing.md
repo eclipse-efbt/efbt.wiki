@@ -22,7 +22,7 @@ If you build and run the application as described in the “Building the Applica
 
 If you right click on the processExampledata functional module in the visualization, and choose new TransformationTagsAndRequirements, then you should see the tag “ProcessExampleDatTag, which has tagged the functional module with a set of Requirements seen in Blue.
 
-If you click on one of the requirements you are taken to the tree view of the Requirements in the left panel. Where you can navigate further into sub sections and sub articles. You can see the regulatory text of the tree node in the bottom right panel.
+If you click on one of the blue requirements you are taken to the tree view of the Requirements in the left panel (note that you must have the 2 way arrow selected in the top of the model explorer panel for this to work) where you can navigate further into sub sections and sub articles. You can see the regulatory text of the tree node in the bottom right panel.
 
 Generally we try not to use the left panel as a UI tool, so we will look to replace this behaviour but it works well for now.
 
