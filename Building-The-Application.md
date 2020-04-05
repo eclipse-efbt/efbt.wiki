@@ -1,3 +1,5 @@
+# ! currently under review as code has changed to have more component focus
+
 #  Build Instructions for Eclipse Free BIRD Tools
 
 This document describes the steps to build and run the Eclipse Free BIRD Tools (efbt) project.
