@@ -7,7 +7,7 @@ We show a visualization of example functional modules in the Eclipse Free BIRD P
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_exampleProcessing.PNG)
 
-And also  fuller example from the FRTB_in_VTL open source project ( at https://github.com/BirdSoftwareSolutions/FRTB_in_VTL ) 
+And also  fuller example showing the functional breakdown for the FRTB regulation.
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_FRTB_vis.png)
 
