@@ -63,7 +63,7 @@ Functional scenarios are considered to be of 2 types, the first will affect the 
 
 We can link the functional modules to technical implementation models using the domainModelMapping model, this is not strictly required, but it can help to enforce a technical implementation which matches the structure of the functional modules, which makes the design much easier to follow and evolve in line with functional modules and scenarios. 
 
-We can traverse from functional modules to technical modules by right clicking on a processing leaf module in red, and choosing “new transformationsDataSetTransformations” this will show you a technical module representing the data set transformations, you can then right click on that technical module and choose “new createSQLViewModuleRep” to see more details of the technical datset transformations as below
+We can traverse from functional modules to technical modules. This depends of course of the technical implementation. We show one example here using a technical solution focussed on dataset transformations where you can navigate from a processing leaf module in red to show a technical module representing the data set transformations.
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_datset_transformations_for_fm.PNG)
 
