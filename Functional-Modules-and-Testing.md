@@ -16,7 +16,7 @@ And also  fuller example showing the functional breakdown for the FRTB regulatio
 The functional modules can have sub-modules, which in turn can have sub-modules.
 With our model of Functional Modules we can link modules to the appropriate regulatory text chapter, sections, articles sub articles etc.
 
-If you build and run the application as described in the “Building the Application” wiki then you can open the visualization of the functional modules by navigating to “Serial Functional Module example processing”, right-clicking and choosing new representation -> new Functional Module, and clicking ok.
+If you build and run the application then you can open the visualization of the functional modules by navigating to “Serial Functional Module example processing”, right-clicking and choosing new representation -> new Functional Module, and clicking ok.
 
 ![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_exampleProcessing.PNG)
 
