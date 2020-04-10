@@ -1,4 +1,4 @@
-# ! currently under review as code has changed to have more component focus
+# ! The correct screenshots are currently being added to this document
 
 #  Build Instructions for Eclipse Free BIRD Tools
 
@@ -82,7 +82,16 @@ the .genmodel can be run by double clicking it to open it (it will open in the t
 
 You should see src directory appear in the project, and 3 other projects being created( with extensions .edit, .editor and .testing).
 
-In theory this can be done for teh projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
+In theory this can be done for the projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
+
+column_structures
+report_structures
+module_management
+column_structured_data
+functions
+spreadsheet_lineage
+testing
+bird_artefacts
 
 
 While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be build and not have red crosses describing compile errors.
