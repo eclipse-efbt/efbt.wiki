@@ -24,7 +24,7 @@ We use the eclipse installer to setup a custom Eclipse IDE for development, with
 
 Extract this zip file to some location.
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
-![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/1EclipseInstaller.png)
+![installer](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/1EclipseInstaller.png)
  
 Run the downloaded exe.
 On the top left corner choose advanced mode and choose to keep the installer in a permanent location.
@@ -33,12 +33,12 @@ Click on <User Products>. Click on + in the top right, and then choose ‘browse
 
 **Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
-![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/2eclipsesetup.png)
+![setup1](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/2eclipsesetup.png)
  
 
 You should then see freebirdtools Profile added. Choose product version ‘latest’, pick a java JVM and ensure bundle_pools tickbox is clicked as follows:
 
-![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/3eclipsesetup2.png)
+![setup2](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/3eclipsesetup2.png)
  
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
@@ -47,7 +47,7 @@ Click next. You may find that freebird tools project has been added automaticall
 
 Select this project by pressing the checkbox as follows:
 
-![setup3](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/4eclipsesetup3.png)
+![setup3](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/4eclipsesetup3.png)
  
 
 Click Next.
@@ -55,34 +55,34 @@ Click Next.
 Choose a local installation directory, and click on “look at all variables”.
  for the freebirdtools Github repository field click the dropdown and choose “HTTP readonly /anonymous” as follows:
 
-![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/OomphVariables.PNG)
+![oomph_variables](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/OomphVariables.PNG)
  
 
 Click Next then Finish, Accept the licenses . 
 
 If you are doing this for the first time it will take some time to download all the related stuff.
 
-When it is finished you can click finish in the Eclipse installer, you will see ‘Press Finish to close the dialog.’
-An Eclipse workspace should open automatically , and it should execute startup tasks, which should set up a local git repository in the git sub directory of the installation directory you chose, it should clone the code from the github website, and import it into Eclipse as folders. 
+When it is finished you can click finish in the Eclipse installer, you will see ‘Press Finish to close the dialogue.’
+An Eclipse workspace should open automatically, and it should execute startup tasks, which should set up a local git repository in the git sub directory of the installation directory you chose, it should clone the code from the GitHub website, and import it into Eclipse as folders. 
 
-In the unlikely case this fails these steps would need to be done manually.
+In the unlikely case that this fails these steps would need to be done manually.
 
 Close the welcome screen to see the folders.
 
 ## Create the Java files from the Ecore Model files
 
-In futire this will be daone by an automated step (using the Maven build system) however we need to do it manually for now.
+In future this will be done by an automated step (using the Maven build system) however we need to do it manually for now.
 
-We have several projects which are responsable for just one thing, defining part of the model.
+We have several projects which are responsible for just one thing, defining part of the model.
 These projects have names starting with  org.eclipse.efbt.bird.model or org.eclipse.efbt.oa4rr.model.
-Each of these projects has a directory called model. The model directory will have some .ecore files which represent a model, amd one .genmodel which generates java classes from the .ecore models.
-the .genmodel can be run by double clicking it to open it (it will open in the top right panel), then right clicking on the root element in the top right panel and choosing "generate all". 
+Each of these projects has a directory called model. The model directory will have some .ecore files which represent a model, and one .genmodel which generates java classes from the .ecore models.
+the .genmodel can be run by double-clicking it to open it (it will open in the top right panel), then right-clicking on the root element in the top right panel and choosing "generate all". 
 
 [pic]
 
 You should see src directory appear in the project, and 3 other projects being created( with extensions .edit, .editor and .testing).
 
-In theory this can be done for the projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
+In theory, this can be done for the projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
 
 column_structures
 
@@ -101,11 +101,11 @@ testing
 bird_artefacts
 
 
-While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be build and not have red crosses describing compile errors.
+While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be built and not have red crosses describing compile errors.
 
 If you see an “Internal error” popup, and ‘do you want to exit workbench’ just click no, this seems to be to do with the use of the ScalaIDE plugin.
 
-You might see an error dialog stating “Could not create content describer for scala.tools.eclipse.scalaClass. Content type has been disabled Java heap space”. If so just click ok.
+You might see an error dialogue stating “Could not create content describer for scala.tools.eclipse.scalaClass. Content type has been disabled Java heap space”. If so just click ok.
 
 
 This completes the build of the generated java code.
@@ -118,14 +118,14 @@ The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project ne
 Download this jar file from https://sourceforge.net/projects/jackcess/files/ .
 
 Add it to the build path by right clicking on org.eclipse.efbt.bird.component.rules_and_data_structures_manager project
-![acessproject](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/birdaccess.PNG)
+![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/birdaccess.PNG)
  
-and choosing build path -> configure build path , then in the Libraries Tab choose add external Jar, add the saved jar file and choose ‘Apply and Close’
+and choosing build path -> configure build path, then in the Libraries Tab choose 'add external Jar', add the saved jar file and choose ‘Apply and Close’
  
-![add_external_jar](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/addexternaljar.PNG)
+![add_external_jar](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addexternaljar.PNG)
 So after you should see : 
  
-![jakcess added](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/jacckess_added.PNG)
+![jakcess added](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/jacckess_added.PNG)
 
 
 
@@ -136,7 +136,7 @@ Change the name to FreeBIRDTools
 Click configuration Tab.
 Unclick clear the configuration area before launching.
 
- ![runconfig](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/5eclipserunconfig.png)
+ ![runconfig](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/5eclipserunconfig.png)
 Click apply, then click run
 
 You will probably see that there is a problem reported with validation of org.eclipse.eppp.logging.aeri.ide. this is ok , click continue.
@@ -144,34 +144,34 @@ You will probably see that there is a problem reported with validation of org.ec
 A second eclipse workbench should appear.
 
 The first time this starts it will probably say turn off JDT weaving and restart. So click ok, we just need to do this once since we chose to unclick “clear the configuration area before launching” , the second eclipse workspace will relaunch.
-![weaving](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/6eclipseweaving.png)
+![weaving](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/6eclipseweaving.png)
 
  
 Close the welcome tab.
 
 Chose the perspective widget , choose git, click  open
 
-![git_perspective](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/7gitperspective.png)
+![git_perspective](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/7gitperspective.png)
  
 Choose add an existing local Git Repository.
 
 Browse and Choose the git directory  under the installation folder that you chose.
 For me its under C:\Users\Neil\freebirdtools-develop\git\ 
 
-![addgit1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/addgit.PNG)
+![addgit1](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addgit.PNG)
 
 Select the efbt repo and click add:
 
-![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/addgit2.PNG)
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addgit2.PNG)
 
 
  
 Click on open perspective and choose modelling.
 
-![modelling](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/modelling_perspective.PNG)
+![modelling](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/modelling_perspective.PNG)
  
 Then in the model explorer right click and choose import->git->Projects from Git.
-![projects_from_git](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/8projectsfromgit.png)
+![projects_from_git](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/8projectsfromgit.png)
  
 Then choose “ existing local repository” , click next.
 
@@ -189,13 +189,13 @@ org.eclipse.efbt.oa4rr.example.testing
 org.eclipse.efbt.bird.ui.sirius
 org.eclipse.efbt.bird.example
 
- ![project_selection](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/9projectselection.png)
+ ![project_selection](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/9projectselection.png)
 
 Click finish.
 
 Select org.eclipse.efbt.bird.example\bird_import\varaibles.efbt_defintions
 
-![release](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/91releaseselection.png)
+![release](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/91releaseselection.png)
  
 Can you see an arrow next to it?
 
@@ -216,6 +216,6 @@ It should appear, if not try right click and “new representation” again.
 
 You should see one of many visual representations from Eclipse Free BIRD Tools:
  
-![show diagram](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/92showdiagram.png)
+![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/92showdiagram.png)
 
 
