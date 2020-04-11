@@ -78,7 +78,7 @@ These projects have names starting with  org.eclipse.efbt.bird.model or org.ecli
 Each of these projects has a directory called model. The model directory will have some .ecore files which represent a model, and one .genmodel which generates java classes from the .ecore models.
 the .genmodel can be run by double-clicking it to open it (it will open in the top right panel), then right-clicking on the root element in the top right panel and choosing "generate all". 
 
-[pic]
+![generate_all](https://github.com/eclipse/efbt/blob/develop/build_documentation/generateAll.PNG)
 
 You should see src directory appear in the project, and 3 other projects being created( with extensions .edit, .editor and .testing).
 
@@ -103,11 +103,6 @@ bird_artefacts
 
 While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be built and not have red crosses describing compile errors.
 
-If you see an “Internal error” popup, and ‘do you want to exit workbench’ just click no, this seems to be to do with the use of the ScalaIDE plugin.
-
-You might see an error dialogue stating “Could not create content describer for scala.tools.eclipse.scalaClass. Content type has been disabled Java heap space”. If so just click ok.
-
-
 This completes the build of the generated java code.
 
 ## Ensure build path is correct
@@ -118,7 +113,7 @@ The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project ne
 Download this jar file from https://sourceforge.net/projects/jackcess/files/ .
 
 Add it to the build path by right clicking on org.eclipse.efbt.bird.component.rules_and_data_structures_manager project
-![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/birdaccess.PNG)
+![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/birdAccess.PNG)
  
 and choosing build path -> configure build path, then in the Libraries Tab choose 'add external Jar', add the saved jar file and choose ‘Apply and Close’
  
@@ -133,19 +128,9 @@ So after you should see :
 from top menu choose Run -> run configurations
 Double click on Eclipse Application
 Change the name to FreeBIRDTools
-Click configuration Tab.
-Unclick clear the configuration area before launching.
-
- ![runconfig](https://github.com/eclipse/efbt/blob/develop/build_documentation/5eclipserunconfig.png)
-Click apply, then click run
-
-You will probably see that there is a problem reported with validation of org.eclipse.eppp.logging.aeri.ide. this is ok , click continue.
+ then click run
 
 A second eclipse workbench should appear.
-
-The first time this starts it will probably say turn off JDT weaving and restart. So click ok, we just need to do this once since we chose to unclick “clear the configuration area before launching” , the second eclipse workspace will relaunch.
-![weaving](https://github.com/eclipse/efbt/blob/develop/build_documentation/6eclipseweaving.png)
-
  
 Close the welcome tab.
 
@@ -189,13 +174,15 @@ org.eclipse.efbt.oa4rr.example.testing
 org.eclipse.efbt.bird.ui.sirius
 org.eclipse.efbt.bird.example
 
- ![project_selection](https://github.com/eclipse/efbt/blob/develop/build_documentation/9projectselection.png)
+The pic below shows 3 of these projects as that's all that fits on one screen. remember to choose all 4.
+
+ ![project_selection](https://github.com/eclipse/efbt/blob/develop/build_documentation/inportprojects2.PNG)
 
 Click finish.
 
-Select org.eclipse.efbt.bird.example\bird_import\varaibles.efbt_defintions
+Select org.eclipse.efbt.bird.example\bird_import\variables.efbt_defintions
 
-![release](https://github.com/eclipse/efbt/blob/develop/build_documentation/91releaseselection.png)
+![release](https://github.com/eclipse/efbt/blob/develop/build_documentation/variablesfile.PNG)
  
 Can you see an arrow next to it?
 
@@ -203,8 +190,8 @@ If not it may be that the model nature is not yet applied.
 
 If you find this is the case then you can remove and reapply the modelling nature by right clicking on the org.eclipse.efbt.bird.example project and choosing configure->remove Modelling Project nature. 
 
-Then right clicking on the project  again and choosing “configure->convert to modelling project”
-Click the arrow next to example_release.transformation and then Right Click on example_release.
+Then right-clicking on the project  again and choosing “configure->convert to modelling project”
+Click the arrow next to variables.efbt_defintions to drilldown and then Right Click on 'country of residence'.
 
 Choose “new representation” and then “new VARIABLE” or “Other”, whichever appears.
 
@@ -216,6 +203,11 @@ It should appear, if not try right click and “new representation” again.
 
 You should see one of many visual representations from Eclipse Free BIRD Tools:
  
-![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/92showdiagram.png)
+![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/country.PNG)
+
+you can do the same with the example processing element of the functional_modules.functional_module file in 
+the org.eclipse.efbt.oa4rr.example.testing project under the example/extra directory
+
+![show diagram2](https://github.com/eclipse/efbt/blob/develop/build_documentation/exampleProcessing.PNG)
 
 
