@@ -20,7 +20,7 @@ You will require admin privileges to install software on your machine and you wi
 
 We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go to https://github.com/eclipse/efbt in a web browser, choose the develop branch, and click on ‘clone or download’ and choose download as ZIP.
 
- ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/downloadZIP.PNG)
+ ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/build_documentation/downloadZIP.PNG)
 
 Extract this zip file to some location.
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
