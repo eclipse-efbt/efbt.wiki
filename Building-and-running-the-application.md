@@ -20,11 +20,11 @@ You will require admin privileges to install software on your machine and you wi
 
 We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go to https://github.com/eclipse/efbt in a web browser, choose the develop branch, and click on ‘clone or download’ and choose download as ZIP.
 
- ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/downloadZIP.PNG)
+ ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/downloadZIP.PNG)
 
 Extract this zip file to some location.
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
-![installer](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/1EclipseInstaller.png)
+![installer](https://github.com/eclipse/efbt/blob/develop/build_documentation/1EclipseInstaller.png)
  
 Run the downloaded exe.
 On the top left corner choose advanced mode and choose to keep the installer in a permanent location.
@@ -33,12 +33,12 @@ Click on <User Products>. Click on + in the top right, and then choose ‘browse
 
 **Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
-![setup1](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/2eclipsesetup.png)
+![setup1](https://github.com/eclipse/efbt/blob/develop/build_documentation/2eclipsesetup.png)
  
 
 You should then see freebirdtools Profile added. Choose product version ‘latest’, pick a java JVM and ensure bundle_pools tickbox is clicked as follows:
 
-![setup2](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/3eclipsesetup2.png)
+![setup2](https://github.com/eclipse/efbt/blob/develop/build_documentation/3eclipsesetup2.png)
  
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
@@ -47,7 +47,7 @@ Click next. You may find that freebird tools project has been added automaticall
 
 Select this project by pressing the checkbox as follows:
 
-![setup3](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/4eclipsesetup3.png)
+![setup3](https://github.com/eclipse/efbt/blob/develop/build_documentation/4eclipsesetup3.png)
  
 
 Click Next.
@@ -55,7 +55,7 @@ Click Next.
 Choose a local installation directory, and click on “look at all variables”.
  for the freebirdtools Github repository field click the dropdown and choose “HTTP readonly /anonymous” as follows:
 
-![oomph_variables](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/OomphVariables.PNG)
+![oomph_variables](https://github.com/eclipse/efbt/blob/develop/build_documentation/OomphVariables.PNG)
  
 
 Click Next then Finish, Accept the licenses . 
@@ -118,14 +118,14 @@ The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project ne
 Download this jar file from https://sourceforge.net/projects/jackcess/files/ .
 
 Add it to the build path by right clicking on org.eclipse.efbt.bird.component.rules_and_data_structures_manager project
-![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/birdaccess.PNG)
+![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/birdaccess.PNG)
  
 and choosing build path -> configure build path, then in the Libraries Tab choose 'add external Jar', add the saved jar file and choose ‘Apply and Close’
  
-![add_external_jar](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addexternaljar.PNG)
+![add_external_jar](https://github.com/eclipse/efbt/blob/develop/build_documentation/addexternaljar.PNG)
 So after you should see : 
  
-![jakcess added](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/jacckess_added.PNG)
+![jakcess added](https://github.com/eclipse/efbt/blob/develop/build_documentation/jacckess_added.PNG)
 
 
 
@@ -136,7 +136,7 @@ Change the name to FreeBIRDTools
 Click configuration Tab.
 Unclick clear the configuration area before launching.
 
- ![runconfig](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/5eclipserunconfig.png)
+ ![runconfig](https://github.com/eclipse/efbt/blob/develop/build_documentation/5eclipserunconfig.png)
 Click apply, then click run
 
 You will probably see that there is a problem reported with validation of org.eclipse.eppp.logging.aeri.ide. this is ok , click continue.
@@ -144,34 +144,34 @@ You will probably see that there is a problem reported with validation of org.ec
 A second eclipse workbench should appear.
 
 The first time this starts it will probably say turn off JDT weaving and restart. So click ok, we just need to do this once since we chose to unclick “clear the configuration area before launching” , the second eclipse workspace will relaunch.
-![weaving](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/6eclipseweaving.png)
+![weaving](https://github.com/eclipse/efbt/blob/develop/build_documentation/6eclipseweaving.png)
 
  
 Close the welcome tab.
 
 Chose the perspective widget , choose git, click  open
 
-![git_perspective](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/7gitperspective.png)
+![git_perspective](https://github.com/eclipse/efbt/blob/develop/build_documentation/7gitperspective.png)
  
 Choose add an existing local Git Repository.
 
 Browse and Choose the git directory  under the installation folder that you chose.
 For me its under C:\Users\Neil\freebirdtools-develop\git\ 
 
-![addgit1](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addgit.PNG)
+![addgit1](https://github.com/eclipse/efbt/blob/develop/build_documentation/addgit.PNG)
 
 Select the efbt repo and click add:
 
-![](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/addgit2.PNG)
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/addgit2.PNG)
 
 
  
 Click on open perspective and choose modelling.
 
-![modelling](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/modelling_perspective.PNG)
+![modelling](https://github.com/eclipse/efbt/blob/develop/build_documentation/modelling_perspective.PNG)
  
 Then in the model explorer right click and choose import->git->Projects from Git.
-![projects_from_git](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/8projectsfromgit.png)
+![projects_from_git](https://github.com/eclipse/efbt/blob/develop/build_documentation/8projectsfromgit.png)
  
 Then choose “ existing local repository” , click next.
 
@@ -189,13 +189,13 @@ org.eclipse.efbt.oa4rr.example.testing
 org.eclipse.efbt.bird.ui.sirius
 org.eclipse.efbt.bird.example
 
- ![project_selection](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/9projectselection.png)
+ ![project_selection](https://github.com/eclipse/efbt/blob/develop/build_documentation/9projectselection.png)
 
 Click finish.
 
 Select org.eclipse.efbt.bird.example\bird_import\varaibles.efbt_defintions
 
-![release](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/91releaseselection.png)
+![release](https://github.com/eclipse/efbt/blob/develop/build_documentation/91releaseselection.png)
  
 Can you see an arrow next to it?
 
@@ -216,6 +216,6 @@ It should appear, if not try right click and “new representation” again.
 
 You should see one of many visual representations from Eclipse Free BIRD Tools:
  
-![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/images/92showdiagram.png)
+![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/92showdiagram.png)
 
 
