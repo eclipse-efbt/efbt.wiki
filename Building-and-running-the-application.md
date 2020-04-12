@@ -82,19 +82,33 @@ You should see src directory appear in the project, and 3 other projects being c
 
 In theory, this can be done for the projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
 
+module_management
+
 column_structures
 
 report_structures
-
-module_management
 
 column_structured_data
 
 functions
 
+regulatory_text
+
 spreadsheet_lineage
 
-testing
+functional_breakdown
+
+executable_logic
+
+requirements_environments
+
+executable_logic
+
+execution_environment
+
+test_definitions
+
+test
 
 bird_artefacts
 
