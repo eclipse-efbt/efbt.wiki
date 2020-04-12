@@ -102,8 +102,6 @@ executable_logic
 
 requirements_environments
 
-executable_logic
-
 execution_environment
 
 test_definitions
