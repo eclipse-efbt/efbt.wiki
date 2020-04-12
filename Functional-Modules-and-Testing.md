@@ -59,31 +59,12 @@ A module can have a set of scenarios associated with it. And the scenarios can b
 
 Functional scenarios are considered to be of 2 types, the first will affect the calculations within a module, the second will affect which modules are considered as executed within a ScenarioSetFunctionalModule.
 
-## Linking Functional Modules to Technical Modules
-
-We can link the functional modules to technical implementation models using the domainModelMapping model, this is not strictly required, but it can help to enforce a technical implementation which matches the structure of the functional modules, which makes the design much easier to follow and evolve in line with functional modules and scenarios. 
-
-We can traverse from functional modules to technical modules. This depends of course of the technical implementation. We show one example here using a technical solution focussed on dataset transformations where you can navigate from a processing leaf module in red to show a technical module representing the data set transformations.
-
-![](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.doc/images/FF_datset_transformations_for_fm.PNG)
 
 ## Linking Scenarios for Functional Modules to Tests
 
 Our Testing Model allows us to reference scenarios from the functional modules in our tests. 
 
 The domainModelMapping (mapping from functional to technical concepts) also allows us to link scenarios to CodeConditions, this can allow us to use the functional scenario to inform our test cases and what input data is required for each test case, and can help us have greater confidence in our level of coverage.
-
-## Linking Functional Modules to Technical modules AND Linking Scenarios for Functional Modules to Tests
-
-If we link from functional modules to technical modules then we can have very good alignment of our tests also to functional requirements, allowing a test-driven approach to development, while building up a regression test suite with very good , clear, coverage.
-
- Imagine if our regulation simply had  4 LeafFunctionalModules which must run in serial, e.g. one that represents reading  in data, 2 which represent calculations, and one which represents the  population of some report cells. In this example we can create an end to end  test where we choose one scenario from each processing module, and one  or more report cells,  and this gives a very clear description of what we are testing. If we have chosen a subset of report cells, then our attribute lineage capabilities allow us to determine the smallest set of input columns we need, a task that is a real headache to do without lineage tools. If we have linked CodeConditions  to the scenarios, then this may help us determine an even smaller subset of input fields, and potentially some of their default values in test data. As all of these things are stored as a model instance, it is possible to determine when the test has become out of date according to the processing or input layer data structures.
-Because we use the minimum set of input fields for a test, it will take longer for our test to become out of date.
-
-
-
-
-
 
 
 
