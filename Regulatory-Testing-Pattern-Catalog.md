@@ -19,10 +19,10 @@ Some text which is part of the regulation which describes **Regulatory Logic**
 
 A Report which includes many **Regulatory Report Cells** and is often the end result of **Regulatory Logic** . 
 
-## 1 Dimensional Regulatory Repor
+## One-Dimensional Regulatory Report
 A **Regulatory Report**  which is a set of field names, and may have mutliple repeating rows.
 
-## 2 Dimensional Regulatory Report
+## Two Dimensional Regulatory Report
 A Regulatory Report   which is split into set of rows and column with fixed meaning
 
 ## N Dimensional Report
