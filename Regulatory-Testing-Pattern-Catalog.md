@@ -181,7 +181,7 @@ Prudential regulatory logic is often **Multi-Layer Regulatory Logic** , **Multi 
 ## Narrow Input Data
 If a test has Narrow input data, then it is supplying data for just part of the **Input Data Model**. Tests with narrow input data are less affected by **Test Suite Degradation**  in the case of **Input Data Model Evolution** .Tests that focus on **Narrow Regulatory Logic** can make use of Narrow Input Data.
 
-# Wide Input Data
+## Wide Input Data
 
 If a test has wide input data, then it is supplying data for most of the **Input Data Model**, though perhaps limited to one asset class. This allows for calculation of a wider range of end results (e.g. market risk, credit risk liquidity risk) and requires wider knowledge in setting the input fields (e.g. modified duration for the duration approach to market risk, probability of default for IRB credit risk, and cashflow for liquidity reporting) , Wide input data is more affected by **Test Suite Degradation**  in the case of  **Input Data Model Evolution**
 
