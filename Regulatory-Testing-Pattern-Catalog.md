@@ -211,7 +211,8 @@ Test Review provides a means for different eyes to give views on a test, this is
 **Regulatory Logic** can be considered as many possible paths through a set of logic resulting in multiple outputs (e.g. report cells). Within regulatory logic there are often many conditional aspects (e.g. do this for an-balance, that for off-balance) and often optional choices (e.g. the simple or comprehensive approach to credit risk mitigation) . Many of these paths are executed when we run regulatory logic. A test for narrow regulatory logic aims a to isolate one path or one small set of possible paths. A test of Narrow Regulatory Logic with **Narrow Output Test Data** is good at ticking offone precise part of a detailed **Test Scenario Taxonomy** with confidence IF it has Expected Results as **Domain Tests**. Just knowing that an execution path run may be useful, but not knowing if the result is correct (or just knowing that it gave the same result as last time) does not provide faith in the test.
 
 ## Test Coverage
-	Test Coverage is a measure against a **Test Scenario Taxonomy** which reflects how much of the taxonomy has associated tests.
+
+Test Coverage is a measure against a **Test Scenario Taxonomy** which reflects how much of the taxonomy has associated tests.
 
 ## Calculation Regulatory Logic
 
