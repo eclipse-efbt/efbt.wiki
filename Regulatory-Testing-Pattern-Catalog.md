@@ -26,11 +26,11 @@ A **Regulatory Report**  which is a set of field names, and may have mutliple re
 A Regulatory Report   which is split into set of rows and column with fixed meaning
 
 ## N Dimensional Report
-A **Regulatory Report ** where there may be more dimensions, such as multiple sheets following the same 2 Dimensional Pattern
+A **Regulatory Report** where there may be more dimensions, such as multiple sheets following the same 2 Dimensional Pattern
 
 ## Regulatory Report Cell
 
-A cell in  a **Regulatory Report  **
+A cell in  a **Regulatory Report**
 
 ## Test Input Data
 
@@ -61,7 +61,7 @@ A definition of the structure of  **Test Output Data**
 
 ## Report Cell Based Test Output Data
 
-** Test Output Data** which is for a specific **Report Cell**, or set of Report Cells (like a full Report or set of Reports
+**Test Output Data** which is for a specific **Report Cell**, or set of Report Cells (like a full Report or set of Reports
 
 ## Tabular Test Output Data
 
@@ -137,7 +137,7 @@ A Domain Test has expected results which were calculated independently by regula
 	
 ## Continuous Integration
 
-A means of running a set of tests after changes to **Input Data Model**,** Output Data Structures** and **Executable Regulatory Logic**
+A means of running a set of tests after changes to **Input Data Model**,**Output Data Structures** and **Executable Regulatory Logic**
 
 ## Regulatory Logic
 
@@ -149,7 +149,7 @@ This is logic of regulation defined in a way that computers can execute it
 
 ## Standard Executable Regulatory Logic
 
-A set of** Executable Regulatory Logic** provided by a regulatory body for a regulation.
+A set of **Executable Regulatory Logic** provided by a regulatory body for a regulation.
 
 ## Multi-Layer Regulatory Logic
 
@@ -176,7 +176,7 @@ Some statistical reporting is Single Step as opposed to **multi-step regulatory 
 Prudential regulatory logic is often **Multi-Layer Regulatory Logic** , **Multi Step Regulatory Logic**, and  **Aggregating Regulatory Logic**
 
 ## Narrow Input Data
-If a test has Narrow input data, then it is supplying data for just part of the **Input Data Model**. Tests with narrow input data are less affected by **Test Suite Degradation**  in the case of ** Input Data Model Evolution** .Tests that focus on **Narrow Regulatory Logic **can make use of Narrow Input Data.
+If a test has Narrow input data, then it is supplying data for just part of the **Input Data Model**. Tests with narrow input data are less affected by **Test Suite Degradation**  in the case of **Input Data Model Evolution** .Tests that focus on **Narrow Regulatory Logic** can make use of Narrow Input Data.
 
 # Wide Input Data
 
@@ -192,15 +192,15 @@ If a test has wide input data, then it is supplying data for most of the **Input
 
 ## Narrow Expected Results
 
-**Expected Results** which cover a small set of results of the **Output Data Model**. For example the expected result of one **report cell**. This can be good for **Narrow Regulatory Logic**, and **Test Accountability **when an expert knows one set of results well. The combination of Narrow Expected Results and **Narrow Regulatory Logic** can give clarity to **Test Coverage** as it can focus on covering just one scenario in a **Scenario Taxonomy** (e.g market risk capital charge, for bonds, using the modified duration approach). It is less affected by **Test Suite Degradation** as a result of **Report Structure Evolution** .  If  a small output is likely to be executing less of the **Regulatory Logic** it is also less affected by Test Suite Degradation  as a result of **Regulatory Logic Evolution** .  
+**Expected Results** which cover a small set of results of the **Output Data Model**. For example the expected result of one **report cell**. This can be good for **Narrow Regulatory Logic**, and **Test Accountability** when an expert knows one set of results well. The combination of Narrow Expected Results and **Narrow Regulatory Logic** can give clarity to **Test Coverage** as it can focus on covering just one scenario in a **Scenario Taxonomy** (e.g market risk capital charge, for bonds, using the modified duration approach). It is less affected by **Test Suite Degradation** as a result of **Report Structure Evolution** .  If  a small output is likely to be executing less of the **Regulatory Logic** it is also less affected by Test Suite Degradation  as a result of **Regulatory Logic Evolution** .  
 
 ## Wide Expected Results
 
-Wide Expected Results are expected results which populate a wide range of items in the** Output Data Model** . These can be useful for **Regression Tests** .  Wide Expected Results are testing more paths through the **regulatory logic **and so are more affected by **Test Suite Degradation** as a result of **Regulatory Logic Evolution**  and R**eport Structure Evolution**. Wide expected Results can sometimes pollute a test by executing logic that is not in the primary purpose of a test.
+Wide Expected Results are expected results which populate a wide range of items in the **Output Data Model** . These can be useful for **Regression Tests** .  Wide Expected Results are testing more paths through the **regulatory logic** and so are more affected by **Test Suite Degradation** as a result of **Regulatory Logic Evolution**  and R**eport Structure Evolution**. Wide expected Results can sometimes pollute a test by executing logic that is not in the primary purpose of a test.
 
 ## Test Accountability
 
-Testing is difficult and requires a mixture of regulatory knowledge and knowledge of data structures.  A single test can evolve in a haphazard way if not controlled, and the reason for a particular test may go undocumented, and it may be tricky to say who is the owner or authority on a test. This can lead to a lack of trust in a test suite. For single tests which test **Narrow Regulatory Logic** and provide **Narrow Expected Results** with **Skinny Input Data**, and **Expected Results** aimed a testing one specific **Test Scenario **in a** Test Scenario Taxonomy **(e.g. Credit  Risk for CDS with Securities netting using the comprehensive approach to credit Risk mitigation ) are easier to assign to someone who is an expert in that exact field (who is more likely to accept accountability as the test only tests what they are expert in). **Test Review** by other experts in that specific field also provides a shared accountability, and greater confidence in a test.
+Testing is difficult and requires a mixture of regulatory knowledge and knowledge of data structures.  A single test can evolve in a haphazard way if not controlled, and the reason for a particular test may go undocumented, and it may be tricky to say who is the owner or authority on a test. This can lead to a lack of trust in a test suite. For single tests which test **Narrow Regulatory Logic** and provide **Narrow Expected Results** with **Skinny Input Data**, and **Expected Results** aimed a testing one specific **Test Scenario** in a **Test Scenario Taxonomy**(e.g. Credit  Risk for CDS with Securities netting using the comprehensive approach to credit Risk mitigation ) are easier to assign to someone who is an expert in that exact field (who is more likely to accept accountability as the test only tests what they are expert in). **Test Review** by other experts in that specific field also provides a shared accountability, and greater confidence in a test.
 
 ## Test Review
 
@@ -208,7 +208,7 @@ Test Review provides a means for different eyes to give views on a test, this is
 
 ## Narrow Regulatory Logic
 
-**Regulatory Logic** can be considered as many possible paths through a set of logic resulting in multiple outputs (e.g. report cells). Within regulatory logic there are often many conditional aspects (e.g. do this for an-balance, that for off-balance) and often optional choices (e.g. the simple or comprehensive approach to credit risk mitigation) . Many of these paths are executed when we run regulatory logic. A test for narrow regulatory logic aims a to isolate one path or one small set of possible paths. A test of Narrow Regulatory Logic with **Narrow Output Test Data ** is good at ticking offone precise part of a detailed **Test Scenario Taxonomy** with confidence IF it has Expected Results as **Domain Tests**. Just knowing that an execution path run may be useful, but not knowing if the result is correct (or just knowing that it gave the same result as last time) does not provide faith in the test.
+**Regulatory Logic** can be considered as many possible paths through a set of logic resulting in multiple outputs (e.g. report cells). Within regulatory logic there are often many conditional aspects (e.g. do this for an-balance, that for off-balance) and often optional choices (e.g. the simple or comprehensive approach to credit risk mitigation) . Many of these paths are executed when we run regulatory logic. A test for narrow regulatory logic aims a to isolate one path or one small set of possible paths. A test of Narrow Regulatory Logic with **Narrow Output Test Data** is good at ticking offone precise part of a detailed **Test Scenario Taxonomy** with confidence IF it has Expected Results as **Domain Tests**. Just knowing that an execution path run may be useful, but not knowing if the result is correct (or just knowing that it gave the same result as last time) does not provide faith in the test.
 
 ## Test Coverage
 	Test Coverage is a measure against a **Test Scenario Taxonomy** which reflects how much of the taxonomy has associated tests.
@@ -251,7 +251,7 @@ Report Structures Change over time
 
 ## Regulatory Logic Evolution
 
-As ** Regulatory Text** changes, so Regulatory Logic changes
+As **Regulatory Text** changes, so Regulatory Logic changes
 
 ## Scenario Taxonomy Evolution
 
@@ -259,7 +259,7 @@ As **Regulatory Logic** changes, so the **Test Scenario Taxonomy** should change
 
 ## Cascading Dependencies
 
-Regulatory text changes affect **Regulatory Logic**, which affects **Test Scenario Taxonomies** which affect ** Test Definitions**, which (along with **Input Data Model** changes and **Report Structure** changes) affect tests. Importantly at each stage of this cascade we only invalidate some of the next change. The addition of one line of regulatory text is unlikely to invalidate all of a scenario taxonomy. It is good (and possible) to determine what is affected and what is not.
+Regulatory text changes affect **Regulatory Logic**, which affects **Test Scenario Taxonomies** which affect **Test Definitions**, which (along with **Input Data Model** changes and **Report Structure** changes) affect tests. Importantly at each stage of this cascade we only invalidate some of the next change. The addition of one line of regulatory text is unlikely to invalidate all of a scenario taxonomy. It is good (and possible) to determine what is affected and what is not.
 
 ## Test Data Re-use
 
@@ -267,7 +267,7 @@ Multiple tests might reuse the same data, or similar data
 
 ## Example Test data
 
-It is useful to have some reusable snippets of** Input Test Data **which are useful across tests, such as a standard loan 
+It is useful to have some reusable snippets of **Input Test Data** which are useful across tests, such as a standard loan 
 
 ## Wide Test Example Data
 
