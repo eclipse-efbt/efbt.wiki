@@ -46,7 +46,7 @@ Input data for a **Test**
 
 ## Structured File Input Data
 
-## Test Input Data which has structured fie as input. The structured file could have a tree structure such as structured XML documents that follow an XML Schema Definition	
+**Test Input Data** which has structured fie as input. The structured file could have a tree structure such as structured XML documents that follow an XML Schema Definition	
 
 ## Test Output Data
 The Resulting Data from running **Test**
@@ -157,87 +157,146 @@ This is **Regulatory Logic** which has multiple Layers of processing, such as ne
 
 ## Multi Step Regulatory Logic
 
-This is regulatory logic where the calculation of a result has multiple steps, 
-Aggregating Regulatory Logic
-This is regulatory logic where Aggregation of multiple inputs is required to calculated results (e.g. netting of loans), so results cannot be calculated for each individual input separately (e.g. a calculation done separately for each loan)
-Transactional Regulatory logic
-	Reporting transactions, often this is not aggregation regulatory logic, and calculations can be done separately per transaction, it may be multi-step
-Statistical Reporting
-	Some statistical reporting is Single Step as opposed to multi-step (i.e. there is not much calculation in between the input data and the output data, although often it will be Aggregating Regulatory Logic.
-Prudential Regulatory Logic
-	Prudentiaol regulatory logic is often Multi-Layer Regulatory Logic , Multi Step Regulatory , and  Aggregating Regulatory Logic
-Narrow Input Data
-If a test has Narrow input data, then it is supplying data for just part of the Input Data Model. Tests with narrow input data are less affected by Test Suite Degradation as data structures in the case of  Input Data Model Evolution .Tests that focus on Narrow Regulatory Logic can make use of Narrow Input Data.
+This is regulatory logic where the calculation of a result has multiple steps.
 
+## Aggregating Regulatory Logic
 
+This is regulatory logic where aggregation of multiple inputs is required to calculated results (e.g. netting of loans), so results cannot be calculated for each individual input separately (e.g. a calculation done separately for each loan)
 
-Wide Input Data
-If a test has Wide input data, then it is supplying data for most of the Input Data Model, hough perhaps limited to one asset class. This allows for calculation of a wider range of end results (e.g. market risk, credit risk liquidity risk) and requires wider knowledge in setting the input fields (e.g. modified duration for the duration approach to market risk, probability of default for IRB credit risk, and cashflow for liquidity reporting) , Wide input data is more affected by Test Suite Degradation as data structures in the case of  Input Data Model Evolution
+## Transactional Reporting
 
-Skinny Input Data
+**Regulatory Logic** for reporting transactions, often this is not **aggregation regulatory logic**, and calculations can be done separately per transaction, it may be multi-step
+
+## Statistical Reporting
+
+Some statistical reporting is Single Step as opposed to **multi-step regulatory logic** (i.e. there is not much calculation in between the **Input Data** and the output data, although often it will be **Aggregating Regulatory Logic**.
+
+## Prudential Regulatory Logic
+
+Prudential regulatory logic is often **Multi-Layer Regulatory Logic** , **Multi Step Regulatory Logic**, and  **Aggregating Regulatory Logic**
+
+## Narrow Input Data
+If a test has Narrow input data, then it is supplying data for just part of the **Input Data Model**. Tests with narrow input data are less affected by **Test Suite Degradation**  in the case of ** Input Data Model Evolution** .Tests that focus on **Narrow Regulatory Logic **can make use of Narrow Input Data.
+
+# Wide Input Data
+
+If a test has wide input data, then it is supplying data for most of the **Input Data Model**, though perhaps limited to one asset class. This allows for calculation of a wider range of end results (e.g. market risk, credit risk liquidity risk) and requires wider knowledge in setting the input fields (e.g. modified duration for the duration approach to market risk, probability of default for IRB credit risk, and cashflow for liquidity reporting) , Wide input data is more affected by **Test Suite Degradation**  in the case of  **Input Data Model Evolution**
+
+## Skinny Input Data
+
 	Skinny input data is where we try to focus on providing one or two  trade/position/transaction as input data for a test. Failure of a test with skinny input data gives very specific information on what failed 
-Fat Input Data
-	Fat Input data is where in one test we provide a large set of trades/transaction/positions covering a wider range of inputs into one test. Failure might give less specific information. FataInut Data can be useful in Regression Tests. As is is likely to cover more processing and more input data types Fat Input Data is more affected by Test Suite Degradation as data structures in the case of  Input Data Model Evolution and Regulatory Logic Evolution. 
-Narrow Expected Results
-	Expected Results which cover a small set of results of the Output Data Model. For example the expected result of one report cell. This can be good for Narrow Regulatory Logic, and Test Accountability when an expert knows one set of results well. The combination of Narrow Expected Results and Narrow Regulatory Logic can give clarity to Test Coverage as it can focus on covering just one scenario in a Scenario Taxonomy (e.g market risk capital charge, for bonds, using the modified duration approach). It is less affected by Test Suite Degradation as a result of Report Structure Evolution .  If  a small output is likely to be executing less of the Regulatory Logic it is also less affected by Test Suite Degradation  as a result of Regulatory Logic Evolution .  
-Wide Expected Results
-	Wide Expected Results are expected results which populate a wide range of items in the Output Data Model . These can be useful for Regression Tests .  Wide Expected Results are testing more paths through the regulatory logic and so are more affected by Test Suite Degradation as a result of Regulatory Logic Evolution  and Report Structure Evolution. Wide expected Results can sometimes pollute a test by executing logic that is not in the primary purpose of a test.
 
-Test Accountability
-Testing is difficult and requires a mixture of regulatory knowledge and knowledge of data structures.  A single test can evolve in a haphazard way if not controlled, and the reason for a particular test may go undocumented, and it may be tricky to say who is the owner or authority on a test. This can lead to a lack of trust in a test suite. For single tests which test Narrow Regulatory Logic and provide Narrow Expected Results with Skinny Input Data, and Expected Results aimed a testing one specific Scenario in a Scenario Taxonomy (e.g. Credit  Risk for CDS with Securities netting using the comprehensive approach to credit Risk mitigation ) are easier to assign to someone who is an expert in that exact field (who is more likely to accept accountability as the test only tests what they are expert in). Test Review by other experts in that specific field also provides a shared accountability, and greater confidence in a test.
-Test Review
-Test Review provides a means for different eyes to give views on a test, this is easier whe the test is on Narrow Regulatory Logic
+## Fat Input Data
 
-Narrow Regulatory Logic
-	Regulatory Logic can be considered as many possible paths through a set of logic resulting in multiple outputs (e.g. report cells). Within regulatory logic there are often many conditional aspects (e.g. do this for an-balance, that for off-balance) and often optional choices (e.g. the simple or comprehensive approach to credit risk mitigation) . Many of these paths are executed when we run regulatory logic. A test for narrow regulatory logic aims a to isolate one path or one small set of possible paths. A test of Narrow Regulatory Logic with Narrow Output Test Data is good at ticking offone precise part of a detailed Scenario Taxonomy with confidence IF it has Expected Results as Domain Tests. Just knowing that an execution path run may be useful, but not knowing if the result is correct (or just knowing that it gave the same result as last time) does not provide faith in the test.
-Test Coverage
-	Test Coverage is a measure against a Scenario Taxonomy which reflects how much of the taxonomy has associated tests.
-Calculation Regulatory Logic
-	Some regulatory logic defines how calculations should be done (like the calculation of market price)
-Workflow Regulatory Logic
+	Fat Input data is where in one test we provide a large set of trades/transaction/positions covering a wider range of inputs into one test. Failure might give less specific information. Fata Input Data can be useful in **Regression Tests**. As is is likely to cover more processing and more input data types Fat Input Data is more affected by **Test Suite Degradation** as  in the case of  **Input Data Model Evolution** and **Regulatory Logic Evolution**. 
+
+## Narrow Expected Results
+
+**Expected Results** which cover a small set of results of the **Output Data Model**. For example the expected result of one **report cell**. This can be good for **Narrow Regulatory Logic**, and **Test Accountability **when an expert knows one set of results well. The combination of Narrow Expected Results and **Narrow Regulatory Logic** can give clarity to **Test Coverage** as it can focus on covering just one scenario in a **Scenario Taxonomy** (e.g market risk capital charge, for bonds, using the modified duration approach). It is less affected by **Test Suite Degradation** as a result of **Report Structure Evolution** .  If  a small output is likely to be executing less of the **Regulatory Logic** it is also less affected by Test Suite Degradation  as a result of **Regulatory Logic Evolution** .  
+
+## Wide Expected Results
+
+Wide Expected Results are expected results which populate a wide range of items in the** Output Data Model** . These can be useful for **Regression Tests** .  Wide Expected Results are testing more paths through the **regulatory logic **and so are more affected by **Test Suite Degradation** as a result of **Regulatory Logic Evolution**  and R**eport Structure Evolution**. Wide expected Results can sometimes pollute a test by executing logic that is not in the primary purpose of a test.
+
+## Test Accountability
+
+Testing is difficult and requires a mixture of regulatory knowledge and knowledge of data structures.  A single test can evolve in a haphazard way if not controlled, and the reason for a particular test may go undocumented, and it may be tricky to say who is the owner or authority on a test. This can lead to a lack of trust in a test suite. For single tests which test **Narrow Regulatory Logic** and provide **Narrow Expected Results** with **Skinny Input Data**, and **Expected Results** aimed a testing one specific **Test Scenario **in a** Test Scenario Taxonomy **(e.g. Credit  Risk for CDS with Securities netting using the comprehensive approach to credit Risk mitigation ) are easier to assign to someone who is an expert in that exact field (who is more likely to accept accountability as the test only tests what they are expert in). **Test Review** by other experts in that specific field also provides a shared accountability, and greater confidence in a test.
+
+## Test Review
+
+Test Review provides a means for different eyes to give views on a test, this is easier when the test is on **Narrow Regulatory Logic**
+
+## Narrow Regulatory Logic
+
+**Regulatory Logic** can be considered as many possible paths through a set of logic resulting in multiple outputs (e.g. report cells). Within regulatory logic there are often many conditional aspects (e.g. do this for an-balance, that for off-balance) and often optional choices (e.g. the simple or comprehensive approach to credit risk mitigation) . Many of these paths are executed when we run regulatory logic. A test for narrow regulatory logic aims a to isolate one path or one small set of possible paths. A test of Narrow Regulatory Logic with **Narrow Output Test Data ** is good at ticking offone precise part of a detailed **Test Scenario Taxonomy** with confidence IF it has Expected Results as **Domain Tests**. Just knowing that an execution path run may be useful, but not knowing if the result is correct (or just knowing that it gave the same result as last time) does not provide faith in the test.
+
+## Test Coverage
+	Test Coverage is a measure against a **Test Scenario Taxonomy** which reflects how much of the taxonomy has associated tests.
+
+## Calculation Regulatory Logic
+
+Some regulatory logic defines how calculations should be done (like the calculation of market price)
+
+## Workflow Regulatory Logic
+
 Some regulatory logic defines how which flow of processing should be done, like which set of credit risk processing logic should be applied, dependent upon the exposure class (one set of logic for government exposures, one for corporate exposures etc.) 
-Test Suite
-	A test suite id a group of tests
-Test Suite Degradation
-	Test Suites start to contain invalid test over time if they are not carefully maintained at the same time as input data models, regulatory logic, scenario taxonomies, and output data structures are evolving.
-Test Validation
-	The validation of a test to check if it is referring to input data model items, output data model items, or  scenarios which are no longer existing or have had important changes in meaning that could affect any associated expected results.
-Partial Test Suite Degradation	
-	As structures and logic and requirements change it is highly likely that some tests in a test suite  become invalid but not all tests. It is good to know which are still valid in order to maintain faith in a test suite. The rate of degradation depends on the testing approach as some are more affected by evolution of structures and logic and requirements
-Input Data Model evolution
-	Input Data models change over time, this is more likely ina harmonised Data Model than a Specific Data Model
-Report Structure Evolution
-	Report Structures Change over time
-Regulatory Text evolution
-	Regulatory text evolves over time with changes made by regulators
-Regulatory Logic Evolution
-	As Regulatory text changes, so Regulatory Logic changes
-Scenario Taxonomy Evolution
-	As Regulatory Logic changes, so the Scenario Taxonomy should change to reflect the new 
-Cascading Dependencies
-	Regulatory text changes affect regulatory logic, which affects scenario taxonomies which affect test definitions, which (along with input data structure changes and report structure changes) affect tests. Importantly at each stage of this cascade we only invalidate some of the next change. The addition of one line of regulatory text is unlikely to invalidate all of a scenario taxonomy. It is good (and possible) to determine what is affected and what is not.
 
-Test Data Re-use
-	Multiple tests might reuse the same data, or similar data
-Example Test data
-	It is useful to have some reusable snippets of test data which are useful across tests, such as a standard loan 
-Wide Test Example Data
-	A Template may choose to have the field relevant to many different scenarios (like market risk, liquidity risk, and counterparty risk), but this requires expertise in a large part of the data model. Or it could have just some.
-Immutable Test Data
-	It is important that if multiple Tests use the same test data that the effects of changing that single piece of Test Data are understood. An easy way of manging this is to say that the shared test data is never changed. In this case A new version of the example data could be made but exiting test should still point to the unchanged previous version. It may be adviable to decide which tests should be changed explicitly to point to the new data.
+## Test Suite
 
-Cookie Cutter Input Data
- It is possible to have a set of example data (wide or narrow) which acts as useful example data but is never referred to directly. In this case we can use that example data as a template, copy it and amend the copy as we like and use the copied amended unchangeable version in our tests.
-Note that as input Data Model changes, the useful example data may become out of data if not maintained properly in line with the Input Data Model.
+A test suite is a group of tests
 
-Versioned Test Suites
-It makes sense for test suites to have versions. It can e quite acceptable that some many of the test in a new version are test from the previous version, and not copies of tests from a previous version (i.e. they retain the same ID)
-Centrally Managed Test Data
-	It can be useful to maintain data centrally in a way that is  accessible to testers, domain experts and developers. Tests that are not centrally available because they are combined into the technical code base can be difficult for no technical users to make use of and to provide input to.
-Test with Live Data
-	Exports of Live Data from banking system can be useful input data as they are likely to cover the range of products that a bank uses. This can be useful as a Regression test. However, it suffers from some of the same drawback of Fat Data if used as one block. If split into smaller pieces, it may be hard to assign to a specific point in a Scenario Taxonomy, as the test is not designed for that scenario. If not further cut down it may suffer form some disadvantage of Wide Input Data . 
-If the live data came from actual regulatory systems, then the output may be useful for testing a different regulatory system , which is best if it can be associated with a scenario in a taxonomy. This may require mapping of different input Data Models which may be time consuming.
-Live test data may make good input for Cookie Cutter Input Data
+## Test Suite Degradation
 
-Tests Without Defined Data Model
-We may have the case where we have a Scenario for a Scenario Taxonomy, but we do not have a complete (or even any) data model, this makes the provision of Input Data difficult. In this case a speculative model may be o some use using well know terms like currency, interest rate, counterparty ID, but his has limitation, especially with any form of automated testing such as continuous integration.
+Test Suites start to contain invalid test over time if they are not carefully maintained at the same time as **Input Data Models**, **Regulatory Logic**, **Test Scenario Taxonomies**, and **Output Data Structures** are evolving.
+
+## Test Validation
+
+The validation of a test to check if it is referring to **Input Data Model items, Output Data Structure items, or  Test Scenarios** which are no longer existing or have had important changes in meaning that could affect any associated **Expected Results**.
+
+## Partial Test Suite Degradation	
+
+As structures and logic and requirements change it is highly likely that some tests in a test suite  become invalid but not all tests. It is good to know which are still valid in order to maintain faith in a test suite. The rate of degradation depends on the testing approach as some are more affected by evolution of structures and logic and requirements
+
+## Input Data Model evolution
+
+**Input Data models **change over time, this is more likely in a **Harmonised Data Model** than a S**pecific Data Model**
+
+## Report Structure Evolution
+
+Report Structures Change over time
+
+## Regulatory Text evolution
+
+**Regulatory text** evolves over time with changes made by regulators
+
+## Regulatory Logic Evolution
+
+As ** Regulatory Text** changes, so Regulatory Logic changes
+
+## Scenario Taxonomy Evolution
+
+As **Regulatory Logic** changes, so the **Test Scenario Taxonomy** should change to reflect the new logic
+
+## Cascading Dependencies
+
+Regulatory text changes affect **Regulatory Logic**, which affects **Test Scenario Taxonomies** which affect ** Test Definitions**, which (along with **Input Data Model** changes and **Report Structure** changes) affect tests. Importantly at each stage of this cascade we only invalidate some of the next change. The addition of one line of regulatory text is unlikely to invalidate all of a scenario taxonomy. It is good (and possible) to determine what is affected and what is not.
+
+## Test Data Re-use
+
+Multiple tests might reuse the same data, or similar data
+
+## Example Test data
+
+It is useful to have some reusable snippets of** Input Test Data **which are useful across tests, such as a standard loan 
+
+## Wide Test Example Data
+
+A Template may choose to have the input fields relevant to many different scenarios (like market risk, liquidity risk, and counterparty risk), but this requires expertise in a large part of the Input Data Model. Or it could have just some.
+
+## Immutable Test Data
+
+It is important that if multiple **Tests **use the same **Input Test Data** that the effects of changing that single piece of Test Data are understood. An easy way of manging this is to say that the shared test data is never changed. In this case a new version of the example data could be made but existing tests should still point to the unchanged previous version. It may be advisable to decide which tests should be carefully changed explicitly to point to the new version of some Input test Data.
+
+****Cookie Cutter Input Data
+
+ It is possible to have a set of **Example Test Data** (wide or narrow) which acts as useful example data but is never referred to directly. In this case we can use that example data as a template, copy it and amend the copy as we like and use the copied amended unchangeable version in our tests.
+Note that as and **Input Data Model** changes, the useful example data may become out of data if not maintained properly in line with the Input Data Model.
+
+## Versioned Test Suites
+
+It makes sense for test suites to have versions. It can be quite acceptable that some of the tests in a new version of a test suite are test from the previous version, and not just copies of tests from a previous version (i.e. they retain the same ID)
+
+## Centrally Managed Test Data
+
+It can be useful to maintain data centrally in a way that is  accessible to testers, domain experts and developers. Tests that are not centrally available because they are combined into the technical code base can be difficult for no technical users to make use of and to provide feedback upon.
+
+## Test with Live Data
+
+Exports of live data from banking system can be useful input data as they are likely to cover the range of products that a bank uses. This can be useful as a **Regression test**. However, it suffers from some of the same drawback of ## Fat Data if used as one block. If split into smaller pieces, it may be hard to assign to a specific point in a **Test Scenario Taxonomy**, as the test is not designed for that **Test Scenario**. If not further cut down it may suffer form some disadvantage of **Wide Input Data** . 
+
+If the live data came from actual regulatory systems, then the output may be useful for testing a different regulatory system , which is best if it can be associated with a scenario in a taxonomy. This may require mapping of different **Input Data Models** which may be time consuming.
+Live test data may make good input for **Cookie Cutter Input Data**
+
+## Tests Without Defined Data Model
+
+We may have the case where we have a **Test Scenario**  but we do not have a complete (or even any) data model, this makes the provision of **Test Input Data** difficult. In this case a speculative model may be of some use using well know terms like currency, interest rate, counterparty ID, but his has limitation, especially with any form of automated testing such as continuous integration.
