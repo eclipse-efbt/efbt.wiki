@@ -184,11 +184,11 @@ If a test has wide input data, then it is supplying data for most of the **Input
 
 ## Skinny Input Data
 
-	Skinny input data is where we try to focus on providing one or two  trade/position/transaction as input data for a test. Failure of a test with skinny input data gives very specific information on what failed 
+Skinny input data is where we try to focus on providing one or two  trade/position/transaction as input data for a test. Failure of a test with skinny input data gives very specific information on what failed
 
 ## Fat Input Data
 
-	Fat Input data is where in one test we provide a large set of trades/transaction/positions covering a wider range of inputs into one test. Failure might give less specific information. Fata Input Data can be useful in **Regression Tests**. As is is likely to cover more processing and more input data types Fat Input Data is more affected by **Test Suite Degradation** as  in the case of  **Input Data Model Evolution** and **Regulatory Logic Evolution**. 
+Fat Input data is where in one test we provide a large set of trades/transaction/positions covering a wider range of inputs into one test. Failure might give less specific information. Fata Input Data can be useful in **Regression Tests**. As is is likely to cover more processing and more input data types Fat Input Data is more affected by **Test Suite Degradation** as  in the case of  **Input Data Model Evolution** and **Regulatory Logic Evolution**. 
 
 ## Narrow Expected Results
 
@@ -277,7 +277,7 @@ A Template may choose to have the input fields relevant to many different scenar
 
 It is important that if multiple **Tests **use the same **Input Test Data** that the effects of changing that single piece of Test Data are understood. An easy way of manging this is to say that the shared test data is never changed. In this case a new version of the example data could be made but existing tests should still point to the unchanged previous version. It may be advisable to decide which tests should be carefully changed explicitly to point to the new version of some Input test Data.
 
-****Cookie Cutter Input Data
+## Cookie Cutter Input Data
 
  It is possible to have a set of **Example Test Data** (wide or narrow) which acts as useful example data but is never referred to directly. In this case we can use that example data as a template, copy it and amend the copy as we like and use the copied amended unchangeable version in our tests.
 Note that as and **Input Data Model** changes, the useful example data may become out of data if not maintained properly in line with the Input Data Model.
@@ -292,7 +292,7 @@ It can be useful to maintain data centrally in a way that is  accessible to test
 
 ## Test with Live Data
 
-Exports of live data from banking system can be useful input data as they are likely to cover the range of products that a bank uses. This can be useful as a **Regression test**. However, it suffers from some of the same drawback of ## Fat Data if used as one block. If split into smaller pieces, it may be hard to assign to a specific point in a **Test Scenario Taxonomy**, as the test is not designed for that **Test Scenario**. If not further cut down it may suffer form some disadvantage of **Wide Input Data** . 
+Exports of live data from banking system can be useful input data as they are likely to cover the range of products that a bank uses. This can be useful as a **Regression test**. However, it suffers from some of the same drawback of **Fat Data** if used as one block. If split into smaller pieces, it may be hard to assign to a specific point in a **Test Scenario Taxonomy**, as the test is not designed for that **Test Scenario**. If not further cut down it may suffer form some disadvantage of **Wide Input Data** . 
 
 If the live data came from actual regulatory systems, then the output may be useful for testing a different regulatory system , which is best if it can be associated with a scenario in a taxonomy. This may require mapping of different **Input Data Models** which may be time consuming.
 Live test data may make good input for **Cookie Cutter Input Data**
