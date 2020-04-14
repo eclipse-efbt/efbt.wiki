@@ -241,9 +241,9 @@ The validation of a test to check if it is referring to **Input Data Model items
 
 As structures and logic and requirements change it is highly likely that some tests in a test suite  become invalid but not all tests. It is good to know which are still valid in order to maintain faith in a test suite. The rate of degradation depends on the testing approach as some are more affected by evolution of structures and logic and requirements
 
-## Input Data Model evolution
+## Input Data Model Evolution
 
-**Input Data models **change over time, this is more likely in a **Harmonised Data Model** than a S**pecific Data Model**
+**Input Data models** change over time, this is more likely in a **Harmonised Data Model** than a **Specific Data Model**
 
 ## Report Structure Evolution
 
@@ -279,7 +279,7 @@ A Template may choose to have the input fields relevant to many different scenar
 
 ## Immutable Test Data
 
-It is important that if multiple **Tests **use the same **Input Test Data** that the effects of changing that single piece of Test Data are understood. An easy way of manging this is to say that the shared test data is never changed. In this case a new version of the example data could be made but existing tests should still point to the unchanged previous version. It may be advisable to decide which tests should be carefully changed explicitly to point to the new version of some Input test Data.
+It is important that if multiple **Tests**use the same **Input Test Data** that the effects of changing that single piece of Test Data are understood. An easy way of manging this is to say that the shared test data is never changed. In this case a new version of the example data could be made but existing tests should still point to the unchanged previous version. It may be advisable to decide which tests should be carefully changed explicitly to point to the new version of some Input test Data.
 
 ## Cookie Cutter Input Data
 
