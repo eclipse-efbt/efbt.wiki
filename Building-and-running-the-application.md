@@ -122,10 +122,7 @@ The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project ne
 
 Download this jar file from https://sourceforge.net/projects/jackcess/files/ .
 
-Add it to the build path by right clicking on org.eclipse.efbt.bird.component.rules_and_data_structures_manager project
-![acessproject](https://github.com/eclipse/efbt/blob/develop/build_documentation/birdAccess.PNG)
- 
-and choosing build path -> configure build path, then in the Libraries Tab choose 'add external Jar', add the saved jar file and choose ‘Apply and Close’
+Add it to the build path by right clicking on org.eclipse.efbt.bird.component.rules_and_data_structures_manager project and choosing build path -> configure build path, then in the Libraries Tab choose 'add external Jar', add the saved jar file and choose ‘Apply and Close’
  
 ![add_external_jar](https://github.com/eclipse/efbt/blob/develop/build_documentation/addexternaljar.PNG)
 So after you should see : 
