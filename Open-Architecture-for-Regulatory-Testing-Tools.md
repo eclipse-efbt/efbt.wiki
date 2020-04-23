@@ -4,7 +4,7 @@
 
 The BIRD project sets out one data model for use in many regulations, usable by any financial institutions reporting in line with these regulations. This can replace a more siloed approach to individual vendors and banks making their own data models for regulatory logic , and in turn can  replace siloed testing. This brings opportunities in shared testing, standards in testing and tools for the testing standard.
 
-Regulatory Testing is a complex field, we go over some of the concerns in the wiki document "Regulatory Testing Pattern Catalogue"
+Regulatory Testing is a complex field, we go over some of the concerns in the wiki document [Regulatory Testing Pattern Catalog](https://github.com/eclipse/efbt/wiki/Regulatory-Testing-Pattern-Catalog) 
 
 In the Eclipse Free Bird Tools we set out  an "Open Architecture For Regulatory Testing Tools" (OA4RTT), the aim is to set one useful standard, managed in a vendor neutral way under governance of the Eclipse Foundation,  and this allows companies to provide interoperable , interchangeable,  tools to meet the standard. This standard also allows for more sharing of test cases as test cases which meet the standard should be usable in different tools that support the standard.
 
