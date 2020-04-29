@@ -224,8 +224,8 @@ You should see one of many visual representations from Eclipse Free BIRD Tools:
  
 ![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/country.PNG)
 
-you can do the same with the example processing element of the functional_modules.functional_module file in 
-the org.eclipse.efbt.oa4rr.example.testing project under the example/extra directory
+you can do the same with the example processing element of the functional_modules.functionality_module file in 
+the org.eclipse.efbt.oa4rtt.example.testing project under the example/extra directory
 
 ![show diagram2](https://github.com/eclipse/efbt/blob/develop/build_documentation/exampleProcessing.PNG)
 
