@@ -84,27 +84,39 @@ In theory, this can be done for the projects in any order (and there will be tem
 
 module_management
 
-column_structures
+input_data_structures
 
-report_structures
+deep_structure
+
+column_structures
 
 column_structured_data
 
+output_data_structures
+
+report_structures
+
 functions
 
-regulatory_text
+requirements_text
 
 spreadsheet_lineage
 
-functional_breakdown
+functionality_breakdown
 
-executable_logic
+Dataset_based_functional_domain_breakdown
 
-requirements_environments
+report_based_report_based_functional_domain_breakdown
+
+technical_specification_breakdown
 
 execution_environment
 
-test_definitions
+test_definition
+
+requirements_based_test_definition
+
+structural_change_test_definitions
 
 test
 
