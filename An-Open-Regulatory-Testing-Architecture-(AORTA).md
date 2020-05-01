@@ -1,4 +1,4 @@
-# Open Architecture for Regulatory Testing Tools
+# An Open Regulatory Testing Architecture (AORTA)
 
 ## Introduction
 
@@ -6,10 +6,10 @@ The BIRD project sets out one data model for use in many regulations, usable by 
 
 Regulatory Testing is a complex field, we go over some of the concerns in the wiki document [Regulatory Testing Pattern Catalog](https://github.com/eclipse/efbt/wiki/Regulatory-Testing-Pattern-Catalog) 
 
-In the Eclipse Free Bird Tools we set out  an "Open Architecture For Regulatory Testing Tools" (OA4RTT), the aim is to set one useful standard, managed in a vendor neutral way under governance of the Eclipse Foundation,  and this allows companies to provide interoperable , interchangeable,  tools to meet the standard. This standard also allows for more sharing of test cases as test cases which meet the standard should be usable in different tools that support the standard.
+In the Eclipse Free Bird Tools we set out  "An Open Regulatory Testing Architecture" (AORTA), the aim is to set one useful standard, managed in a vendor neutral way under governance of the Eclipse Foundation,  and this allows companies to provide interoperable , interchangeable,  tools to meet the standard. This standard also allows for more sharing of test cases as test cases which meet the standard should be usable in different tools that support the standard.
 
 ## Definition
-The Open Architecture For Regulatory Testing Tools  is described using 2 things:
+AORTA  is described using 2 things:
 
 1.) A Model, this is a UML class diagram with no methods operation functions
 
@@ -17,7 +17,7 @@ The Open Architecture For Regulatory Testing Tools  is described using 2 things:
 
 ## Java  skeleton
 
-It is the goal of the Open Architecture For Regulatory Testing Tools  that tools implementing the architecture can be implemented in multiple technologies , e.g. webservices and Python.
+It is the goal of the AORTA  that tools implementing the architecture can be implemented in multiple technologies , e.g. webservices and Python.
 
 Within the Eclipse Free BIRD Tools project we provide an example of the interfaces using Java, and  a way of generating a java class per UML class using Ecore (Ecore is an implementation of Essential Meta Object Facility , an OMG standard for model driven engineering).
 
@@ -27,4 +27,4 @@ For now this Java Skeleton is the definition of the open architecture , but this
 
 ## BIRD Integration
 
-Within the Eclipse Free BIRD Tools project we provide a java implementation of BIRD specific components which meet the Open Architecture for Regulatory Testing Tools , this does have an implementation of some of the interfaces.
+Within the Eclipse Free BIRD Tools project we provide a java implementation of BIRD specific components which meet the AORTA specification, this does have an implementation of some of the interfaces.
