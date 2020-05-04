@@ -20,7 +20,7 @@ The most relevant artefacts are:
 
 •	Test reviews
 
-Alongside the model we provide a standard way to persist the instances of the model as XML matching an XSD structure which matches the UML. As XML and XSD is ubiquitous it provides a great way to distribute and share tests and allows different software engines to use/navigate/edit/analyses the testing artefacts.
+Alongside the model we provide a standard way to persist the instances of the model as XML matching an XSD structure which matches the UML. As XML and XSD is ubiquitous it provides a great way to distribute and share tests and allows different software engines to view/navigate/edit/analyses the testing artefacts.
 
 We also provide a matching Ecore version of the model which allows for the generation of Java Objects matching the UML model, these objects can be created automatically from the XML matching the XSD. We provide an open source reference implementation for creating and navigating instances of the model based on stable open source model editors which are part of the Ecore based Eclipse Modelling Framework. The edited Java objects can be persisted as XML matching th3e relevant XSD.
 
