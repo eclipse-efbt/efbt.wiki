@@ -1,30 +1,35 @@
 # An Open Regulatory Testing Architecture (AORTA)
 
-## Introduction
+Aorta is a framework designed specifically for the challenges of testing regulatory calculations, specifically it is designed for testing any calculation engine which runs the logic of the  ECB’s BIRD project. The BIRD project covers multiple European regulations, with one datamodel. Given the wide scope of the BIRD project, AORTA may well be useful also for testing many other regulatory calculation engines.
 
-The BIRD project sets out one data model for use in many regulations, usable by any financial institutions reporting in line with these regulations. This can replace a more siloed approach to individual vendors and banks making their own data models for regulatory logic , and in turn can  replace siloed testing. This brings opportunities in shared testing, standards in testing and tools for the testing standard.
+AORTA takes a model driven approach, describing all testing artefacts and their relationships in a UML class diagram (attributes and class relationships only, no functions)
 
-Regulatory Testing is a complex field, we go over some of the concerns in the wiki document [Regulatory Testing Pattern Catalog](https://github.com/eclipse/efbt/wiki/Regulatory-Testing-Pattern-Catalog) 
+The most relevant artefacts are:
 
-In the Eclipse Free Bird Tools we set out  "An Open Regulatory Testing Architecture" (AORTA), the aim is to set one useful standard, managed in a vendor neutral way under governance of the Eclipse Foundation,  and this allows companies to provide interoperable , interchangeable,  tools to meet the standard. This standard also allows for more sharing of test cases as test cases which meet the standard should be usable in different tools that support the standard.
+•	Data structures 
 
-## Definition
-AORTA  is described using 2 things:
+•	Test definitions 
 
-1.) A Model, this is a UML class diagram with no methods operation functions
+•	Input test data  
 
-2.) A set of components interfaces. These are a group of function call interfaces (with no implementation) grouped into components. The function calls may use elements of the model as types in the function signatures.
+•	Expected results 
 
-## Java  skeleton
+•	Regulatory references
 
-It is the goal of the AORTA  that tools implementing the architecture can be implemented in multiple technologies , e.g. webservices and Python.
+•	Regulatory reports and cells
 
-Within the Eclipse Free BIRD Tools project we provide an example of the interfaces using Java, and  a way of generating a java class per UML class using Ecore (Ecore is an implementation of Essential Meta Object Facility , an OMG standard for model driven engineering).
+•	Test reviews
 
-The project files related to the Open Architecture For Regulatory Testing Tools  all start with org.eclipse.efbt.oa4rr . project files  with the word 'component' show the component interfaces, the projects with the word 'model' in the name are for the model. Note that the component interfaces do not have an implementation of the interface, just a definition of the interface.
+Alongside the model we provide a standard way to persist the instances of the model as XML matching an XSD structure which matches the UML. As XML and XSD is ubiquitous it provides a great way to distribute and share tests and allows different software engines to use/navigate/edit/analyses the testing artefacts.
 
-For now this Java Skeleton is the definition of the open architecture , but this will change shortly.
+We also provide a matching Ecore version of the model which allows for the generation of Java Objects matching the UML model, these objects can be created automatically from the XML matching the XSD. We provide an open source reference implementation for creating and navigating instances of the model based on stable open source model editors which are part of the Ecore based Eclipse Modelling Framework. The edited Java objects can be persisted as XML matching th3e relevant XSD.
 
-## BIRD Integration
+What are the advantages of storing testing artefacts as a model?
 
-Within the Eclipse Free BIRD Tools project we provide a java implementation of BIRD specific components which meet the AORTA specification, this does have an implementation of some of the interfaces.
+1.	When we have change in data structure we can highlight which input test data are affected (as test data is linked to data structures).
+2.	There is more opportunity to analyse tests for coverage.
+3.	There is better navigation of tests (e.g. which test is related to that regulatory article).
+4.	We have an organised way to record test reviews.
+5.	We can create an easier way to type in test data, and have it verified against the datastructures.
+6.	There is a way to annotate tests with regulatory text or requirements, this helps greatly with test review.
+7.	With a  standard definition of tests, stored in XML  , we allow  different software execution engines to use one standard for test definitions, and return one standard of executed test. This separates the concerns of managing tests and running tests using a clean interface.
