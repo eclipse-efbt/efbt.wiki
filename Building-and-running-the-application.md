@@ -120,7 +120,15 @@ structural_change_test_definitions
 
 test
 
+requirements_artefacts
+
+bdd_test_definitions
+
 bird_artefacts
+
+
+
+
 
 
 While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be built and not have red crosses describing compile errors.
