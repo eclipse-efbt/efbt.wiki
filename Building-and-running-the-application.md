@@ -2,7 +2,7 @@
 #  Build Instructions for Eclipse Free BIRD Tools
 
 This document describes the steps to build and run the Eclipse Free BIRD Tools (efbt) project.
-It is split into 4 steps, some of these are automated, some are manual but are planned for automation in the future.
+It is split into 5 steps, some of these are automated, some are manual but are planned for automation in the future.
 
 1. Set up the development environment.
 2. Create the Java files from the aorta ecore files.
@@ -72,15 +72,16 @@ Close the welcome screen.
 The model perspective should be opon, in which case you will see a model explore tab on the left.
 Withibn the model explorer right click on import , then choose 'existing Gradle Project' and click next
 
-[importGradleProject.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_importGradleProject.PNG)
+
 
 choose the efbt directory under the git repository, the git repor is called efbt by default, so you will probably import form efbt\efbt, for example
 
-[chooseGradleProject.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_chooseGradleProject.PNG)
 
 click Next. The standrd workspaces are usually fine, u tyou may want to override Java home to point to your JDK (not just JRE), this will be the directory above bin in the JDK install. Click finish, you should see a file layout like this:
 
-[filelayout.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_filelayout.PNG)
 
 ## Create the Java files from the Aorta Ecore Model files
 
@@ -92,7 +93,8 @@ The project org.eclipse.efbt.aorta.model is responsable for describing the Aorta
  The model directory in this project has some .ecore files which represent a model, and one .genmodel which generates java classes from the .ecore models.
 the .genmodel can be run by double-clicking it to open it (it will open in the top right panel), then right-clicking on the root element in the top right panel and choosing "generate model code". 
 
-[genmodel.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_genmodel.PNG)
+
 
 You should see emf-gen directory appear in the project.
 
@@ -100,15 +102,21 @@ You should see emf-gen directory appear in the project.
 
 Open the gradle task for shodowJAr in org.eclipse.efbt.aorta.ide, right click it and choose 'run Gradle Tasks' see task below:
 
-[runShadowJarTask.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_runShadowJarTask.PNG)
+
+
 
 You can open the gradel executions tab to see the progress 
 
-[seeSadowJarExecution.PNG]
+
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_seeSadowJarExecution.PNG)
+
 
 and check out the produced jar in the directory efbt\org.eclipse.efbt.aorta.ide\build  
 
-[seeJar.PNG]
+
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_seeJar.PNG)
+
 
 ## import the bird projects
 
@@ -117,7 +125,9 @@ org.eclipse.efbt.aorta.example.testing, org.eclipse.efbt.aorta.ui.sirius.testman
 
 you should then see a project for each of these as below:
 
-[saveArtefacts.PNG]
+
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_saveArtefacts.PNG)
+
 
 Inside the imprted project org.eclipse.efbt.bird.model, open the file model\birdArtefacts.genmodel. Right click on this and choose 'generate model code'. you should see an emf-gen directory created under org.eclipse.efbt.bird.model with the java code for the model.
 
@@ -135,7 +145,8 @@ So after you should see :
 
 For 2 of the projects (org.eclipse.efbt.aorta.ide org.eclipse.efbt.aorta you will still see red markers against them, these can be fixed by adding src-gen to the source folders. To do this right click on the project and choose build path -> configure build path . then add src-gen to the src folders as below:
 
-[AddSrcGenFolder.PNG]
+![](https://github.com/eclipse/efbt/blob/develop/build_documentation/gg_AddSrcGenFolder.PNG)
+
 
 ## Run the application
 from top menu choose Run -> run configurations
