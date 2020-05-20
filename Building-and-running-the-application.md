@@ -1,4 +1,3 @@
-# !! currently being amended to reflect new build structure
 #  Build Instructions for Eclipse Free BIRD Tools
 
 This document describes the steps to build and run the Eclipse Free BIRD Tools (efbt) project.
