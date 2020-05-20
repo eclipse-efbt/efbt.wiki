@@ -5,9 +5,10 @@ This document describes the steps to build and run the Eclipse Free BIRD Tools (
 It is split into 4 steps, some of these are automated, some are manual but are planned for automation in the future.
 
 1. Set up the development environment.
-2. Create the Java files from the ecore files.
-3. Ensure the build path is correct.
-4. Run the application.
+2. Create the Java files from the aorta ecore files.
+3. Build Aorta and the langauge server for Aorta (which can be used in the web front end Eclipse Theia)
+4. Build Bird and its desktop user interface
+5. Run the desktop user interfae.
 
 If you have any problems with these setup steps feel free to ask for help by emailing  info@birdsoftwaresolutions.com
 
@@ -28,7 +29,7 @@ Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
 Run the downloaded exe.
 On the top left corner choose advanced mode and choose to keep the installer in a permanent location.
 A link should appear on your desktop if you are using windows.
-Click on <User Products>. Click on + in the top right, and then choose ‘browse file system’ to choose the following file from the ZIP that you downloaded and extracted from GitHub “efbt-develop\bundles\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup”
+Click on <User Products>. Click on + in the top right, and then choose ‘browse file system’ to choose the following file from the ZIP that you downloaded and extracted from GitHub “efbt-develop\efbt\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup”
 
 **Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
@@ -68,9 +69,9 @@ In the unlikely case that this fails these steps would need to be done manually.
 
 Close the welcome screen to see the folders.
 
-## Create the Java files from the Ecore Model files
+## Create the Java files from the Aorta Ecore Model files
 
-In future this will be done by an automated step (using the Maven build system) however we need to do it manually for now.
+In future this will be done by an automated step (using the Maven or Gradle build system) however we need to do it manually for now.
 
 We have several projects which are responsible for just one thing, defining part of the model.
 These projects have names starting with  org.eclipse.efbt.bird.model or org.eclipse.efbt.oa4rr.model.
