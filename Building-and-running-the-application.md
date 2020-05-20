@@ -7,7 +7,7 @@ It is split into 4 steps, some of these are automated, some are manual but are p
 1. Set up the development environment.
 2. Create the Java files from the aorta ecore files.
 3. Build Aorta and the langauge server for Aorta (which can be used in the web front end Eclipse Theia)
-4. Build Bird and its desktop user interface
+4. Build Bird Artefacts and its desktop user interface
 5. Run the desktop user interfae.
 
 If you have any problems with these setup steps feel free to ask for help by emailing  info@birdsoftwaresolutions.com
@@ -63,84 +63,65 @@ Click Next then Finish, Accept the licenses .
 If you are doing this for the first time it will take some time to download all the related stuff.
 
 When it is finished you can click finish in the Eclipse installer, you will see ‘Press Finish to close the dialogue.’
-An Eclipse workspace should open automatically, and it should execute startup tasks, which should set up a local git repository in the git sub directory of the installation directory you chose, it should clone the code from the GitHub website, and import it into Eclipse as folders. 
+An Eclipse workspace should open automatically, and it should execute startup tasks, which should set up a local git repository in the git sub directory of the installation directory you chose, it should clone the code from the GitHub website.
 
-In the unlikely case that this fails these steps would need to be done manually.
+##Import the Gradle project.
 
-Close the welcome screen to see the folders.
+Close the welcome screen.
+
+The model perspective should be opon, in which case you will see a model explore tab on the left.
+Withibn the model explorer right click on import , then choose 'existing Gradle Project' and click next
+
+[importGradleProject.PNG]
+
+choose the efbt directory under the git repository, the git repor is called efbt by default, so you will probably import form efbt\efbt, for example
+
+[chooseGradleProject.PNG]
+
+click Next. The standrd workspaces are usually fine, u tyou may want to override Java home to point to your JDK (not just JRE), this will be the directory above bin in the JDK install. Click finish, you should see a file layout like this:
+
+[filelayout.PNG]
 
 ## Create the Java files from the Aorta Ecore Model files
 
+
+
 In future this will be done by an automated step (using the Maven or Gradle build system) however we need to do it manually for now.
 
-We have several projects which are responsible for just one thing, defining part of the model.
-These projects have names starting with  org.eclipse.efbt.bird.model or org.eclipse.efbt.oa4rr.model.
-Each of these projects has a directory called model. The model directory will have some .ecore files which represent a model, and one .genmodel which generates java classes from the .ecore models.
-the .genmodel can be run by double-clicking it to open it (it will open in the top right panel), then right-clicking on the root element in the top right panel and choosing "generate all". 
+The project org.eclipse.efbt.aorta.model is responsable for describing the Aorta model.
+ The model directory in this project has some .ecore files which represent a model, and one .genmodel which generates java classes from the .ecore models.
+the .genmodel can be run by double-clicking it to open it (it will open in the top right panel), then right-clicking on the root element in the top right panel and choosing "generate model code". 
 
-![generate_all](https://github.com/eclipse/efbt/blob/develop/build_documentation/generateAll.PNG)
+[genmodel.PNG]
 
-You should see src directory appear in the project, and 3 other projects being created( with extensions .edit, .editor and .testing).
+You should see emf-gen directory appear in the project.
 
-In theory, this can be done for the projects in any order (and there will be temporary compile errors until they have all been done), but its best to do in the order of dependency which is:
+## Build the language serer
 
-module_management
+Open the gradle task for shodowJAr in org.eclipse.efbt.aorta.ide, right click it and choose 'run Gradle Tasks' see task below:
 
-input_data_structures
+[runShadowJarTask.PNG]
 
-deep_structure
+You can open the gradel executions tab to see the progress 
 
-column_structures
+[seeSadowJarExecution.PNG]
 
-column_structured_data
+and check out the produced jar in the directory efbt\org.eclipse.efbt.aorta.ide\build  
 
-output_data_structures
+[seeJar.PNG]
 
-report_structures
+## import the bird projects
 
-functions
+expand the efbt folder , and for the follwoing directories, right click them and choose 'import project' :
+org.eclipse.efbt.aorta.example.testing, org.eclipse.efbt.aorta.ui.sirius.testmanager, org.eclipse.efbt.bird.component.modelquery, org.eclipse.efbt.bird.component.rules_and_data_structures_manager,org.eclipse.efbt.bird.example,org.eclipse.efbt.bird.model,org.eclipse.efbt.bird.ui.sirius.
 
-requirements_text
+you should then see a project for each of these as below:
 
-spreadsheet_lineage
+[saveArtefacts.PNG]
 
-functionality_breakdown
+Inside the imprted project org.eclipse.efbt.bird.model, open the file model\birdArtefacts.genmodel. Right click on this and choose 'generate model code'. you should see an emf-gen directory created under org.eclipse.efbt.bird.model with the java code for the model.
 
-Dataset_based_functional_domain_breakdown
-
-report_based_report_based_functional_domain_breakdown
-
-technical_specification_breakdown
-
-execution_environment
-
-test_definition
-
-requirements_based_test_definition
-
-structural_change_test_definitions
-
-test
-
-requirements_artefacts
-
-bdd_test_definitions
-
-bird_artefacts
-
-
-
-
-
-
-While doing this the very bottom right corner should say building workspace, this should allow all workspaces to be built and not have red crosses describing compile errors.
-
-This completes the build of the generated java code.
-
-## Ensure build path is correct
-As we do not yet have an automated Maven build, for now we need to download 1 dependant jar files and it to the correct build path manually.
-
-The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project needs a jar file called jackcess-3.0.1 to compile.
+As we do not yet have this step in the build, for now we need to download 1 dependant jar files and it to the correct build path manually. The org.eclipse.efbt.bird.component.rules_and_data_structures_manager project needs a jar file called jackcess-3.0.1 to compile.
 
 Download this jar file from https://sourceforge.net/projects/jackcess/files/ .
 
@@ -152,6 +133,9 @@ So after you should see :
 ![jakcess added](https://github.com/eclipse/efbt/blob/develop/build_documentation/jacckess_added.PNG)
 
 
+For 2 of the projects (org.eclipse.efbt.aorta.ide org.eclipse.efbt.aorta you will still see red markers against them, these can be fixed by adding src-gen to the source folders. To do this right click on the project and choose build path -> configure build path . then add src-gen to the src folders as below:
+
+[AddSrcGenFolder.PNG]
 
 ## Run the application
 from top menu choose Run -> run configurations
@@ -198,8 +182,8 @@ Highlighted should be “Working tree”, click next.
 Choose deselect all.
 
 Select 
-org.eclipse.efbt.oa4rr.ui.sirius.testmanager
-org.eclipse.efbt.oa4rr.example.testing
+org.eclipse.efbt.aorta.ui.sirius.testmanager
+org.eclipse.efbt.aorta.example.testing
 org.eclipse.efbt.bird.ui.sirius
 org.eclipse.efbt.bird.example
 
@@ -235,7 +219,7 @@ You should see one of many visual representations from Eclipse Free BIRD Tools:
 ![show diagram](https://github.com/eclipse/efbt/blob/develop/build_documentation/country.PNG)
 
 you can do the same with the example processing element of the functional_modules.functionality_module file in 
-the org.eclipse.efbt.oa4rtt.example.testing project under the example/extra directory
+the org.eclipse.efbt.aorta.example.testing project under the example/extra directory
 
 ![show diagram2](https://github.com/eclipse/efbt/blob/develop/build_documentation/exampleProcessing.PNG)
 
