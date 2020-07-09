@@ -1,1 +1,1 @@
-Welcome to Eclipse Free BIRD Tools WIKI!
+Welcome to Eclipse Free BIRD Tools Wiki!
