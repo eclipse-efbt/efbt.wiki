@@ -7,5 +7,7 @@ The Eclipse Modelling framework has many open source libraries  for Navigation, 
 The logical Data Model Tools section of the Eclipse Free BIRD tools aims to create the following 3 components:
 
 1.)	A translator from Logical Data Models defined in Oracle SQLDeveloper into Ecore models (Ecore is the model representation used in the Eclipse Modelling Framework, based on the Object Management Groups Essential Meta Object Facility Standard)
+
 2.)	A translator from Logical Data Models in Ecore into the BIRD Access Database format which is consistent with the ECB’s SDD.
+
 3.)	A model refactoring tool, based upon the Eclipse EDapt project,  which allows Models to be refactored (e.g from normalized to denormalized), and creates a set of VTL transformations which is aligned with the  refactoring.
