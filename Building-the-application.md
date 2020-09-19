@@ -1,6 +1,8 @@
-clone the github repository into a directory 
+To build the application you should:
 
-run the following commands:
+Clone the github repository into a directory.
+
+Run the following commands:
 
 cd org.eclipse.efbt.cocamo.core
 
