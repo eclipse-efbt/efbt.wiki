@@ -84,6 +84,8 @@ This will give a list of features, search for Sirius, then find the specifier en
 
 Then install it by clicking thought the screens with default choices and accepting the license.
 
+Restart the application when requested.
+
 
 
 
