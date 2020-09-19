@@ -1,3 +1,5 @@
+# currently under construction, images to be added shortly.
+
 Eclipse Free BIRD Tools can run as a plugin for the popular Eclipse IDE.
 
 To get started we can install a basic install of Eclipse IDE like this:
@@ -77,7 +79,7 @@ To make use of special visual features and navigations we should install another
 
 Here we go again to help -> install software. Then we choose the location as eclipse site for the current release of eclipse, it will already exist in the list.
 
-This will give  alist of features, search for Sirius, then find the specifier environment and select it. like this:
+This will give a list of features, search for Sirius, then find the specifier environment and select it. like this:
 
 
 Then install it by clicking thought the screens with default choices and accepting the license.
