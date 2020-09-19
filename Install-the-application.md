@@ -1,4 +1,4 @@
-# currently under construction, images to be added shortly.
+# This page is currently under construction, images to be added shortly.
 
 Eclipse Free BIRD Tools can run as a plugin for the popular Eclipse IDE.
 
