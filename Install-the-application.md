@@ -12,25 +12,31 @@ Choose "Download 64-bit"
 
 Choose Download which will download the Eclipse Installer.
 
-run the installer. You might need admin privileges for this.
+Run the installer. You might need admin privileges for this.
 
-Click on the 3 bars on the top right hand corner of the installer, and choose "Advanced Mode"
+Click on the 3 bars on the top right-hand corner of the installer, and choose "Advanced Mode" 
+
+![advanced_mode](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/advanced_mode.PNG)
 
 You will be asked if you want to keep the installer in one place, it is up to you.
 
- the product "Eclipse Platform", Choose "Latest Release",  Select a JRE  as shown below:
+the product "Eclipse Platform", Choose "Latest Release",  Select a JRE  as shown below:
+
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/InstallerChoices.PNG)
 
 Click Next, Then Next again, and then choose an installation folder name, by default ide-latest-released is chosen.
 
 if you select a bundle pool then future installations will be quicker.
 
-Click Next , Then Finish.
+Click Next, Then click Finish.
 
-The Eclipse IDE will start, and ask you to choose a directory as your workspace, choose any empty directory.
+The Eclipse IDE will start, and ask you to choose a directory as your workspace, choose any empty directory as below:
+
+![working_directory](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/WorkingDirectory.PNG)
 
 You can click Finish on the installer.
 
-Then you need to install the Eclipse Free BIRD Tools features, It is also useful to Install a feature called the Sirius Specifier Environment, which gives us access to nice visualizations and navigation.
+Then you need to install the Eclipse Free BIRD Tools features, It is also useful to install a feature called the Sirius Specifier Environment, which gives us access to nice visualizations and navigation.
 
 ## Install the Eclipse Free BIRD Tools features
 
@@ -43,48 +49,56 @@ Then you need to find the location of the features. If you built the app from so
 
 ### install zip created by building the application form source
 
-you can install the produced zip file (  .zip) by clicking "add" as below.
+you can install the produced zip file (  .zip) by clicking "add".
+
 Then clicking Archive, to find the zip file for the location field.
-It is best to have first copied the zip file from its original location to a location where it wont keep getting over-written if you rebuild the application. for the name you can set it to EFBT_archive like so:
+
+It is best to have first copied the zip file from its original location to a location where it won't keep getting over-written if you rebuild the application. for the name you can set it to EFBT_archive like so:
+
+![installing_software](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/installing_software.PNG)
 
 ### Install from update site
 
 you can install the produced zip file (  .zip) by clicking "add" as below.
 Set the location field to be https://download.eclipse.org/efbt/snapshots/ 
-You can set the  name field to be EFBT_site
+You can set the  name field to be EFBT_site, like this:
 
-like this
+![install_update_site](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/install_update_site.PNG)
 
-
-
-
-Then click add.
+Then click Add.
 
 Then click "Select All" to select all the features:
 
-Then click Next
+![feature_list](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/feature_list.PNG)
 
-Then click Next again
+Then click Next.
+
+Then click Next again.
 
 Then accept the licenses, and then click Finish.
 
-You may see  warning because the features are not in a signed with a certificate, you can click "install anyway"
+You may see  warning because the features are not in a signed with a certificate like this, you can click "install anyway" 
+
+![security](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/security.PNG)
 
 When prompted you can then choose "Restart Now" which will restart the application.
 
 
 ## Install the Sirius specifier environment
 
-To make use of special visual features and navigations we should install another set of fetures that come with Eclipse called the Sirius Specifier Environment.
+To make use of special visual features and navigations we should install another set of features that come with Eclipse called the Sirius Specifier Environment.
 
-Here we go again to help -> install software. Then we choose the location as eclipse site for the current release of eclipse, it will already exist in the list.
+Here we go again to help -> install software. Then we choose the location as eclipse site for the current release of Eclipse, it will already exist in the list, for example as of September 202 this is  http://download.eclipse.org/releases/2020-09 .
 
 This will give a list of features, search for Sirius, then find the specifier environment and select it. like this:
 
+![sirius](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/sirius.PNG)
 
 Then install it by clicking thought the screens with default choices and accepting the license.
 
 Restart the application when requested.
+
+This is the install complete.
 
 
 
