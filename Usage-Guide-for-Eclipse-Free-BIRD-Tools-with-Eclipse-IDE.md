@@ -22,10 +22,15 @@ the UML class Diagrams and their documentation are stored at https://www.eclipse
 Looking at the members .coca file you will see a description of a MEMBER object as 
 
 MEMBER CCY_USD {
+
 					code: "USD"
+
 					description:"United States Dollar"
+
 					member_id: "CCY_USD"
+
 					displayName: "USD"
+
 					domain_id: CCY
 					
 				}
@@ -41,11 +46,38 @@ Note that the members.coca file actually represents an object of the SmcubesMode
 
 In the members.coca file, try changing  "domain_id: CCY" to be "domain_id: CCY2"  and you will see this validation error recorded by underlying CCY2 in red. Hover over this and you will see some suggestions, including "Change to CCY". Also in the problems tab at the bottom of the editor, you will see a list of validation errors. Also in the model explorer you will see a cross beside the members.coca file which shows that the file has a validation error.
 
-## Editing the mode using CoCaSon
+## Editing the model using CoCaSon
+
+Let's add another object of the class MEMBER to the class of type MemberModule .
+
+Click on the editor just after the closing curly brace after 
 
 
+MEMBER CCY_USD {
+
+					code: "USD"
+
+					description:"United States Dollar"
+
+					member_id: "CCY_USD"
+
+					displayName: "USD"
+
+					domain_id: CCY
+					
+				}
+
+And then press return.  Then click CTRL+SPACE and you will see a suggestion for what is valid next in the CoCaSon file, choose the suggestion "MEMBER" then type a name for the MEMBER such as CCY_EUR . then click CTRL+SPACE again and choose the open brace { .
+Then click CTRL+SPACE repeatedly t be prompted for the different attributes of the member, and then a colon, and then a value. For each attribute value you will be given an initial suggestion like "String" which you can complete with your own value. For reference to other objects you will be given a list of valid references, so for example for domain_id : you should be prompted with the options of the valid domains (i.e. ACCOUNTING_FRAMEWORK, STRING_ID, CCY, COUNTRY OR MONETARY. When a reference is a containment (composition) then you will be prompted to put the contained object inside braces, where the reference has a cardinality of more than one then you will be prompted to add them within a [] structure.
 
 
+## Navigating using the text editor
 
-Look at the first defintion of a Member 
+If you right-click on a valid reference to another object, such as CCY in domain_id: CCY then you can choose "Open Decleration" which will take you to the correct point in the CoCaSon file which describes the object.
+
+## Navigating the model visually
+
+*This section of the Wiki  is currently under construction.
+
+
 
