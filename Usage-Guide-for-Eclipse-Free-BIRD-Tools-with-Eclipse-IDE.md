@@ -65,8 +65,15 @@ MEMBER CCY_USD {
 					
 				}
 
-And then press return.  Then click CTRL+SPACE and you will see a suggestion for what is valid next in the CoCaSon file, choose the suggestion "MEMBER" then type a name for the MEMBER such as CCY_EUR. then click CTRL+SPACE again and choose the open brace { .
-Then click CTRL+SPACE repeatedly to be prompted for the different attributes of the member, and then a colon, and then a value. For each attribute value, you will be given an initial suggestion like "String" which you can complete with your own value. For reference to other objects you will be given a list of valid references, so for example for "domain_id :" you should be prompted with the options of the valid domains (i.e. ACCOUNTING_FRAMEWORK, STRING_ID, CCY, COUNTRY OR MONETARY. When a reference is a containment (composition) then you will be prompted to put the contained object inside braces, where the reference has a cardinality of more than one then you will be prompted to add them within a [] structure.
+And then press return.  
+
+Then click CTRL+SPACE and you will see a suggestion for what is valid next in the CoCaSon file, choose the suggestion "MEMBER" then type a name for the MEMBER such as CCY_EUR. then click CTRL+SPACE again and choose the open brace { .
+
+Then click CTRL+SPACE repeatedly to be prompted for the different attributes of the member, and then a colon, and then a value. For each attribute value, you will be given an initial suggestion like "String" which you can complete with your own value. 
+
+For reference to other objects you will be given a list of valid references, so for example for "domain_id :" you should be prompted with the options of the valid domains (i.e. ACCOUNTING_FRAMEWORK, STRING_ID, CCY, COUNTRY OR MONETARY. 
+
+When a reference is a containment (composition) then you will be prompted to put the contained object inside curly braces, where the reference has a cardinality of more than one then you will be prompted to add them within a [] structure.
 
 
 ## Navigating using the text editor
