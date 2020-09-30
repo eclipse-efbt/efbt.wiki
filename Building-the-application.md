@@ -22,9 +22,15 @@ mvn install
 
 cd ..
 
+cd org.eclipse.emf.eson.parent
+
+mvn install
+ 
+cd ..
+
 cd org.eclipse.efbt.cocason
 
-mvn install -DskipTests
+mvn install 
 
 cd ..
 
@@ -37,6 +43,8 @@ cd ..
 cd org.eclipse.efbt.complete_repo
 
 mvn install
+
+cd ..
 
 The following zip file will be produced under the root directory to where the GitHub repository was cloned.:
 
