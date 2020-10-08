@@ -1,3 +1,5 @@
+Requirements: Maven and Java 1.8.
+
 To build the application you should:
 
 Clone the github repository into a directory.
