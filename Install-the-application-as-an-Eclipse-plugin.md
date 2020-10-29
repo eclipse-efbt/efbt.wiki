@@ -98,19 +98,6 @@ Then install it by clicking thought the screens with default choices and accepti
 
 Restart the application when requested.
 
-## Install the XText SDK
-
-To make use of special scoping features for tests we should install another set of features that come with Eclipse called the XText SDK.
-
-Again, on the right of the Eclipse menu bar Choose help -> install software. Then we choose the location as eclipse site for the current release of Eclipse, it will already exist in the list, for example as of September 2020 this is  http://download.eclipse.org/releases/2020-09 .
-
-This will give a list of features. Search for XText, then find the 'XText Complete SDK' and select it. 
-
-Then install it by clicking thought the screens with default choices and accepting the license.
-
-Restart the application when requested.
-
-
 This is the install complete.
 
 
