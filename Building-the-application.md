@@ -1,4 +1,4 @@
-Requirements: Maven and Java 1.8.
+Requirements: Maven and Java 11.
 
 To build the application you should:
 
@@ -24,10 +24,10 @@ mvn install
 
 cd ..
 
-cd org.eclipse.emf.eson.parent
+cd org.eclipse.efbt.cocason.dsl.cocason.parent -DskipTests
 
 mvn install
- 
+
 cd ..
 
 cd org.eclipse.efbt.cocason
@@ -37,6 +37,12 @@ mvn install
 cd ..
 
 cd org.eclipse.efbt.ldm
+
+mvn install
+
+cd ..
+
+cd org.eclipse.efbt.controller
 
 mvn install
 
