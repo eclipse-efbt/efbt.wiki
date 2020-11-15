@@ -24,6 +24,30 @@ mvn install
 
 cd ..
 
+cd org.eclipse.efbt.cocamo.functions
+
+mvn install
+
+cd ..
+
+cd org.eclipse.efbt.cocamo.lineage_core
+
+mvn install
+
+cd ..
+
+cd org.eclipse.efbt.cocamo.attributelineage
+
+mvn install
+
+cd ..
+
+cd org.eclipse.efbt.cocamo.datalineage
+
+mvn install
+
+cd ..
+
 cd org.eclipse.efbt.cocason.dsl.cocason.parent -DskipTests
 
 mvn install
