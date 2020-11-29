@@ -28,7 +28,9 @@ We also introduce to the language, similar to the AS clause in SQL, a clause cal
 
 Note that a TypedStruct Column of type Instrument may hold structs which are of Type instrument or any subtype of Instrument as defined by the inheritance relationships in the LDM. Note that the isType function looks at the type of struct, not the type of the column. Note that AsType can only be used to create a column as the same type as it was or a supertype as in the example.
 
-Here is an example visualization of the Attribute Lineage Model we plan to produce from the language
+Here is an example visualization of the Attribute Lineage Model we plan to produce from the language:
+
+![attribute_lineage_model](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/sql_ldm/fullPicWithTracability.PNG)
 
 
 
