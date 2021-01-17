@@ -6,33 +6,34 @@ Install Eclipse Free BIRD Tools into Eclipse.
 
 On the left-hand side of the Eclipse menu bar go to New->Example, and choose CoCaSon example.
 
-This will open an example CoCaSon project.
+This will open a set of  example CoCaSon project.
 
 On the right-hand side of the Eclipse Toolbar click on the "open perspective" icon, open the  "Modelling Perspective".
 
 ## Understanding the text of Cocason files
 
-Under the example project, in the src directory there is a file called members.coca. Open this by right-clicking it and choosing "open with ESON Editor (Just DSL Text)".
+Under the org.eclipse.efbt.cocason.example.standard project, in the src directory there is a file called members.coca. Open this by right-clicking it and choosing "open with CoCaSon Editor".
 
 This is a CoCaSon file. CoCaSon stands for Collaborative Calculation Simple Object Notation. CoCaSon is very similar to the popular JSON notation.
-It is used as a text representation of objects which match the UML class diagrams of CoCaMo (Collaborative Calculation Model).
+It is used as a text representation of objects which match the UML class diagrams of CoCaLiMo (Collaborative Calculation Lineage Model).
 
 The UML class diagrams and their documentation are stored at https://www.eclipse.org/efbt/model_documentation.html, go to this webpage and check out the UML class diagram and documentation for the Core package. This package is a representation of the Core package from the ECB's SMCubes information model. Have a look particularly at the class called MEMBER, you will see it has some attributes and an association with a DOMAIN class.
 
 Looking at the members.coca file you will see a description of a MEMBER object as 
 
 MEMBER CCY_USD {
-					code: "USD"
+code: "USD"
 
-					description:"United States Dollar"
+description:"United States Dollar"
 
-					member_id: "CCY_USD"
+member_id: "CCY_USD"
 
-					displayName: "USD"
+displayName: "USD"
 
-					domain_id: CCY
+domain_id: CCY
 					
-				}
+}
+
 In CoCaSon the identifier is always the special attribute called name, and this is given directly after the MEMBER keyword which indicates that we are creating an object of the MEMBER class, in this case the name is CCY_USD. We provide also the values for each of the attributes of the MEMBER class, this being code, description, member_id, and  display_name. 
 
 For those familiar with SMCubes we note that we differ here very slightly from the SMCubes standard, where name is an attribute, not an identifier, and to compensate for this we make member_id the same as the name, and we introduce displayName to hold the name attribute from SMCubes.
@@ -53,17 +54,17 @@ Click on the editor just after the closing curly brace after
 
 
 MEMBER CCY_USD {
-					code: "USD"
+code: "USD"
 
-					description:"United States Dollar"
+description:"United States Dollar"
 
-					member_id: "CCY_USD"
+member_id: "CCY_USD"
 
-					displayName: "USD"
+displayName: "USD"
 
-					domain_id: CCY
+domain_id: CCY
 					
-				}
+}
 
 And then press return.  
 
