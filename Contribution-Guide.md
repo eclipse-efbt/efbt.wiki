@@ -4,7 +4,7 @@ This guide gives information on how to contribute to the Eclipse Free BIRD Tools
 
 We use GitHub for contributions.
 
-To Contribute you should create a pull request to github for your change.
+To Contribute you should create a pull request on github for your change.
 
 
 ## Branching scheme
