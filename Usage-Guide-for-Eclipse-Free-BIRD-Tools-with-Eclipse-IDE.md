@@ -22,6 +22,7 @@ The UML class diagrams and their documentation are stored at https://www.eclipse
 Looking at the members.coca file you will see a description of a MEMBER object as 
 
 MEMBER CCY_USD {
+
 code: "USD"
 
 description:"United States Dollar"
@@ -54,6 +55,7 @@ Click on the editor just after the closing curly brace after
 
 
 MEMBER CCY_USD {
+
 code: "USD"
 
 description:"United States Dollar"
