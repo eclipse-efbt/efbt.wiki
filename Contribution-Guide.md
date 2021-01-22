@@ -6,6 +6,8 @@ We use GitHub for contributions.
 
 To Contribute you should create a pull request on github for your change.
 
+Contributors should sign the [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)
+
 
 ## Branching scheme
 
