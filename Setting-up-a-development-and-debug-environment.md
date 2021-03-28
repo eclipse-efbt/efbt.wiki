@@ -22,7 +22,7 @@ Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
  
 Run the downloaded exe.
 
-On the top left corner choose advanced mode and choose to keep the installer in a permanent location.
+On the top right corner choose advanced mode and choose to keep the installer in a permanent location.
 A link should appear on your desktop if you are using windows.
 Click on <User Products>. Click on + in the top right, and then choose "browse file system" to choose the following file from the ZIP that you downloaded and extracted from GitHub efbt-develop\dev\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup
 
