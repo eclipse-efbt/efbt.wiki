@@ -89,7 +89,7 @@ For each model we need to generate the java files which represent this model.
 To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
 To do this open a command shell or terminal, run maven_build.bat (windows) or maven_build.sh (unix\linux) .
 
-Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before runnin g or re-reunning the maven build you should remove any contents in this deirectory or the build wil fail.
+Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before running or re-rerunning the maven build you should remove any contents in this directory or the build will fail.
 
 In rare occasions you may need to update the maven repository if the maven build is missing requirements.
 
