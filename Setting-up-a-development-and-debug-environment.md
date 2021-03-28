@@ -4,7 +4,7 @@ If you would just like to use the application to view and edit bird related arte
 
 This document describes the steps to setup this environment. 
 
-If you have any problems with the setup you can reaise a query on the efbt [forum](https://www.eclipse.org/forums/index.php/f/518/)
+If you have any problems with the setup you can raise a query on the efbt [forum](https://www.eclipse.org/forums/index.php/f/518/)
 
 ## Requirements 
 
