@@ -82,7 +82,7 @@ The set of plugins that create an eclipse plugin wrapper around the Maven  Jackc
 
 The Oomph descrition of the pre configured Eclipse IDE environment to simplify development of the Eclipse Free BIRD Tools project is put in the Dev_ide Working Set
 
-## Installation working set
+## Installation Working Set
 When the project is built with Maven, the resulting archived update site is stored here. This archive can be installed into a fresh eclipse platform if desired, this is the artefact that is stored in the eclipe efbt download site also.
 
 
