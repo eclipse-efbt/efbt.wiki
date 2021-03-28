@@ -104,7 +104,30 @@ To compile from within the IDE we need to fist close a few projetcs related to a
 
 With the Java files generated, then subsequnt changes to logic or ui can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . If you want to change a model (i.e. a file ending in '.ecore') then you will need to regenerate the java files for that model before building.
 
-## running or debugging the application from within the IDE
+### Run the application
+from top menu choose Run -> run configurations
+
+Double click on Eclipse Application
+
+Change the name to efbt
+
+Chose JRE-11
+
+Then click apply.
+
+To run this configuration go again to Run -> run configurations, choose the efbt run configuration and click run.
+
+To degug this configuration go again to run -> debug configurations, choose the efbt run configuration and click debug.
+
+when you run or debug then  second eclipse workbench should appear.
+
+In debug mode you can set breakpoints in the initial IDE workbench.
+ 
+Close the welcome tab.
+
+
+
+
 
 
 
