@@ -89,7 +89,7 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 For each model we need to generate the java files which represent this model.
 
 To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
-To do this open a command shell or terminal, go to the git directory created under the installation folder , and  run maven_build.bat (windows) or maven_build.sh (unix\linux).
+To do this open a command shell or terminal, go to the git directory created under the installation folder , cd into the enclosed efbt directory, and  run maven_build.bat (windows) or maven_build.sh (unix\linux).
 
 Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before running or re-rerunning the maven build you should remove any contents in this directory or the build will fail.
 
