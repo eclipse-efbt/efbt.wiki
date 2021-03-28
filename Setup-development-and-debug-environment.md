@@ -1,6 +1,6 @@
 # Setup development and debug environment
 
-If you would like to amend or debug the project code, or have a simpler navigation in order to understand the code,  then this is best done using the pre configured Eclipse development environment
+If you would just like to use the application to view and edit bird related artefacts, then you dont need to follow this step. However if you would like to amend or debug the efbt project code, or have a simpler navigation in order to understand the code,  then this is best done using the pre configured Eclipse development environment. We make use of a feature called Oomph profiles to easily set up a preconfigured Eclipse IDE suitable for developement on the project.
 
 This document describes the steps to setup this environment. 
 
@@ -77,6 +77,34 @@ Then click again on the 3 dots and choose "select working set" and choose all wo
 The Model Explorer tab in your IDE setup should then look like this:
 
 ![working sets](working sets)
+
+## File and design Overview
+
+A description of the file layout and overall design of Eclipse Free BIRD Tools is provided in a seperate wiki (link to follow)
+
+## Generate java files from the models
+
+For each model we need to generate the java files which represent this model.
+
+To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
+To do this open a command shell or terminal, run maven_build.bat (windows) or maven_build.sh (unix\linux) .
+
+Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before runnin g or re-reunning the maven build you should remove any contents in this deirectory or the build wil fail.
+
+In rare occasions you may need to update the maven repository if the maven build is missing requirements.
+
+This generation step could also be done for individual projects from within the IDE by running the appropriate .genmodel file or the appropriate install for a maven pom file. 
+
+## Compile from within the IDE
+
+### access dependencies
+
+To compile from within the IDE we need to fist close a few projetcs related to a dependency on a library called Jackcess. Jackcess is a java library requied for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefor in the preconfigured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in their and right click and choose close the project. Aftet this the IDE should look tlike this:
+
+
+With the Java files generated, then subsequnt changes to logic or ui can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . If you want to change a model (i.e. a file ending in '.ecore') then you will need to regenerate the java files for that model before building.
+
+## running or debugging the application from within the IDE
 
 
 
