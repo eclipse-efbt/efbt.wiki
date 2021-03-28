@@ -66,6 +66,8 @@ Close the welcome screen to see the folders.
 
 This step also installs all necessery and useful tools to do developement. It also installs all plugins which are required to build the project.
 
+You will see under the chosen installation directory is now an eclipse directory which includes the eclipse exectable needed to run the IDE in future, a ws (workspace directory) for storing working settings and eclipse configuration, and also a git directory which stores the code.
+
 ## Simplifying layout using working sets
 
 To simplify the navigation of the code we split the code into "working sets". To see these working sets click on the 3 dots which allows us to choose some presentation options in the Eclipe IDE as shown here : ![presentation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/presentation_dots.PNG)
@@ -87,7 +89,7 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 For each model we need to generate the java files which represent this model.
 
 To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
-To do this open a command shell or terminal, run maven_build.bat (windows) or maven_build.sh (unix\linux) .
+To do this open a command shell or terminal, run maven_build.bat (windows) or maven_build.sh (unix\linux) . This maven build file is directly under the git directory.
 
 Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before running or re-rerunning the maven build you should remove any contents in this directory or the build will fail.
 
