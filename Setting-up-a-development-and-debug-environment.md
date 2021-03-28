@@ -8,7 +8,7 @@ If you have any problems with the setup you can reaise a query on the efbt [foru
 
 ## Requirements 
 
-You may require admin privileges to install software on your machine and you will require that Java JDK 11 is installed.
+You may require admin privileges to install software on your machine and you will require that Java JDK version 11 is installed.
 
 ## Set up the development environment
 
@@ -31,7 +31,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM (** important: should be version 11**) and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM ( ** important: should be version 11 ** ) and ensure bundle_pools tickbox is clicked as follows:
 
 ![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/3eclipsesetup2.png)
  
