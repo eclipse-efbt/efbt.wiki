@@ -117,6 +117,8 @@ Chose JRE-11
 
 Then click apply.
 
+![runconfig](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/runconfig.PNG)
+
 To run this configuration go again to Run -> run configurations, choose the efbt run configuration and click run.
 
 To degug this configuration go again to run -> debug configurations, choose the efbt run configuration and click debug.
