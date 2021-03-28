@@ -8,7 +8,7 @@ If you have any problems with the setup you can raise a query on the efbt [forum
 
 ## Requirements 
 
-You may require admin privileges to install software on your machine and you will require that Java JDK version 11 is installed.
+You may require admin privileges to install software on your machine and you will require that Java JDK version 11 is installed. Also you must have Maven installed (https://maven.apache.org/install.html)
 
 ## Set up the development environment
 
