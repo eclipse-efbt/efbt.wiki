@@ -17,6 +17,6 @@ We have a master branch containing the last release. A development branch contai
 
 So if you are a developer, please commit on the develop branch in the future. If you develop a new feature, please open a feature branch and merge it back to the develop branch when your feature is finished. Don’t commit on the master branch because it should only contain stable release versions merged there by the release engineer.
 
-![bracnh_strategy](https://github.com/eclipse/efbt/blob/develop_efbt/org.eclipse.efbt.wiki_images/install_guide/branchStrategy.png)
+![bracnh_strategy](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/branchStrategy.png)
 
 
