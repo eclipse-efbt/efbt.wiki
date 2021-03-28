@@ -1,8 +1,8 @@
 # Setup development and debug environment
 
-If you would like to amend or debug the project code, then this is best done using the preconfigured Eclipse development environment
+If you would like to amend or debug the project code, or have a simpler navigation in order to understand the code,  then this is best done using the pre configured Eclipse development environment
 
-This document describes the steps to setup this environment 
+This document describes the steps to setup this environment. 
 
 If you have any problems with the setup you can reaise a query on the efbt [forum](https://www.eclipse.org/forums/index.php/f/518/)
 
@@ -68,4 +68,18 @@ This step also installs all necessery and useful tools to do developement. It al
 
 ## Simplifying layout using working sets
 
-To simplify the navigation of the code we split them into "working sets". To see these working sets 
+To simplify the navigation of the code we split them into "working sets". To see these working sets click on the 3 dots which allow us to choose some presentation options in the Eclipe IDE as shown here : ![pressentation](presentationdots)
+
+And then choose "top level elements->Working sets"
+
+Then click again on the 3 dots and choose "select working set" and choose all working sets except for "Java Main Sources" and "Java Test Sources".
+
+The Model Explorer tab in your IDE setup should then look like this:
+
+![working sets](working sets)
+
+
+
+
+
+
