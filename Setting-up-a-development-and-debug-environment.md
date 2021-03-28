@@ -68,7 +68,7 @@ This step also installs all necessery and useful tools to do developement. It al
 
 ## Simplifying layout using working sets
 
-To simplify the navigation of the code we split them into "working sets". To see these working sets click on the 3 dots which allow us to choose some presentation options in the Eclipe IDE as shown here : ![presentation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/presentation_dots.PNG)
+To simplify the navigation of the code we split the code into "working sets". To see these working sets click on the 3 dots which allow us to choose some presentation options in the Eclipe IDE as shown here : ![presentation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/presentation_dots.PNG)
 
 And then choose "top level elements->Working sets"
 
