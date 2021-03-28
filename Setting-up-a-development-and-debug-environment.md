@@ -133,6 +133,10 @@ In debug mode you can set breakpoints in the initial IDE workbench.
  
 Close the welcome tab.
 
+Choose File->New->Example form the Toolbar
+
+Choose 'CoCaSon Example' to open the example projects
+
 
 
 
