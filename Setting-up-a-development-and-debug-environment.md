@@ -14,11 +14,11 @@ You may require admin privileges to install software on your machine and you wil
 
 We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go to https://github.com/eclipse/efbt in a web browser, choose the develop branch, and click on "clone or download" and choose download as ZIP.
 
- ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/build_documentation/downloadZIP.PNG)
+ ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/downloadZIP.PNG)
 
 Extract this zip file to some location.
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
-![installer](https://github.com/eclipse/efbt/blob/develop/build_documentation/1EclipseInstaller.png)
+![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
 Run the downloaded exe.
 
@@ -28,12 +28,12 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 
 **Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
-![setup1](https://github.com/eclipse/efbt/blob/develop/build_documentation/2eclipsesetup.png)
+![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
 You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM (version 11) and ensure bundle_pools tickbox is clicked as follows:
 
-![setup2](https://github.com/eclipse/efbt/blob/develop/build_documentation/3eclipsesetup2.png)
+![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/3eclipsesetup2.png)
  
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\dev\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
@@ -42,7 +42,7 @@ Click next. You may find that freebird tools project has been added automaticall
 
 Select this project by pressing the checkbox as follows:
 
-![setup3](https://github.com/eclipse/efbt/blob/develop/build_documentation/4eclipsesetup3.png)
+![setup3](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/4eclipsesetup3.png)
  
 
 Click Next.
@@ -50,7 +50,7 @@ Click Next.
 Choose a local installation directory, and click on "look at all variables".
  for the freebirdtools Github repository field click the dropdown and choose "HTTP readonly /anonymous" as follows:
 
-![oomph_variables](https://github.com/eclipse/efbt/blob/develop/build_documentation/OomphVariables.PNG)
+![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/OomphVariables.PNG)
  
 
 Click Next then Finish, Accept the licenses . 
@@ -68,7 +68,7 @@ This step also installs all necessery and useful tools to do developement. It al
 
 ## Simplifying layout using working sets
 
-To simplify the navigation of the code we split them into "working sets". To see these working sets click on the 3 dots which allow us to choose some presentation options in the Eclipe IDE as shown here : ![pressentation](presentationdots)
+To simplify the navigation of the code we split them into "working sets". To see these working sets click on the 3 dots which allow us to choose some presentation options in the Eclipe IDE as shown here : ![presentation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/presentation_dots.PNG)
 
 And then choose "top level elements->Working sets"
 
@@ -76,7 +76,7 @@ Then click again on the 3 dots and choose "select working set" and choose all wo
 
 The Model Explorer tab in your IDE setup should then look like this:
 
-![working sets](working sets)
+![working sets](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/working_sets.PNG)
 
 ## File and design Overview
 
@@ -99,7 +99,9 @@ This generation step could also be done for individual projects from within the 
 
 ### access dependencies
 
-To compile from within the IDE we need to fist close a few projetcs related to a dependency on a library called Jackcess. Jackcess is a java library requied for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefor in the preconfigured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in their and right click and choose close the project. Aftet this the IDE should look tlike this:
+To compile from within the IDE we need to fist close a few projetcs related to a dependency on a library called Jackcess. Jackcess is a java library requied for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefor in the preconfigured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in their and right click and choose close the project. After this the IDE should look tlike this:
+
+![close_projects](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/close_dependencies.PNG)
 
 
 With the Java files generated, then subsequnt changes to logic or ui can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . If you want to change a model (i.e. a file ending in '.ecore') then you will need to regenerate the java files for that model before building.
