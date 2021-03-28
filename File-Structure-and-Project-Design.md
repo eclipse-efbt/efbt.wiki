@@ -4,7 +4,7 @@ The Eclipse Free BIRD Tools project has a specific file layout which reflects it
 
 In our dev environment we group the files into working sets which gives a better summary of the design. Each working includes the component and main plugin functionality in its name. Here are the working sets:
 
-![working_sets](working_sets)
+![working sets](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/working_sets.PNG)
 
 ## The components
 We can consider that Eclipse Free BIRD Tools has 3 main components
