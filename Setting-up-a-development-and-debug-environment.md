@@ -31,7 +31,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM (version 11) and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM (** important: should be version 11**) and ensure bundle_pools tickbox is clicked as follows:
 
 ![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/3eclipsesetup2.png)
  
@@ -52,7 +52,7 @@ Choose a local installation directory, and click on "look at all variables".
 
 ![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/OomphVariables.PNG)
  
-
+Also make sure you choose your ** version 11 ** JDK.
 Click Next then Finish, Accept the licenses . 
 
 If you are doing this for the first time it will take some time to download all the related stuff.
