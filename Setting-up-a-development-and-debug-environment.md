@@ -31,9 +31,9 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick a java JVM ( ** important: should be version 11 ** ) and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 11 and ensure bundle_pools tickbox is clicked as follows:
 
-![setup2](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/3eclipsesetup2.png)
+![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
  
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\dev\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
@@ -54,6 +54,7 @@ Choose a local installation directory, and click on "look at all variables".
  
 Also make sure you choose your ** version 11 ** JDK.
 Click Next then Finish, Accept the licenses . 
+You may be asked if you accept the unsigned content , you can accept this.
 
 If you are doing this for the first time it will take some time to download all the related stuff.
 
@@ -86,10 +87,18 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 
 ## Generate java files from the models
 
-For each model we need to generate the java files which represent this model.
+You may notice if you look at the problems tab that there are a set of src-gen directories missing for model projects. These are created by the Maven build for these projects, they can also be generated from within the IDE.
+
+![missingsrcgen](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/srcgenmissing.PNG)
+
+For each model we need to generate the java files which represent this model and are stored in the srg-gen directories.
 
 To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
 To do this open a command shell or terminal, go to the git directory created under the installation folder , cd into the enclosed efbt directory. Check that you are using java 11 for compilation by typing java -version. Then run maven_build.bat (windows) or maven_build.sh (unix\linux). This may take about 10 minutes. 
+
+Note thatyo may seesome warnings which is ok. You will see one java 'stack trace' also which you can ignroe, as shown below:
+
+![mvnerror](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/MavenError.PNG)
 
 Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before running or re-rerunning the maven build you should remove any contents in this directory or the build will fail.
 
@@ -107,7 +116,11 @@ To compile from within the IDE we need to first close a few projects related to 
 
 choose 'file->refresh' from the toolbar
 
-With the Java files generated, then subsequent changes to logic or UI can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . Also if you choose 'project->build automatically' from the tools bar then updates to the logic or UI are automatically build as you change them. If you want to change a model (i.e. a file ending in '.ecore') then you will need to re-generate the java files for that model before building.
+With the Java files generated, then subsequent changes to logic or UI can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . You will notice in the problems tab some MWE2 errors, thes are ok, the MWE2 files are used primarily by the Maven build. An example of the errors is shown below:
+
+![mwe2problem](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/MWE2Problem.PNG)
+
+Also if you choose 'project->build automatically' from the tools bar then updates to the logic or UI are automatically build as you change them. If you want to change a model (i.e. a file ending in '.ecore') then you will need to re-generate the java files for that model before building.
 
 ### Run the application
 
