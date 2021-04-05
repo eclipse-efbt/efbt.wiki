@@ -58,7 +58,7 @@ Click Next.
 Choose a local installation directory, and click on "look at all variables".
  for the freebirdtools Github repository field click the dropdown and choose "HTTP readonly /anonymous" as follows:
 
-![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/OomphVariables.PNG)
+![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/oomphJDKVar.PNG)
  
 Also make sure you choose your ** version 11 ** JDK.
 Click Next then Finish, Accept the licenses . 
