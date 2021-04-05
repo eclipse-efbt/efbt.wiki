@@ -38,9 +38,9 @@ SMCubes is the methodology use for representing meta data in the BIRD project
 
 Tracking the lineage between different bird artefacts such as their cubes
 
-### 4.)	TRL
+### 4.)	DTM
 
-TRL is a visual representation of transformation rules, it can be used to generate VTL code or other transformation languages such as SQL.
+DTM is a mode for describing Dataset Transformations, it can be used to generate VTL code or other transformation languages such as SQL.
 
 ### 5.)	LDM
 
