@@ -17,6 +17,14 @@ We use the eclipse installer to setup a custom Eclipse IDE for development, with
  ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/downloadZIP.PNG)
 
 Extract this zip file to some location.
+If you see a problem  on windows that file path is too long, then you can get a copy of jsut the 2 files required instead, these are
+
+https://github.com/eclipse/efbt/blob/develop/dev/org.eclipse.efbt.oomph/FreeBIRDToolsProduct.setup
+
+and
+
+https://github.com/eclipse/efbt/blob/develop/dev/org.eclipse.efbt.oomph/FreeBIRDTools.setup
+
 Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
