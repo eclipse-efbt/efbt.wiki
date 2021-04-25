@@ -7,17 +7,13 @@ In our dev environment we group the files into working sets which gives a better
 ![working sets](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/working_sets.PNG)
 
 ## The components
-We can consider that Eclipse Free BIRD Tools has 3 main components
+We can consider that Eclipse Free BIRD Tools has 2 main components
 
 ### 1.)	CoCaLiMo (Collaborative Calculation Lineage Model)
 
 This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. This component also contains some common queries and visualizations for instances of these models.
 
-### 2.)	CoCaSon (Collaborative Calculation Simple Object Notation)
-
-CoCaSon is a textual means of storing instances of the UML models. This component is the description of the CoCaSon DSL described using the Eclipe XText framework. We use the word instance here to mean an object of a class. So for example If we hade a UML class called Car, then ‘Neil’s 15 year old red Nissan Almera’ would be an example of an instance. CoCaSon is 99% similar to the popular  JSON notation. As it is aware of the UML models then we can provide editors that give auto-completion, navigation and comparison of the text files, although we prefer the user to interact with the visual UI representations of the instances.
-
-### 3.)	Controller
+### 2.)	Controller
 
 The controller component stores any behaviour, such as translation of models or import from the BIRD access database.
 
