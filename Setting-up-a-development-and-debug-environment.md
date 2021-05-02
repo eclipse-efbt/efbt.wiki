@@ -95,24 +95,9 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 
 ## Generate java files from the models
 
-You may notice if you look at the problems tab that there are a set of src-gen directories missing for model projects. These are created by the Maven build for these projects, they can also be generated from within the IDE.
+For each model we have already generated the java files which represent this model and are stored in the src-gen directories.
 
-![missingsrcgen](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/srcgenmissing.PNG)
-
-For each model we need to generate the java files which represent this model and are stored in the srg-gen directories.
-
-To get started the easiest way to do this is to run the mavan build script which generates all these required java files and compiles all the code.
-To do this open a command shell or terminal, go to the git directory created under the installation folder , cd into the enclosed efbt directory. Check that you are using java 11 for compilation by typing java -version. Then run maven_build.bat (windows) or maven_build.sh (unix\linux). This may take about 10 minutes. 
-
-Note thatyo may seesome warnings which is ok. You will see one java 'stack trace' also which you can ignroe, as shown below:
-
-![mvnerror](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/MavenError.PNG)
-
-Note that this step also does all the generation and compilation steps required to build the cocason DSL. This build step will put artefacts of a generated 'langauge server into the directory cocason\org.eclipse.efbt.cocason.dsl.cocason.parent\org.eclipse.efbt.cocason.dsl.cocason.ide\target . before running or re-rerunning the maven build you should remove any contents in this directory or the build will fail.
-
-In rare occasions you may need to update the maven repository if the maven build is missing requirements.
-
-This generation step could also be done for individual projects from within the IDE by running the appropriate .genmodel file or the appropriate install for a maven pom file. 
+A seperate wiki page is being created to show how to re-generate these jave files if you wish to change the model.
 
 ## Compile from within the IDE
 
@@ -124,9 +109,7 @@ To compile from within the IDE we need to first close a few projects related to 
 
 choose 'file->refresh' from the toolbar
 
-With the Java files generated, then subsequent changes to logic or UI can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . You will notice in the problems tab some MWE2 errors, thes are ok, the MWE2 files are used primarily by the Maven build. An example of the errors is shown below:
-
-![mwe2problem](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/MWE2Problem.PNG)
+With the Java files generated, then subsequent changes to logic or UI can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . 
 
 Also if you choose 'project->build automatically' from the tools bar then updates to the logic or UI are automatically build as you change them. If you want to change a model (i.e. a file ending in '.ecore') then you will need to re-generate the java files for that model before building.
 
