@@ -1,5 +1,10 @@
 # Upload of BIRD Access DB and BIRD Test Cases
 
+Note that recently the project has ported all file persistance to be JSON instead of the CoCaSon DSL (which was similar but not exactly the same as JSON). 
+
+So the documentation below is out of date while we port the Upload program to use JSON also. It may still be of interest though as the functionality will be very similar.
+
+
 The following video shows how to run the upload of BIRD MSAcess database and BIRD Test cases.
 
 https://youtu.be/ZkSdqidy7MA
