@@ -30,15 +30,7 @@ The plugins relate to 5 types of functionalities, this functionality will always
 
 SMCubes is the methodology use for representing meta data in the BIRD project
 
-### 3.)	SMCubes with Lineage
-
-Tracking the lineage between different bird artefacts such as their cubes
-
-### 4.)	DTM
-
-DTM is a mode for describing Dataset Transformations, it can be used to generate VTL code or other transformation languages such as SQL.
-
-### 5.)	LDM
+### 3.)	LDM
 
 LDM is the BIRD Logical Data Model, we have a number of tools to work with the BIRD LDM
 
