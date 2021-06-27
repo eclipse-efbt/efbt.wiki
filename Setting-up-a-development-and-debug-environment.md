@@ -25,7 +25,10 @@ and
 
 https://github.com/eclipse/efbt/blob/develop/dev/org.eclipse.efbt.oomph/FreeBIRDTools.setup
 
-Download the Eclipse Installer from https://www.eclipse.org/downloads/packages/
+Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
+
+As of Jun 2021 the latest release is 2021-06
+
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
 Run the downloaded exe.
