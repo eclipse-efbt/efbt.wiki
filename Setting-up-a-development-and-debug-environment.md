@@ -106,7 +106,11 @@ A seperate wiki page is being created to show how to re-generate these jave file
 
 ### access dependencies
 
-To compile from within the IDE we need to first close a few projects related to a dependency on a library called Jackcess. Jackcess is a Java library required for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefore in the pre-configured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in there and right click and choose 'close projects'. After this the IDE should look like this:
+To compile from within the IDE we need to first close a few projects related to a dependency on a library called Jackcess. Jackcess is a Java library required for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). 
+
+To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefore in the pre-configured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. 
+
+This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in there and right click and choose 'close projects'. After this the IDE should look like this:
 
 ![close_projects](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/close_dependencies.PNG)
 
