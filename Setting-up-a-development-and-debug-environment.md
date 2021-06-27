@@ -142,7 +142,7 @@ Close the welcome tab.
 
 Choose File->New->Example form the Toolbar
 
-Choose 'CoCaSon Example' to open the example projects
+Choose 'EFBT Example' to open the example projects
 
 
 
