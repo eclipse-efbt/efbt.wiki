@@ -52,7 +52,10 @@ Choose a local installation directory, and click on "look at all variables".
 
 ![oomph_variables](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/oomphJDKVar.PNG)
  
+or you may want to choose git@github.com:eclipse/efbt.git if you will be commiting changes to the repository.
+
 Also make sure you choose your ** version 11 ** JDK.
+
 Click Next then Finish, Accept the licenses . 
 You may be asked if you accept the unsigned content , you can accept this.
 
