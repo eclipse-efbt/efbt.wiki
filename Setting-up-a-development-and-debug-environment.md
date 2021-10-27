@@ -12,22 +12,11 @@ You may require admin privileges to install software on your machine and you wil
 
 ## Set up the development environment
 
-We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go to https://github.com/eclipse/efbt in a web browser, choose the develop branch, and click on "clone or download" and choose download as ZIP.
-
- ![dowloadZIP](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/downloadZIP.PNG)
-
-Extract this zip file to some location.
-If you see a problem  on windows that file path is too long, then you can get a copy of jsut the 2 files required instead, these are
-
-https://github.com/eclipse/efbt/blob/develop/dev/org.eclipse.efbt.oomph/FreeBIRDToolsProduct.setup
-
-and
-
-https://github.com/eclipse/efbt/blob/develop/dev/org.eclipse.efbt.oomph/FreeBIRDTools.setup
+We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go first to https://raw.githubusercontent.com/eclipse/efbt/develop/dev/org.eclipse.efbt.oomph/FreeBIRDToolsProduct.setup  and right click on the page and choose "Save Page As" and choose a place to save the file. Then  go to https://raw.githubusercontent.com/eclipse/efbt/develop/dev/org.eclipse.efbt.oomph/FreeBIRDTools.setup and right click on the page and choose "Save Page As" and choose a place to save the file.
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of Jun 2021 the latest release is 2021-06
+As of Sep 2021 the latest release is 2021-09
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
@@ -35,7 +24,7 @@ Run the downloaded exe.
 
 On the top right corner choose advanced mode and choose to keep the installer in a permanent location.
 A link should appear on your desktop if you are using windows.
-Click on <User Products>. Click on + in the top right, and then choose "browse file system" to choose the following file from the ZIP that you downloaded and extracted from GitHub efbt-develop\dev\org.eclipse.efbt.oomph\FreeBIRDToolsProduct.setup
+Click on <User Products>. Click on + in the top right, and then choose "browse file system" to choose the FreeBIRDToolsProduct.setup file that you saved earlier.
 
 **Note** that if you had an older version of the setup file, you would need to delete the reference to it here first, then add the more recent one.
 
@@ -47,7 +36,7 @@ You should then see freebirdtools Profile added. Choose product version "latest"
 ![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
  
 
-Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding efbt-develop\dev\org.eclipse.efbt.oomph\FreeBIRDTools.setup . 
+Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding FreeBIRDTools.setup that you saved earlier. 
 
 **Note **that if you had an older version of the profile file, you would need to delete the reference to it here first, then add the more recent one.
 
