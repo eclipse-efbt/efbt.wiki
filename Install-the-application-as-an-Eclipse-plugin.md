@@ -100,6 +100,10 @@ Then install it by clicking thought the screens with default choices and accepti
 
 Restart the application when requested.
 
+Using the same proces as above install the "Ecore Diagram Editor (SDK)
+
+Restart the application when requested.
+
 This is the install complete.
 
 
