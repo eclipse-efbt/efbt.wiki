@@ -135,7 +135,7 @@ Double click on Eclipse Application
 
 Change the name to efbt
 
-Chose JRE-11
+Chose JavaSE11 as exection environment
 
 Then click apply.
 
