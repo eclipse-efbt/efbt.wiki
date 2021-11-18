@@ -31,7 +31,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 11 and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 11 or JRE 16.02 (currently EFBT is compiled using java 11, tested on JustJ JRE 11 and JRE 16.02 at runtime) and ensure bundle_pools tickbox is clicked as follows:
 
 ![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
  
@@ -86,7 +86,7 @@ The Model Explorer tab in your IDE setup should then look like this:
 
 ## File and design Overview
 
-A description of the file layout and overall design of Eclipse Free BIRD Tools is provided in a seperate wiki (link to follow)
+A description of the file layout and overall design of Eclipse Free BIRD Tools is provided in a seperate wiki https://github.com/eclipse/efbt/wiki/File-Structure-and-Project-Design
 
 ## Generate java files from the models
 
@@ -95,6 +95,13 @@ For each model we have already generated the java files which represent this mod
 A seperate wiki page is being created to show how to re-generate these jave files if you wish to change the model.
 
 ## Compile from within the IDE
+
+Compilation from within the IDE is well tested with JustJ 11 and JustJ 16.02,
+
+so you should choose the justJ JRE as default JRE and make sure it is default for JavaSE-11 environent. This can be done in the windws->preference->Java->installed JREs and  This can be done in the windows->preference->Java->installed JREs->Execution Environments tabs as below.
+
+Compilation should be done to compliance level of Java 11 (even if using a Java 16 JRE), this should be set in the windows->preference->Java->Compiler settings as below.
+
 
 ### access dependencies
 
