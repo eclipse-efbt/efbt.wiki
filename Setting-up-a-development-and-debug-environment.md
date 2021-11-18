@@ -100,7 +100,13 @@ Compilation from within the IDE is well tested with JustJ 11 and JustJ 16.02,
 
 so you should choose the justJ JRE as default JRE and make sure it is default for JavaSE-11 environent. This can be done in the windws->preference->Java->installed JREs and  This can be done in the windows->preference->Java->installed JREs->Execution Environments tabs as below.
 
+![installed_jres](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/Java_Installed_JRE.PNG)
+
+![execution_environments](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JAva_ExecutionEnvironemnts.PNG)
+
 Compilation should be done to compliance level of Java 11 (even if using a Java 16 JRE), this should be set in the windows->preference->Java->Compiler settings as below.
+
+![java_compiler](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JavaCompiler.PNG)
 
 
 ### access dependencies
