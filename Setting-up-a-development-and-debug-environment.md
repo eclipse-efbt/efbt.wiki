@@ -16,7 +16,7 @@ We use the eclipse installer to setup a custom Eclipse IDE for development, with
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of Sep 2021 the latest release is 2021-09
+As of Dec 2021 the latest release is 2021-12
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
