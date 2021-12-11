@@ -8,7 +8,7 @@ If you have any problems with the setup you can raise a query on the efbt [forum
 
 ## Requirements 
 
-You may require admin privileges to install software on your machine and you will require that Java JDK version 11 is installed. Also you must have Maven installed (https://maven.apache.org/install.html)
+You may require admin privileges to install software on your machine.
 
 ## Set up the development environment
 
@@ -54,7 +54,7 @@ Choose a local installation directory, and click on "look at all variables".
  
 or you may want to choose git@github.com:eclipse/efbt.git if you will be commiting changes to the repository.
 
-Also make sure you choose your ** version 11 ** JDK.
+Also  choose your version 11  JDK, note that this can be any JDK (does not need to be version 11), and we override it anyway to make sure that the JustJ JDK is used for compilation.
 
 Click Next then Finish, Accept the licenses . 
 You may be asked if you accept the unsigned content , you can accept this.
