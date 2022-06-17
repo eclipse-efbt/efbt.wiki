@@ -1,5 +1,7 @@
 # File Structure and Project design
 
+This page is slightly out of date, and will be updated shortly.
+
 The Eclipse Free BIRD Tools project has a specific file layout which reflects its design.
 
 In our dev environment we group the files into working sets which gives a better summary of the design. Each working set includes the component and main plugin functionality in its name. Here are the working sets:
