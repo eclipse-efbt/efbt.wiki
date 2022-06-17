@@ -7,16 +7,28 @@ In our dev environment we group the files into working sets which gives a better
 ![working sets](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/working_sets.PNG)
 
 ## The components
-We can consider that Eclipse Free BIRD Tools has 2 main components
+We can consider that Eclipse Free BIRD Tools has 5 main components
 
-### 1.)	CoCaLiMo (Collaborative Calculation Lineage Model)
+### 1.)	OpenRegSpecs Model
 
-This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. This component also contains some common queries and visualizations for instances of these models.
+This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. We also store hee UML images and Generted documentation
 
-### 2.)	Controller
+### 2.)	OpenRegSpecs Java Model
+
+This is a set Java Classes Generaed from the model 
+
+### 3.)	OpenRegSpecs Python Model
+
+This is a set Python Classes Generaed from the model 
+
+### 4.)	Controller
 
 The controller component stores any behaviour, such as translation of models or import from the BIRD access database.
 
+### 5.)	Java UI and Query
+
+
+This is a set of java classes for visualizing and querying the java model
 
 ## The plugins functionalities
 
