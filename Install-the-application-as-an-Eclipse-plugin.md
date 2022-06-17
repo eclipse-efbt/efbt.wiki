@@ -24,7 +24,7 @@ Choose the product "Eclipse Platform", Choose "Latest Release",  Select a JRE (J
 
 ![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/InstallerChoices.PNG)
 
-**Amendment** You should choose JRE 11 or JRE 16.02 (currently EFBT is compiled using java 11 tested on JustJ JRE 11 and JRE 16.02 at runtime) and Latest Release(which is currently **2021-12**)
+**Amendment** You should choose JRE 11 or JRE 16.02 (currently EFBT is compiled using java 11 tested on JustJ JRE 11 and JRE 16.02 at runtime) and Latest Release(which is currently **2022-06**)
 
 Click Next, Then Next again, and then choose an installation folder name, by default ide-latest-released is chosen, this is assumed to be under your home directory (e.g. C:\Users\Neil) or root directory (e.g. C:\)
 
@@ -90,17 +90,13 @@ When prompted you can then choose "Restart Now" which will restart the applicati
 
 To make use of special visual features and navigations we should install another set of features that come with Eclipse called the Sirius Specifier Environment.
 
-Again, on the right of the Eclipse menu bar Choose help -> install software. Then we choose the location as eclipse site for the current release of Eclipse, it will already exist in the list, for example as of September 2021 this is  https://download.eclipse.org/releases/2021-12 .
+Again, on the right of the Eclipse menu bar Choose help -> install software. Then we choose the location as eclipse site for the current release of Eclipse, it will already exist in the list, for example as of June 2022 this is  https://download.eclipse.org/releases/2022-06 .
 
 This will give a list of features. Search for Sirius, then find the specifier environment and select it. like this:
 
 ![sirius](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/sirius.PNG)
 
 Then install it by clicking thought the screens with default choices and accepting the license.
-
-Restart the application when requested.
-
-Using the same proces as above install the "Ecore Diagram Editor (SDK)
 
 Restart the application when requested.
 
