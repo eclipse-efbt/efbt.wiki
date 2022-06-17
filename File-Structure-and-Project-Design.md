@@ -9,7 +9,7 @@ In our dev environment we group the files into working sets which gives a better
 ![working sets](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/working_sets.PNG)
 
 ## The components
-We can consider that Eclipse Free BIRD Tools has 5 main components
+We can consider that Eclipse Free BIRD Tools has 6 main components
 
 ### 1.)	OpenRegSpecs Model
 
@@ -29,8 +29,12 @@ The controller component stores any behaviour, such as translation of models or 
 
 ### 5.)	Java UI and Query
 
-
 This is a set of java classes for visualizing and querying the java model
+
+
+### 6.)	openRegSpecs DSL
+
+This is a set of java classes generated using XText from the model to create a DSL reflecting the model. Any text written in this DSL is parsed into an Abstract Syntax Tree which has its nodes stored as instances of classes in the model.
 
 ## The plugins functionalities
 
