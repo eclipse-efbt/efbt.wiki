@@ -2,4 +2,17 @@
 
 Install Eclipse Free BIRD Tools into Eclipse as per the wiki
 
-You can open and play with the example project by following this video (video link is currently being updated)
+Open Examples
+
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/Example.PNG)
+
+Double click on exaple.open_reg_specs file to open the text file and open decleration of article1 to see how the items of the file are linked
+
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/jump_to_decleration.PNG)
+
+Expand the tree format of the file and right click new representaion and choose subprocess1 to create the workflow diagram of the subprocess
+
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/show_diagram.PNG)
+
+
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/subprocess_diagram.PNG)
