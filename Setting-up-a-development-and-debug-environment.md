@@ -16,7 +16,7 @@ We use the eclipse installer to setup a custom Eclipse IDE for development, with
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of Dec 2021 the latest release is 2021-12
+As of June 2022 the latest release is 2022-06
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
@@ -90,7 +90,7 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 
 ## Generate java files from the models
 
-For each model we have already generated the java files which represent this model and are stored in the src-gen directories.
+For each model the java classes are generted when we compile using Maven and are stored in the src-gen directories.
 
 A seperate wiki page is being created to show how to re-generate these jave files if you wish to change the model.
 
