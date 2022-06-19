@@ -6,7 +6,10 @@ Open Examples
 
 ![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/Example.PNG)
 
-Double click on example.open_reg_specs file to open the text file and open decleration of article1 to see how the items of the file are linked
+ensure that build automatically is  on as below
+![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/build_automaticaly.PNG)
+
+Double click on workflow.open_reg_specs file to open the text file and open decleration of article1 to see how the items of the file are linked
 
 ![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/jump_to_decleration.PNG)
 
