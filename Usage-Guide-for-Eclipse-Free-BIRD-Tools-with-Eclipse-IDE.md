@@ -1,6 +1,6 @@
 # Getting Started
 
-Install Eclipse Free BIRD Tools into Eclipse as per the wiki
+Install Eclipse Free BIRD Tools into Eclipse as per the wiki [here](https://github.com/eclipse/efbt/wiki/Install-the-application-as-an-Eclipse-plugin)
 
 Open Examples
 
