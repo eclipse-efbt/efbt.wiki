@@ -90,11 +90,17 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 
 ## Generate java files from the models
 
-For each model the java classes are generted when we compile using Maven and are stored in the src-gen directories.
+Java files representing the Models are generated from the Ecore models.
 
-A seperate wiki page is being created to show how to re-generate these jave files if you wish to change the model.
+Also the java code for a text editor for the DSL is generated from the Ecore models and a grammar file called OpenRegSpecs.xtext. This .xtext file defines the grammar and how the Ecore classes can be used to store the contents of text written in that grammar.
+
+These Java files are created by running the Maven script that exists in the root directory of the code called efbt. Instructions on running the Maven Script can be found at [Building-the-application](https://github.com/eclipse/efbt/wiki/Building-the-application).
+
+The Maven script will aslo compile all the Java files.
 
 ## Compile from within the IDE
+
+After the JAva classes are generated, if you wish to make small changes then these could be compiled by running the Maven script again. Alternatively they cn be compiled in the IDE automatically if you set up the compiler settings as follows:
 
 Compilation from within the IDE is well tested with JustJ 11 and JustJ 16.02,
 
@@ -108,6 +114,7 @@ Compilation should be done to compliance level of Java 11 (even if using a Java 
 
 ![java_compiler](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JavaCompiler.PNG)
 
+Choose the "build automatically" option from the project dropdown menu to turn on automatic compilation after changes.
 
 ### Run the application
 
@@ -137,7 +144,7 @@ Choose File->New->Example form the Toolbar
 
 Choose 'EFBT Example' to open the example projects
 
-
+Choose the "build automatically" option from the project dropdown menu 
 
 
 
