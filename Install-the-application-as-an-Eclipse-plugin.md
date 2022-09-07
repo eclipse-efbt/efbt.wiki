@@ -100,6 +100,8 @@ Then install it by clicking thought the screens with default choices and accepti
 
 Restart the application when requested.
 
+Do the same process to install the "EMF - Eclipse Modeling Framework Xcore SDK" and then the "Ecore Diagram Editor (SDK)"
+
 This is the install complete.
 
 
