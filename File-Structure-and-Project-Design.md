@@ -11,54 +11,26 @@ In our dev environment we group the files into working sets which gives a better
 ## The components
 We can consider that Eclipse Free BIRD Tools has 6 main components
 
-### 1.)	OpenRegSpecs Model
+### 1.)	Core Model
 
-This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. We also store hee UML images and Generted documentation
+This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. We also store thee UML images and Generated documentation
 
 ### 2.)	OpenRegSpecs Java Model
 
-This is a set Java Classes Generaed from the model 
+This is a set Java Classes Generated from the model 
 
 ### 3.)	OpenRegSpecs Python 
 
-This is a set Python Classes Generaed from the model 
+This is a set Python Classes Generated from the model by pyEcore. These are then used to translate from BIRD artefacts into Instances of the classes.
 
-### 5.)	Sirius UI 
+### 4.)	Sirius UI 
 
-This is a set of java classes for visualizing and querying the java model
+This is a sirius configuration file and few java classes for visualizing and querying the java model
 
-### 6.)	openRegSpecs DSL
+### 5.)	OpenRegSpecs DSL
 
 This is a set of java classes generated using XText from the model to create a DSL reflecting the model. Any text written in this DSL is parsed into an Abstract Syntax Tree which has its nodes stored as instances of classes in the model.
 
-## The plugins functionalities
-
-In each component we have some plugins which do the work.
-
-The plugins relate to 5 types of functionalities, this functionality will always be included in the plugin name. These functionalities are:
-
-### 1.)	Core behavoior
-
-
-## The plugins types
-
-The plugins relate to 4 different types, this type will always be included in the plugin name. These types are
-
-### 1.)	Model
-
-Definitions of the Model as an ecore file
-
-### 2.)	ModelQuery
-
-Common queries on instances of the model
-
-### 3.)	UI
-
-UI visual representation of the model, currently using the Eclipse Sirius visualization engine.
-
-### 4.)	Component
-
-Behaviour such as importin model instances or translating model instances.
 
 ## Release Engineering Working Set
 
@@ -66,7 +38,7 @@ He have a number of plugins which are less focussed on the description of Eclips
 
 ## Examples Working Set
 
-We have some example projects containing model instance files, these are all put in the examples working set.
+We have some example projects containing text filesin the DSL, these are all put in the examples working set.
 
 ## Dev_IDE Working Set
 
