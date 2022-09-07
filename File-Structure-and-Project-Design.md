@@ -15,7 +15,7 @@ We can consider that Eclipse Free BIRD Tools has 6 main components
 
 This is a set of UML class diagram models and the core of the application. The UML models are represented as .ecore files. The UML models have attributes and association but no operations/methods, that is to say they do not contain any behaviour. We also store thee UML images and Generated documentation
 
-### 2.)	OpenRegSpecs Java Model
+### 2.)	OpenRegSpecs Model
 
 This is a set Java Classes Generated from the model 
 
@@ -31,10 +31,11 @@ This is a sirius configuration file and few java classes for visualizing and que
 
 This is a set of java classes generated using XText from the model to create a DSL reflecting the model. Any text written in this DSL is parsed into an Abstract Syntax Tree which has its nodes stored as instances of classes in the model.
 
+### 6.)	SQLDeveloper files
 
-## Release Engineering Working Set
+Here we store a set of XML files which represent a custom extension to the BIRD Data Model for modeling the FRTB regulation.
 
-He have a number of plugins which are less focussed on the description of Eclipse Free BIRD Tools, and more focussed on how to release it and record its dependencies.  These are all put in the releng working set. They are likely to change with more structural changes to the project.
+These XML files can be opened with SQLDeveloper tool by opening the frtb.dmd file in SQLDeveloper Data Modeler.
 
 ## Examples Working Set
 
