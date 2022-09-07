@@ -12,13 +12,17 @@ Choose "Download 64-bit"
 
 Choose Download which will download the Eclipse Installer.
 
-Run the installer. You might need admin privileges for this.
+If using Windows , then run the downloaded exe.
+
+If using linux/unix then extract the downloaded tar file, and run/double-click the eclipse_inst file. 
+
+You might need admin privileges for this.
 
 Click on the 3 bars on the top right-hand corner of the installer, and choose "Advanced Mode" 
 
 ![advanced_mode](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/advanced_mode.PNG)
 
-You will be asked if you want to keep the installer in one place, it is up to you.
+You may be asked if you want to keep the installer in one place, it is up to you.
 
 Choose the product "Eclipse Platform", Choose "Latest Release",  Select a JRE (Java  Runtime Environment) note that some JRE's come with the installer:
 
