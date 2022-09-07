@@ -20,7 +20,9 @@ As of June 2022 the latest release is 2022-06
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
-Run the downloaded exe.
+If using Windows , then run the downloaded exe.
+
+If using linux/unix then extract the downloaded tar file, and run/double-click the eclipse_inst file.
 
 On the top right corner choose advanced mode and choose to keep the installer in a permanent location.
 A link should appear on your desktop if you are using windows.
