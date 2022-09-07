@@ -19,18 +19,13 @@ This is a set of UML class diagram models and the core of the application. The U
 
 This is a set Java Classes Generaed from the model 
 
-### 3.)	OpenRegSpecs Python Model
+### 3.)	OpenRegSpecs Python 
 
 This is a set Python Classes Generaed from the model 
 
-### 4.)	Controller
-
-The controller component stores any behaviour, such as translation of models or import from the BIRD access database.
-
-### 5.)	Java UI and Query
+### 5.)	Sirius UI 
 
 This is a set of java classes for visualizing and querying the java model
-
 
 ### 6.)	openRegSpecs DSL
 
@@ -44,13 +39,6 @@ The plugins relate to 5 types of functionalities, this functionality will always
 
 ### 1.)	Core behavoior
 
-### 2.)	SMCubes
-
-SMCubes is the methodology use for representing meta data in the BIRD project
-
-### 3.)	LDM
-
-LDM is the BIRD Logical Data Model, we have a number of tools to work with the BIRD LDM
 
 ## The plugins types
 
@@ -79,10 +67,6 @@ He have a number of plugins which are less focussed on the description of Eclips
 ## Examples Working Set
 
 We have some example projects containing model instance files, these are all put in the examples working set.
-
-## SMCubes Dependencies Working set
-
-The set of plugins that create an eclipse plugin wrapper around the Maven  Jackcess module for accessing the BIRD MSAccess DB are all put into the SMCubes Dependencies Working set.
 
 ## Dev_IDE Working Set
 
