@@ -109,24 +109,6 @@ Compilation should be done to compliance level of Java 11 (even if using a Java 
 ![java_compiler](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JavaCompiler.PNG)
 
 
-### access dependencies
-
-To compile from within the IDE we need to first close a few projects related to a dependency on a library called Jackcess. Jackcess is a Java library required for reading MSAccess databases, and is used to read from the current BIRD access database. All of the other compilation dependencies for EFBT are eclipse plugins. However Jackcess is available currently only as a Maven module (we hope to change this soon). 
-
-To deal with this we create a wrapper for this Maven plugin and in our maven build we change it into an eclipse plugin. We dont foresee this wrapper code changing very often. Therefore in the pre-configured dev environment we have already installed the latest compiled version of this plugin, so it does not need to be compiled again from within the IDE. 
-
-This means that we should close all the projects related to the wrapping of the Jackess module, and all of these are under the working set called smcubes_dependencies. So we should open the working set, select each project in there and right click and choose 'close projects'. After this the IDE should look like this:
-
-![close_projects](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/close_dependencies.PNG)
-
-choose 'file->refresh' from the toolbar
-
-With the Java files generated, then subsequent changes to logic or UI can be compiled by choosing project->clean and from the tool bar and then choosing 'clean all projects' . 
-
-Also if you choose 'project->build automatically' from the tools bar then updates to the logic or UI are automatically build as you change them. If you want to change a model (i.e. a file ending in '.ecore') then you will need to re-generate the java files for that model before building.
-
-You may see some errors in the problems tab after compilation that state that pom.xml has some missing artefacts related to accessdb dependencies. This will not affect running the application. This occurs because Eclipse is checking that the  pom.xml file (used by the Maven build tool) has all dependencies available, even if you are not building with Maven. These errors should go away if you build the application using Maven also as described in https://github.com/eclipse/efbt/wiki/Building-the-application, you may then need to update the project from Eclipse also using right click->maven->update project on each pom.xml and clicking both access_dependencies_external and access_dependencies_plugin ......we are currently investigating a quicker way to do this.
-
 ### Run the application
 
 From tool bar choose Run -> run configurations
