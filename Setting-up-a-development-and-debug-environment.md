@@ -14,6 +14,8 @@ You may require admin privileges to install software on your machine.
 
 We use the eclipse installer to setup a custom Eclipse IDE for development, with all the required features preloaded. The 2 setup files required are part of the publicly available efbt  github repository. Firstly we download those 2 setup files locally, the easiest way to do this is to go first to https://raw.githubusercontent.com/eclipse/efbt/develop/dev/org.eclipse.efbt.oomph/FreeBIRDToolsProduct.setup  and right click on the page and choose "Save Page As" and choose a place to save the file. Then  go to https://raw.githubusercontent.com/eclipse/efbt/develop/dev/org.eclipse.efbt.oomph/FreeBIRDTools.setup and right click on the page and choose "Save Page As" and choose a place to save the file.
 
+When saving these files be careful not to accidentally change the file extension from .setup to .setup.txt by choosing to save as a txt file.
+
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
 As of June 2022 the latest release is 2022-06
