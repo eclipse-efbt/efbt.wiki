@@ -150,6 +150,8 @@ Choose 'EFBT Example' to open the example projects
 
 Choose the "build automatically" option from the project dropdown menu 
 
+Choose the modelling perspective from the perspective selector on the top right hand corner.
+
 
 
 
