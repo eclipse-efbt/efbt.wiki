@@ -35,7 +35,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 11 or JRE 16.02 (currently EFBT is compiled using java 11, tested on JustJ JRE 11 and JRE 16.02 at runtime) and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 17 (currently EFBT is compiled using java 11, tested on JustJ JRE 17  at runtime) and ensure bundle_pools tickbox is clicked as follows:
 
 ![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
  
@@ -106,7 +106,7 @@ The Maven script will aslo compile all the Java files.
 
 After the JAva classes are generated, if you wish to make small changes then these could be compiled by running the Maven script again. Alternatively they cn be compiled in the IDE automatically if you set up the compiler settings as follows:
 
-Compilation from within the IDE is well tested with JustJ 11 and JustJ 16.02,
+Compilation from within the IDE is well tested with JustJ 17,
 
 so you should choose the justJ JRE as default JRE and make sure it is default for JavaSE-11 environent. This can be done in the windws->preference->Java->installed JREs and  This can be done in the windows->preference->Java->installed JREs->Execution Environments tabs as below.
 
@@ -114,7 +114,7 @@ so you should choose the justJ JRE as default JRE and make sure it is default fo
 
 ![execution_environments](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JAva_ExecutionEnvironemnts.PNG)
 
-Compilation should be done to compliance level of Java 11 (even if using a Java 16 JRE), this should be set in the windows->preference->Java->Compiler settings as below.
+Compilation should be done to compliance level of Java 11 (even if using a Java 17 JRE), this should be set in the windows->preference->Java->Compiler settings as below (with --release option checked)
 
 ![java_compiler](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JavaCompiler.PNG)
 
