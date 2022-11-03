@@ -376,13 +376,19 @@ When we derive a derived attribute, we can consider that there might be a few di
 ## Scenarios in workflow
 
 In our workflow module we note the scenarios that can be associated with the derivation of an attribute. Here is an example from FRTB where we have a scenario called “default” used where the GIRR Risk Factor is not of type “Inflation”, and a second scenario called “inflation” where the GIRR Risk Factor is of type “Inflation” (in this case we are going to default the tenor to zero)
+
+![scenario inflation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_example_inflation2.PNG)
  
 We note in the description of the scenario a data condition where this scenario should apply. And we note the required attributes for the calculation for each scenario (it happens to be the case that there are no required attributes for our inflation scenario as the desired behaviour is to default the tenor attribute to zero). Note that this means we have information about lineage without needing to define the executable code.
 
 ## Scenario Operations 
 In our data model we create an operation for each scenario, the name of the operation concatenates the name of the derived attribute and the name of the scenario as shown here, optionally we can put executable code in an object oriented language of our choice as a string.:
+
+![scenario code](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_code.PNG)
  
 We also have an operation which returns  the name of the scenario that should be run. The name of the operation concatenates the name of the derived attribute and the text “_scenario”.  Optionally we can put executable code in an object-oriented language of our choice as a string to reflect the data condition. For example:
+
+![sceanrio choice](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_choice.PNG)
  
 ## Visualisation of scenario lineage.
 
@@ -392,7 +398,12 @@ There is an interesting case where we may want to focus on one scenario, or we m
 
 We also may want to use the below visual conception of lineage whereby we show the lineage of each scenario specifically. This example below is from an old slightly out of date example of RPMN. Here we are showing output layers and their attributes in light green, and their selection layers in dark green. We show derived attributes in light yellow boxes, and for each scenario of the derived attribute we show this as a dark yellow circle. We show non derived entities and their attributes in red boxes. Then we show the lineage between a selection layer and the attributes with lines, and we show the lineage between scenarios and other attributes (derived or non-derived) with lines. 
  
+![full lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_lineage1.PNG)
+
 Conceptually we could just choose one selection layer, and a subset of scenarios, and show the lineage just for that (and usefully know the subset of non-derived fields required for that particular case)…this selection can be contained in what is called an E2E scope which is  described in the next section. We show such a selection below for one selection layer and all related scenarios by removing anything that is not pointed to. 
+
+![lineage filtered](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_lineage1_filteres.PNG)
+
 Scenarios in tests, unit tests and E2E tests.
 
 In our tests, described in test modules, we highlight which scenario(s) we are testing in any test.
