@@ -60,12 +60,15 @@ Note that when we write text files we always use the .rpmn extension.
 
 Each .rpmn file will describe a ‘module’ and that module will be of a module type which relates to one of the 5 artefact types. The first word of the file specifies which kind of module it is. Each module is given a name…it is likely to match the file name with the .rpmn extension removed. The second word in the file gives the module name. For example all data model modules start with the word  package, here we show a data model module called bird. 
 
+![module_name](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_name.PNG)
+
 We may want to split the modules related to one artefact type (e.g. data models) into multiple files…that is encouraged and helps limit the impact when changing a file. 
 
 We can have dependencies between modules, for example a module for workflow artefacts might reference an item in a data model module. We note that in this case we will record the dependency in the first few lines as annotation “dependency” dependent module name
 
 For example below we show here on the right a workflow module called frtb_workflow_module (which starts with the word WorkflowModule) we note that it has a dependency on  the bird data model module and links to an item within it called GIRR_risk_factor
  
+![module_link](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_links.PNG)
 
 By recording these dependencies, we can really simplify change  management, we know if we change a file (e.g. delete part of it) it can only have an impact of files that record it as a dependency.
 
@@ -83,7 +86,9 @@ We note that the current text format for workflow modules could be made more use
 
 ### Tests
 
-Tests link derivation or generation transformation rules to csv files which provide input data and expected results. They can also be specialised by scenarios here is an example
+Tests link derivation or generation transformation rules to csv files which provide input data and expected results. They can also be specialised by scenarios here is an example:
+
+![test text example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/test_text_example.PNG)
  
 ### Generation rules
 
@@ -92,6 +97,8 @@ Generation transformation rules are written in Psuedo-SQL which define the field
 Technical users may create a set of derived entities and derivation transformations to match that generation rule, and therefore get full lineage capabilities which come with the derivation transformations. The derived entities and derivation transformation rules associated with one generation rule can be kept separate in a module(s) named after the generation rule.
 
 Here is an example which links from source and derived entities to the output later for FRTB C091 COREP template (the output layer for EBA templates is informed by EBA’s published DPM model and annotated template for the report….C091 FRTB SBA report in this case)
+
+![view module](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/viewModule.PNG)
  
 
 ### Requirements
