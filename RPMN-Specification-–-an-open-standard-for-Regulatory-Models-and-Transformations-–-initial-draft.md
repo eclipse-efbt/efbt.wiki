@@ -415,16 +415,24 @@ We have another csv file for the derived entity which has the names of the entit
 Each test also has a scope. We can have a UnitTest Scope or an E2EScope (End To End Scope). If we are just testing a derivation transformation rule we will choose UnitTest Scope. This will describe the scenarios that we want to include in the scope, and so therefore we can have a test that is limited to a particular scenario.
 
 The following example shows a test for our default scenario for the tenor attribute:
+
+![tenor test](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/test_tenor_default.PNG)
  
 For generation rules we use an E2E Scope, since we are going all the way to the End of processing (to produce the output layer data required for a report)..this allows us to specify the output layer, and the particular selection layer that we are testing. Here is an example:
+
+![e2e test 1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/e2etest1.PNG)
  
 Note that the inputs are from the entities associated with selectAttributes and where clauses  in the generation rule, so in this example it is just one entity ,i.e the Netted_delta_sensitivities_per_risk_factor_and_tenor_derived entity from the GIRR_Net_Sensitivity_Layer selection layer described in the generation rules below :
+
+![generation layer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generatin_layer_for_test.PNG)
  
 Note that here our source entity for the generation transformation rule is a derived entity. In some cases it is nice to show a test has the non-derived entities that were used to derive the derived entites….this is then truly start to finish and desirable by some banks who like a “test boundary” that starts with non-derived entities and ends up with end results, so that  we show end to end processing in a test boundary understood by users who probably  only ever populate the non-derived tables.
 
 If we are to do this then this means that we will be exercising more than one derivation transformation rule, and potentially only selected scenarios for those derivation tranformations. 
 
 To this end , E2E scope can also used for this case and can specify a list of scenarios like this:
+
+![multiple sceanrios](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/e2e_scope_multiple_sceanrios.PNG)
   
 
 # Referenced Objects as calculated attributes 
