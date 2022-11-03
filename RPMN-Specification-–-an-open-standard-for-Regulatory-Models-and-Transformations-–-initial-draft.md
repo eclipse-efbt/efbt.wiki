@@ -302,9 +302,12 @@ We can show the lineage from this operation by putting green lines between the e
 Note that this operation should actually set the attribute which represents the id when it creates the object.
 
 The other extremely important thing done by this operation is that it sets the association between the newly created derived object and the existing objects from the source list(s) that can be used in the calculation of the other derived attributes of the object….this is what gives us excellent attribute AND data lineage as we are building up a relationship between the objects used to create new objects with a knowledge of which fields were used. When we have actually run the calculation we can show the list of  objects visually as tables, and show these relations between objects as lines as follows (we are here linking objects to objects, visually we are putting a line to the id field of the linked objects) because of the similarities to Excel we like to call this Row lineage, we are showing where which rows in source tables were used in the creation of rows in a target table:
+
+![row lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
  
 Since we know that the calculation of attributes is from specific attributes of these source instances/rows we can show that lineage also, we could show for all cells  which would be quite a busy diagram so we  show just 2  cells here. 
  
+![cell lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/cell_lineage.PNG)
 
 There are probably  better ways to show this information (such a visualisation would get pretty busy for a lot of data). We note that the cells used to derive a cell, are always in the rows that are used to derive the row associated with the attribute/cell. 
 
@@ -313,7 +316,10 @@ We note that we like to call this lineage “Cell lineage” as it is very simil
 Note that we like to call row and cell lineage “Data lineage” as opposed to “Attribute Lineage” since it is a post-execution concepts. Attribute and Data lineage are related as we see in this 20 second  visualisation https://www.youtube.com/watch?v=YVgpGv_PK4U
 
 For completeness, we do allow the setting of other attributes in the created object at the point where we are creating the object instances. For example, if we are creating more than one item from each source item (like cashflows from a security, or creating notional positions from derivatives for CoRep’s market risk regulation) we might want to populate an attribute called index at this time. Order is something that might be set like this also (like ordering size of exposures to get the top 10 large exposures for COREPs large exposure report).… we note that to calculate order we needed to have the full set of items from the source list, so it is only really possible to do that at the point of instance creation.
+
 Visually such attributes can be coloured in red since they are not following the same lineage rules as the other attributes… 
+
+![order example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/order_exmple.PNG)
  
 we note that to calculate order we needed to have the full set of items from the source list.
 
@@ -338,6 +344,8 @@ For anyone involved in regulatory reporting it is a life spend mostly determinin
 
 We highlight this with an old example from an earlier revision of RPMN. Here green lines where described as yellow dotted lines, and green entities were final outputs required for reports, and I this example we put the non-derived entities at the top of the diagram not the bottom. We see in this example that we greyed-out anything not required via transitive lineage for one of the report cells to show the concept of divisible attribute lineage.
 
+![divisiable](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/DD_Vismode.PNG)
+
 # Code generation
 
 We noted before that by using XCore as the skeleton for object-oriented classes we can put code as text strings in any OO language to describe the operations… in the Eclipse Free BIRD Tools reference implementation we use a language called XTend  (https://www.eclipse.org/xtend/index.html) which actually works well with XCore syntax for classes. 
@@ -356,6 +364,7 @@ operations take no parameters, and they are used to set the attributes with the 
 
 We show here the 24 lines of code that was required for step 1 in the reference implementation to show that it is not too tricky:
  
+![code gen](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/code_genaration.PNG)
 
 A 20-minute demo showing the execution of the executable FRTB transformations is available at https://youtu.be/DtlwacMIaSM
 
