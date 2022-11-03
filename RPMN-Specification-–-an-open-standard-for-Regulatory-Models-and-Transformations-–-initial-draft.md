@@ -104,12 +104,15 @@ Here is an example which links from source and derived entities to the output la
 ### Requirements
 We store a hierarchy of text, and give a name to each level in the hierarchy which suits the regulation (on a regulation by regulation basis) for example CRR regulation likes to be split into titles/chapters/sections/subsections / articles/ numeric paragraphs /roman numeral paragraphs. We allow for images and links between regulations also. Here is an example:
 
+![requirements](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/requirements.PNG)
 
 ## Visual representations
 Similar to BPMN, RPMN comes with a number of standard visualisations of its artefacts to quickly communicate information, 
 
 ### Data model 
 The data model is visualised as a UML class diagram, note that the items in green here relate to enumerations/domains and the yellow items related to classes/entities
+
+![datamodel](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/bird%20class%20diagram.png)
  
 ### Workflow:
 
@@ -128,6 +131,8 @@ Parallel Gateway: a list of tasks or subprocesses that can be done in any order 
 Sub process: a grouping of other tasks and sub processes: sub processes are excellent for encapsulating larger processes into easy to understand named pieces, so for the complex derivation processes of COREP  they really help to document the processing in a way useful way for developers and users, they also provide a net way to navigate the processing.
 
 We show an example below:
+
+![workflow](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/frtb_cutdonwn_workflow.png)
 
 ### Tests
 
@@ -165,6 +170,8 @@ And then one small UML diagram for splitting information into separate modules t
 
 Most of these models are based on existing well used standards, however we remove lots from those standards that we don’t need for this task, and we make sure that we can link between the artefacts. For example, the SQL_Lite UML model, in its “where clause” will link an item of class XAttribute from the data model (xcore) UML as shown below marked with a red X. 
 
+![sqllite](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sql_lite%20class%20diagram.png)
+
 The Xcore class diagram is based on a cutdown version of  Eclipse XCore which acts as a way to define the very basics of classes relationships and attributes in UML. Xcore has a published UML diagram behind it which we stripped down only to what is essential for RPMN..for example we removed its link to XTend which is an executable expression language….XCore text files can be visualised as UML class diagrams.
 
 BPMN-Lite is based on a cutdown version of OMG’s BPMN standard which acts as a way to define how tasks should be grouped to improve understanding, and in what order they should run .  From the UML definition described in the  BPMN  OMG specification we stripped down (massively) only to what is essential for RPMN; for example RPMN has just 3 types of task, and allows them to be grouped in sub-processes, and order is defined by either an including or parallel gateway.
@@ -183,16 +190,25 @@ There are a number of useful open-source tools built around the Ecore standard. 
 Using the Eclipse Free BIRD Tools reference implementation  we can visualise the object tree associated with the RPMN text files if we want to, this is a nice addition but not essential for business users. The main purpose of the object tree is to allow a consistent way for technical users and technical software to interact with the artefacts, effectively standardising the machine-readable aspect of the standard. Enabling the creation of good tools for RPMN means we must have a good means for technical users to easily interact with the artefacts.
 
 We show here an example of the object tree for the workflow module frtb_workflow_module. We can see that we navigated down the tree of composed objects on the left to find an object called GIRR_Risk_Factor of class UserTask. We then look at the attribute values of that class in the properties view at the bottom right. We note that one on the attributes is actually a reference to another object from the bird data model module (an object also called GIRR_Risk_Factor but of class XClass). We highlight these links is the following image, you can match the red crosses and the blue crosses:
+
+![module_tree](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_tree.PNG)
  
 We can also see that this object called GIRR_Risk_Factor of class XClass exists in the object instance tree associated with the data model module file:
+
+![girr risk factor](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/XCore_GRIIR_RiskFactor.PNG)
  
 The object instance trees are used in the Eclipse Free BIRD tools reference implementation to greatly facilitate code generation of other object-oriented languages, to create visual representations, and to support upload from other formats such as SQLDeveloper which is heavily used in the BIRD project.
+
 The link between text files and object trees following the UML model
 The grammar of all text formats for all artefacts are stored in an .xtext file.
 Eclipse Xtext is similar in style to EBNF description of grammars.
+
 Xtext files not only describe the grammar but also describe how a text sentence in the grammar is converted into an Abstract Syntax Tree (AST) where the AST is described as an object instance tree where the objects specifically are instances of the UML classes describing the artefacts (Xcore datamodel ,BPMN-lite etc)
+
 The XText file for RPMN  lives at https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.openregspecs.dsl/src/org/eclipse/efbt/openregspecs/dsl/OpenRegSpecs.xtext
 Here we see one section which shows how a grammar rule links items of text to attributes of the UML model:
+
+https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/select.PNG
  
 The Xtext file refers to the data model via the open_reg_specs.ecore file…amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RPMN including its smart navigable text editors, code generators and visualisations.
 
@@ -243,6 +259,8 @@ Note that in the attribute names, in the yellow boxes we replace underscores in 
 There is an interesting case where we might want to choose to reflect visually some relationship attributes as attributes in the derived entity , this is a special (optional) approach to processing which is described in a separate section of this specification called “referenced Objects as calculated  attributes”
 
 Note that it is possible in multi-step regulations like CoRep that we will have derived entities derived from derived entities so that we can keep full track of lineage.
+
+![lineage grey](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/linege_grey.PNG)
  
 For each attribute of a derived entity we add an operation, with no parameters, for calculating it, we use the same name as the attribute but with the additional text “_default”…we will show later in the “scenarios” section of this document that there might be multiple scenarios for creating one attribute, and we will show how we deal with that later…for now we focus on this default scenario. Optionally this can be filled in in the text representation for executable transformations and follows the basic rules of OO paradigm to determine what other attributes it can use. The operation can use any other attributes from the same derived entity, or attributes from the related objects. The logic is written as a string in quote marks and can be in any OO language, we will see later that it is quite easy to generate working code in that language.
 
@@ -250,9 +268,12 @@ Note that we can use language specific editors to write and check that executabl
 
 In the following example we have the operations which only ever refer to the attributes of the class or to attributes of the associated object called theRiskFactor or the associated N objects called theDeltaSensitivities.
  
+![code example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/code_example.PNG)
 
 We note here that the operations are designed to calculate the attribute with the same name. 
 Visually we might choose to show a red line between derived attribute and the source attributes used in the function like so:
+
+![lineage red](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_red.PNG)
  
 This is showing attribute lineage, we note that we are showing also the entity which the attribute belongs to which is an important part of the lineage which is not captured if we model operations in isolation from  where their parameters come from (such as standalone BIRD VTL operations, outside of the context from where they are called, or SMCubes Variables to SMCubes variables regardless of their cube in BIRD). Transitive lineage also gives true lineage of derived fields calculated from derived fields (by “following the red lines”) as described in the transitive lineage section of this document.
 
@@ -267,10 +288,14 @@ For each entity, we have a second entity that contains a list of those entities 
 For a “DerivedTable” it will have an association to one or more other entity list which is used to create that list…in the basic case we have 1 to 1 relationship and we create one derived entity for an associated  non -derived entity (e.g. Party and Party_derived in the BIRD data model). But we have other cases like netting/matching/splitting where we have Nto1, or 1 toN relationships, potentially to more than one other entity list. By convention we start the name of those associations with source lists with the word “source_”
 
 We also have an operation for creating the list of derived entities from the source lists of entities. This is often a simple case of creating one item in the list for each item in a single source list. It can be more complex though such as here in the FRTB example where we filter and net things:
+
+![table creation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/table_creation.PNG)
  
 Note that it clearly makes sense that this operation to create the list of derived entities, from other list(s) should be run before the derived attributes are set on the newly created objects. As a convention, in our workflow, the running of this operation is depicted by a service task that created the id of the derived entity.  
 
 We can show the lineage from this operation by putting green lines between the entity and the attributes that were used from items in the list like this:
+
+![linege green](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_green.PNG)
  
  So, for example if we were netting a set of trades by currency, then our function to create the new objects would need to look at the currency field of each object in the source list. We can then say really that any attribute in the new object is based not only on the attributes from their operations (reflected by red lines) but also from the green  lines as the object never could have been created in the first place without that field (currency in this example)
 
