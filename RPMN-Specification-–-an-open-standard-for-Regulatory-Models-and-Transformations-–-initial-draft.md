@@ -435,15 +435,82 @@ To this end , E2E scope can also used for this case and can specify a list of sc
 ![multiple sceanrios](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/e2e_scope_multiple_sceanrios.PNG)
   
 
-# Referenced Objects as calculated attributes 
-[TBC]   
+# Optional - Referenced Objects as calculated attributes 
+
+[To be reviewed and completed with an example, this section delves deeper into object oriented concepts, and may need to be simplified for readers not familiar with object oriented concepts.] 
+  
+For reference in this discussion, we show again our lineage visualisations. 
+
+In this previous lineage diagram, we showed that our derived entity has a link to the source entities.
+ 
+![grey lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/linege_grey.PNG)
+
+we saw previously in the data model module these links are described as “referred to” entities within an entity. 
+
+https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/referrs_to_entities.PNG
+ 
+In Object Oriented terminology, these (and the other attributes of the class) are called instance variables, this is because they will have a value for each “instance” (object) of the class 
+
+Note that Delta_sensitivity and GIRR_risk_factor are both Classes/Entities and so these attributes are referencing (pointing to)  other objects of those classes .Note that [0..-1] here  means that we are pointing to a list  of Delta_sensitivity objects and [1..1] here means we are pointing to exactly one GIRR_Risk_factor object.
+
+We showed this linkage of objects previously as  
+
+![linege rows](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
+
+These 2 “reference” attributes were set in the code that created the List/Table object that contains the list of derived objects : in this case it was 
+ 
+![creat table](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/table_creation.PNG)
+ 
+Note that the other attributes of the class (shown as yellow boxes) are not references to objects but are usually of type String, Double (Numeric) , or take a value from an enumerated value (such as Currency) …we call these primitive types. 
+
+Now we note that the 2 “referred to” instance variables can be used in the executable code of the operations used to calculate the other attributes as we see below, at which point we use the “.” Symbol (sometimes called de-referencing) to access individual attributes of these objects. We can also use .get(n) to get the nth  item in a list of objects. 
+
+![used references](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/used_reference_entities.PNG)
+
+We also showed visually this link between attributes of the derived entity and the items they used from objects of the referred entities. For example we see below, that since Netted_Delta_sensitivities_identifier  references theRisk_factor.risk_factor_indentifier and the DeltaSensitivities.get(0).tenor, the it has a red line pointing  to those 2 attributes in the visualisation below.
+
+![red linege](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_red.PNG) 
+
+We consider in this section a special case of processing where we allow calculated attributes (the yellow boxes) to be references to objects instead of just primitives. To enable simple lineage, we restrict this to the case where they are references to non-derived entities. 
+We also allow the case where such an attribute of a class may have a type (such as Risk Factor) and the reference stored in the object could be to an object of any subclass of that type (again restricted to non-derived entities). 
+
+This optional approach allows greater abstraction, which in some cases simplifies things, and in some cases adds more complexity.  It allows us to create concise and maintainable  translations on datamodels which  have the concept of inheritance, which can be nice or can be confusing depending on the experience of the user. The approach also takes us a bit further away from the analogy to excel that we have in row lineage and cell lineage, and also means that we need to add the concept of “class type” into our Object to CSV translation to deal with the case of one attribute containing objects of different subtypes. So that approach is optional…and It’s use will highlight the relative  pros and cons of such an approach.
+We will highlight the visualisation of this with a worked example [ to be completed]
+ 
 
 # Linking to regulations/requirements
-[TBC]   we can link from subprocesses, tasks and scenarios to regulatory text or additiona business requirements text.
+
+At the start of our workflow modules we can describe any links between workflow  activities   and sections of  regulatory text or additional business from our requirement_ text modules.  The workflow activities are the tasks, subprocesses or scenarios.  We call each link an activityTag. For example below we describe a link from the Service task for calculating the tenor attribute  to 2 regulatory references .
+
+![tsk tag](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/task_tag.PNG)
+ 
+This link can followed easily in the smart text editor/navigator in the reference implementation. 
+
 
 # Object to CSV transformations
 
-[TBC]     we provide a description of how objects are represented in csv
+To enable the running of the tests in RPMN, we need to describe how a CSV format should be used to create an object.
+
+All objects of an entity (e.g. the DeltaSensivity entity) are contained in a single list named after the Entity (e.g. DeltaSensitivity_BaseTable). This means that we can have one csv per  lists (e.g. DeltaSensitivity_BaseTable.csv or  GIRR_RiskFactor_BaseTable.csv) , and then one row per object in the list.
+So how do we represent an object as a row in the csv file?
+
+First by convention we have column headers which match the attribute names in the entity.
+It is fairly straight forward to consider how the attributes of primitive types (String, Numbers, Enumerated Values) of an object are  represented in rows of a CSV file, these are just the text representation of the value, such as 10.0, USD, “GIRR Risk Factor 1”.
+
+This is a bit trickier for the referenced attributes, especially when they may be describing 1 to N relationships. Note that these references are always to objects that will be in another list (and so another csv file). 
+
+We use a convention here where for 1 to 1 refences we use the unique id of the object. For example “Delta_Sensitivty4” would be used to show the relationship described by the lowest  line in this lineage diagram below…this is enough information to create an an-memory object in an object oriented language like Java or Python because we know clearly that the type of the object is a reference to a DeltaSensitivity, and we know that all DeltaSensitivity objects, are show in the file DeltaSensitivty_BaseTable.
+
+We note that in our data model modules only one fields can be described as the ID field, for convenience it makes sense to make this the first column in our CSV files.
+
+![rows linege](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
+ 
+We also have the case (as per above) where we might have a 1 to N relationship, such as the highest line in the above lineage diagram. Here we use the convention of listing the id’s in square brackets such as [GIRR_Risk_Factor1, GIRR_Risk_Factor2]
+
+This  becomes a bit more complicated if we allow for the optional situation of allowing “ Referenced Objects as calculated attributes”  AND allowing an attribute to contain 1 objects of one or more subtypes of the attributes type…the complication comes from not knowing exactly which file to look up the identifier if we don’t know which subclass was used for the referenced object. Here we have a convention of prefixing the referenced Id with  “object:className:”  such as “object:DeltaSensitivity:Delta_Sensitivty4”
+
+[TBC: Add some examples]
+
 
 # Translation to RPMN from existing Formats
 [TBC]   
@@ -471,7 +538,7 @@ There are a few rules to follow in text formats, most of these are common in mod
 [TBC]   
 As a project governed by the Eclipse Foundation, with its clear IP governance procedure, users have peace of mind in using it.
 
-Co-pilot example – no contribution license agreements
+Co-pilot example – bad IP lineage -no contribution license agreements
 
 Oracle Java Example – sudden chaotic change in licensing
 
