@@ -59,7 +59,7 @@ Note that although these are in csv format, they may not all bi in csv utf-8 for
 
 For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format.
 
-Export MSaccess tables:
+### Export MSaccess tables:
 
 Open the MSAccess datable. For the following tables we need to export these as Excel files.
 cube.
@@ -115,7 +115,7 @@ context.fileDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\git\\ef
 
 context.outputDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\ws\\results3\\src'
 
-You should certainly change the fileDirectory to point to where you have strored the csv files.
+You should certainly change the fileDirectory to point to where you have stored the csv files.
 
 Change the outputDirectory to where you would like the output files stored.
 
