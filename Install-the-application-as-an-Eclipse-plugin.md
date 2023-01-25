@@ -114,7 +114,7 @@ to
 
 -Xmx4096m
 
-This is the install complete. In future you can run the exe.
+This is the install complete. In future you can run the executable.
 
 
 
