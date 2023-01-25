@@ -106,7 +106,15 @@ Restart the application when requested.
 
 Do the same process to install the "EMF - Eclipse Modeling Framework Xcore SDK" and then the "Ecore Diagram Editor (SDK)"
 
-This is the install complete.
+In the chosen install directory , under the subdirectory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory fro the eclipse IDE, so you should change the line:
+
+-Xmx512m
+ 
+to 
+
+-Xmx4096m
+
+This is the install complete. In future you can run the exe.
 
 
 
