@@ -18,7 +18,7 @@ When saving these files be careful not to accidentally change the file extension
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of Sep 2022 the latest release is 2022-09
+As of Dec 2022 the latest release is 2022-12
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
