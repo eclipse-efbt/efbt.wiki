@@ -86,7 +86,7 @@ We note that the current text format for workflow modules could be made more use
 
 ### Tests
 
-Tests link derivation or generation transformation rules to csv files which provide input data and expected results. They can also be specialised by scenarios here is an example:
+Tests link derivation or generation transformation rules to xmi files (as XMI is the default storage format for Ecore models) which provide input data and csv files showing expected results. They can also be specialised by scenarios here is an example:
 
 ![test text example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/test_text_example.PNG)
  
@@ -136,7 +136,7 @@ We show an example below:
 
 ### Tests
 
- We don’t currently have a visualisation for tests, we like to store these as CSV files. Maybe a grid representation would be nice but with CSV fles being ubiquitous a visual representation may not be required.
+ We don’t currently have a visualisation for tests, we like to store the input data of these for XMI  files. XMI files for storing Ecore objects have existing visual tools with type validation and dropdowns of enumerated types.
 
 ### Generation rules
 
@@ -408,9 +408,9 @@ Scenarios in tests, unit tests and E2E tests.
 
 In our tests, described in test modules, we highlight which scenario(s) we are testing in any test.
 
-Tests of derivation transformation rules describe the inputs and expected results of a derivation transformation for an attribute (which in our workflow is defined as a ‘Service Task”). We have seen in our lineage section that we know the required attributes, and which source entities they are from. So in our tests, for each source entity we create a csv file which has the names of the entities attributes as a header. For each required field we populate some data in the csv. We call these files input files. We note that where an attribute in a derived entity has a dependency on another attribute  in the same derived entity, then we also have an input file for the derived entity with the required fields populated.
+Tests of derivation transformation rules describe the inputs and expected results of a derivation transformation for an attribute (which in our workflow is defined as a ‘Service Task”). We have seen in our lineage section that we know the required attributes, and which source entities they are from. So in our tests, for each source entity we create a xmi file which has the information of all the attributes.  We call these files input files.
 
-We have another csv file for the derived entity which has the names of the entities attributes as column headers. We call this the “expected results” file and it should populate values for the derived attribute that we are testing.
+We have a csv file for the derived entity which has the names of the entities attributes as column headers. We call this the “expected results” file and it should populate values for the derived attribute that we are testing.
 
 Each test also has a scope. We can have a UnitTest Scope or an E2EScope (End To End Scope). If we are just testing a derivation transformation rule we will choose UnitTest Scope. This will describe the scenarios that we want to include in the scope, and so therefore we can have a test that is limited to a particular scenario.
 
@@ -474,8 +474,7 @@ We also showed visually this link between attributes of the derived entity and t
 We consider in this section a special case of processing where we allow calculated attributes (the yellow boxes) to be references to objects instead of just primitives. To enable simple lineage, we restrict this to the case where they are references to non-derived entities. 
 We also allow the case where such an attribute of a class may have a type (such as Risk Factor) and the reference stored in the object could be to an object of any subclass of that type (again restricted to non-derived entities). 
 
-This optional approach allows greater abstraction, which in some cases simplifies things, and in some cases adds more complexity.  It allows us to create concise and maintainable  translations on datamodels which  have the concept of inheritance, which can be nice or can be confusing depending on the experience of the user. The approach also takes us a bit further away from the analogy to excel that we have in row lineage and cell lineage, and also means that we need to add the concept of “class type” into our Object to CSV translation to deal with the case of one attribute containing objects of different subtypes. So that approach is optional…and It’s use will highlight the relative  pros and cons of such an approach.
-We will highlight the visualisation of this with a worked example [ to be completed]
+This optional approach allows greater abstraction, which in some cases simplifies things, and in some cases adds more complexity.  It allows us to create concise and maintainable  translations on datamodels which  have the concept of inheritance, which can be nice or can be confusing depending on the experience of the user. 
  
 
 # Linking to regulations/requirements
@@ -486,30 +485,6 @@ At the start of our workflow modules we can describe any links between workflow 
  
 This link can followed easily in the smart text editor/navigator in the reference implementation. 
 
-
-# Object to CSV transformations
-
-To enable the running of the tests in RPMN, we need to describe how a CSV format should be used to create an object.
-
-All objects of an entity (e.g. the DeltaSensivity entity) are contained in a single list named after the Entity (e.g. DeltaSensitivity_BaseTable). This means that we can have one csv per  lists (e.g. DeltaSensitivity_BaseTable.csv or  GIRR_RiskFactor_BaseTable.csv) , and then one row per object in the list.
-So how do we represent an object as a row in the csv file?
-
-First by convention we have column headers which match the attribute names in the entity.
-It is fairly straight forward to consider how the attributes of primitive types (String, Numbers, Enumerated Values) of an object are  represented in rows of a CSV file, these are just the text representation of the value, such as 10.0, USD, “GIRR Risk Factor 1”.
-
-This is a bit trickier for the referenced attributes, especially when they may be describing 1 to N relationships. Note that these references are always to objects that will be in another list (and so another csv file). 
-
-We use a convention here where for 1 to 1 refences we use the unique id of the object. For example “Delta_Sensitivty4” would be used to show the relationship described by the lowest  line in this lineage diagram below…this is enough information to create an an-memory object in an object oriented language like Java or Python because we know clearly that the type of the object is a reference to a DeltaSensitivity, and we know that all DeltaSensitivity objects, are show in the file DeltaSensitivty_BaseTable.
-
-We note that in our data model modules only one fields can be described as the ID field, for convenience it makes sense to make this the first column in our CSV files.
-
-![rows linege](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
- 
-We also have the case (as per above) where we might have a 1 to N relationship, such as the highest line in the above lineage diagram. Here we use the convention of listing the id’s in square brackets such as [GIRR_Risk_Factor1, GIRR_Risk_Factor2]
-
-This  becomes a bit more complicated if we allow for the optional situation of allowing “ Referenced Objects as calculated attributes”  AND allowing an attribute to contain 1 objects of one or more subtypes of the attributes type…the complication comes from not knowing exactly which file to look up the identifier if we don’t know which subclass was used for the referenced object. Here we have a convention of prefixing the referenced Id with  “object:className:”  such as “object:DeltaSensitivity:Delta_Sensitivty4”
-
-[TBC: Add some examples]
 
 
 # Translation to RPMN from existing Formats
