@@ -77,6 +77,8 @@ subdomain_enumeration
 
 cube_structure_item
 
+variable_set_enumeration
+
 so we choose in turn each of these tables in the left hand naviation panel, and right click on it and choose export -> Excel. Once exported, save the Excel file as CSV UTF-8, and give it the same name as the table but in lower case.
 
 This is all the files we need.
