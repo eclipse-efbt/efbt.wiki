@@ -1,37 +1,40 @@
 # Introduction
 
-We describe here the standard of RPMN and its approach to describing regulatory models, and regulatory transformations .
+We describe here the standard of XCoreL and its approach to describing regulatory models, and regulatory transformations .
 
-RPMN allows well tested practices and technologies to be applied to this problem. RPMN is intended to work well with the BIRD project, but can be used for other regulatory projects and other datamodels. 
+XCoreL is an extension of the existing [Eclipse XCore](https://wiki.eclipse.org/Xcore) standard, which is a human (and computer) readable version of Ecore.<br><br>
+						
+
+XCoreL allows well tested practices and technologies to be applied to this problem. XCoreL is intended to work well with the BIRD project, but can be used for other regulatory projects and other datamodels. 
 
 The Eclipse Free BIRD Tools project defines this specification, and it also provides a reference implementation of the standard with tool support and an example describing a complex prudential regulation (FRTB SBA, part of the EBA Corep market risk regulation)
 
 In describing the standard, we use some screenshots from the reference implementation and FRTB example to help describe the concepts.
-RPMN  provides:
+XCoreL provides:
 
 •	A clear link between regulatory  logic (transformations) and data models.
 
 •	The ability to use any modern Object Oriented language (such as Python, Java, C sharp, C++,  Scala)  for executable transformations and all its mature runtimes, language and debug support. Executable transformations are optional if we prefer to stick to more business friendly, language independent, specifications of transformations. There is a clear link between any executable transformation and its business-friendly specification
 
-•	The ability to use a range of existing libraries (e.g.  Eclipse Modelling Framework or Python’s Django) to support the generation of persistence, UI form generation , object relational mapping, web based API’s in order to auto-generate useful working proto-types from the RPMN artefacts which  can generate required report data.
+•	The ability to use a range of existing libraries (e.g.  Eclipse Modelling Framework or Python’s Django) to support the generation of persistence, UI form generation , object relational mapping, web based API’s in order to auto-generate useful working proto-types from the XCoreL artefacts which  can generate required report data.
 
 •	The ability to have full attribute lineage pre-execution.
 
 •	The ability to have full data lineage post-execution through an object instance tree created by the execution of functions.
 
-•	The ability to specify lineage and specify behaviour independent of execution language (commonly described as specification and function documentation in software projects).
+•	The ability to specify lineage and specify behavior independent of execution language (commonly described as specification and function documentation in software projects).
 
-•	The ability to create example input and expected results for well-defined test scenarios, as a means of specifying very detailed behaviour without choosing a programming language for execution…following the practices of test-driven development.
+•	The ability to create example input and expected results for well-defined test scenarios, as a means of specifying very detailed behavior without choosing a programming language for execution…following the practices of test-driven development.
 
 •	Great compatibility with current approach and architecture of BIRD project, such as LDM , IL , derivation and generation transformations, and business-friendly logical transformations.
 
-•	Collaborative development between subject matter experts, to produce human and machine readable artefacts usable by frameworks for generating working prototypes which are extendable (collaboratively ) by technical programmers.
+•	Collaborative development between subject matter experts, to produce human and machine readable artifacts usable by frameworks for generating working prototypes which are extendable (collaboratively ) by technical programmers.
 
 •	Reuse of existing standards and frameworks wherever possible. We have no need to re-invent the wheel here, the problem is in no way new, we generally can wire up slightly adapted, well tested, well understood, well documented existing wheels to achieve the result and we should do this rather than try to create something from scratch for a well-known problem that just needs an open, non-proprietary, standard to allow collaboration.
 
-# RPMN Artefacts and representations
+# XCoreL Artefacts and representations
 
-RPMN describes these 5 artifacts of regulatory processing:
+XCoreL describes these 5 artifacts of regulatory processing:
 
 •	Data Model 		– the meta data describing things like derivatives and loans
 
@@ -43,15 +46,15 @@ RPMN describes these 5 artifacts of regulatory processing:
 
 •	Tests 			– example inputs and expected results of processing
 
-For each of these artefacts RPMN describes them, and the links between them, with these 3 interchangeable formats
+For each of these artifacts XCoreL describes them, and the links between them, with these 3 interchangeable formats
 
 •	Simple text formats, suitable for business users and version-control friendly.
 
 •	Visual representations, suitable for business users.
 
-•	An object tree which is in line with a particular UML class diagram (used by technical users and tool developers as a standard means to interact with the artefacts in an object-oriented language).
+•	An object tree which is in line with a particular UML class diagram (used by technical users and tool developers as a standard means to interact with the artifacts in an object-oriented language).
 
-So, for any stored RPMN text file we can represent this as a visualisation or an object tree also, it is always possible to translate between these 3 formats.
+So, for any stored XCoreL text file we can represent this as a visualisation or an object tree also, it is always possible to translate between these 3 formats.
 
 ## Simple Text Formats
 
@@ -62,9 +65,9 @@ Each .rpmn file will describe a ‘module’ and that module will be of a module
 
 ![module_name](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_name.PNG)
 
-We may want to split the modules related to one artefact type (e.g. data models) into multiple files…that is encouraged and helps limit the impact when changing a file. 
+We may want to split the modules related to one artifact type (e.g. data models) into multiple files…that is encouraged and helps limit the impact when changing a file. 
 
-We can have dependencies between modules, for example a module for workflow artefacts might reference an item in a data model module. We note that in this case we will record the dependency in the first few lines as annotation “dependency” dependent module name
+We can have dependencies between modules, for example a module for workflow artifacts might reference an item in a data model module. We note that in this case we will record the dependency in the first few lines as annotation “dependency” dependent module name
 
 For example below we show here on the right a workflow module called frtb_workflow_module (which starts with the word WorkflowModule) we note that it has a dependency on  the bird data model module and links to an item within it called GIRR_risk_factor
  
@@ -73,13 +76,8 @@ For example below we show here on the right a workflow module called frtb_workfl
 By recording these dependencies, we can really simplify change  management, we know if we change a file (e.g. delete part of it) it can only have an impact of files that record it as a dependency.
 
 ### Data models
-We note that the text of data model modules is always valid Eclipse  Xcore (https://wiki.eclipse.org/Xcore)  syntax (the grammar definition is a subset of XCore)…this enables us to use the excellent Eclipse Edapt tool (https://www.eclipse.org/edapt/) for forward engineering of data models, as forward engineering  is a large part  of the BIRD project currently without an open solution.  The following 3 short videos demonstrate the power and flexibility of Edapt for forward engineering:
+We note that the text of data model modules is always valid Eclipse  Xcore (https://wiki.eclipse.org/Xcore)  syntax (the grammar definition for datmodels is a subset of XCore)…
 
-forward engineering edapt1 - https://youtu.be/KF3N8YcF6ow
-
-forward engineering edapt2 - https://youtu.be/gpW2-ub6wW4
-
-Automatic data migrations of LDM data matching the FE structural migrations - https://youtu.be/ex-1285CcuU
 Workflow
 
 We note that the current text format for workflow modules could be made more user friendly. Since we only use a small part of BPMN we are checking if we could use the simpler text format of mermaid workflow diagrams (https://mermaid-js.github.io/mermaid/#/./flowchart?id=flowcharts-basic-syntax ) .. this work is address in issue 954- https://github.com/eclipse/efbt/issues/954
@@ -107,7 +105,7 @@ We store a hierarchy of text, and give a name to each level in the hierarchy whi
 ![requirements](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/requirements.PNG)
 
 ## Visual representations
-Similar to BPMN, RPMN comes with a number of standard visualisations of its artefacts to quickly communicate information, 
+Similar to BPMN, XCoreL comes with a number of standard visualisations of its artefacts to quickly communicate information, 
 
 ### Data model 
 The data model is visualised as a UML class diagram, note that the items in green here relate to enumerations/domains and the yellow items related to classes/entities
@@ -147,12 +145,12 @@ These are in Psuedo-SQL, text is fine for displaying these
 
 ### Lineage
 
- Although it is not one of the primary artefacts, we enforce lineage within RPMN derivation transformations and have a number of ways to visualise it conceptually…for now we do not make these visualisations a mandatory part of the specification but we describe them in the lineage section of this document.
+ Although it is not one of the primary artefacts, we enforce lineage within XCoreL derivation transformations and have a number of ways to visualise it conceptually…for now we do not make these visualisations a mandatory part of the specification but we describe them in the lineage section of this document.
 
 ## Object instance Trees matching UML
 
 ### The models
-RPMN also comes with a technical information model which makes it easy to interact with for technical tool developers.
+XCoreL also comes with a technical information model which makes it easy to interact with for technical tool developers.
 
 The technical information model that is used to represent the object trees is stored as 6 UML diagrams described here : https://github.com/eclipse/efbt/tree/develop/openregspecs/model/core_model/images each in both .png and .svg image formats…there is one for each part of the regulatory artefacts
 
@@ -172,22 +170,22 @@ Most of these models are based on existing well used standards, however we remov
 
 ![sqllite](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sql_lite%20class%20diagram.png)
 
-The Xcore class diagram is based on a cutdown version of  Eclipse XCore which acts as a way to define the very basics of classes relationships and attributes in UML. Xcore has a published UML diagram behind it which we stripped down only to what is essential for RPMN..for example we removed its link to XTend which is an executable expression language….XCore text files can be visualised as UML class diagrams.
+The Xcore class diagram is based on a cutdown version of  Eclipse XCore which acts as a way to define the very basics of classes relationships and attributes in UML. Xcore has a published UML diagram behind it which we stripped down only to what is essential for XCoreL ..for example we removed its link to XTend which is an executable expression language….XCore text files can be visualised as UML class diagrams.
 
-BPMN-Lite is based on a cutdown version of OMG’s BPMN standard which acts as a way to define how tasks should be grouped to improve understanding, and in what order they should run .  From the UML definition described in the  BPMN  OMG specification we stripped down (massively) only to what is essential for RPMN; for example RPMN has just 3 types of task, and allows them to be grouped in sub-processes, and order is defined by either an including or parallel gateway.
+BPMN-Lite is based on a cutdown version of OMG’s BPMN standard which acts as a way to define how tasks should be grouped to improve understanding, and in what order they should run .  From the UML definition described in the  BPMN  OMG specification we stripped down (massively) only to what is essential for XCoreL ; for example XCoreL has just 3 types of task, and allows them to be grouped in sub-processes, and order is defined by either an including or parallel gateway.
 
 SQL-lite is a very cut down simplification of SQL
 
 We also combine all these models into one model file stored in the Ecore format at 
 https://github.com/eclipse/efbt/blob/develop/openregspecs/model/model/open_reg_specs.ecore
 
-For historical reasons the file is, for now, called open_reg_specs (since RPMN is a way to create open specifications for regulatory artefacts)
+For historical reasons the file is, for now, called open_reg_specs (since XCoreL is a way to create open specifications for regulatory artifacts)
 
 We note that Ecore is a software-language-independent standard for model driven engineering which acts as the reference implementation for OMG’s EMOF (essential Meta-Object-Facility) standard. EMOF is a cutdown version of CMOF (Comprehensive Meta-Object-Facility). CMOF is the standard used to describe both UML and BPMN in OMG specifications. As a note, Eclipse Xcore  is a human readable text focussed version of Ecore , which can easily be converted to and from the ECore format.
 
 There are a number of useful open-source tools built around the Ecore standard. For example frameworks   which will generate Java or Python classes representing the classes in Ecore files (Eclipse Modelling Framework and PyEcore frameworks)
 
-Using the Eclipse Free BIRD Tools reference implementation  we can visualise the object tree associated with the RPMN text files if we want to, this is a nice addition but not essential for business users. The main purpose of the object tree is to allow a consistent way for technical users and technical software to interact with the artefacts, effectively standardising the machine-readable aspect of the standard. Enabling the creation of good tools for RPMN means we must have a good means for technical users to easily interact with the artefacts.
+Using the Eclipse Free BIRD Tools reference implementation  we can visualise the object tree associated with the RPMN text files if we want to, this is a nice addition but not essential for business users. The main purpose of the object tree is to allow a consistent way for technical users and technical software to interact with the artifacts, effectively standardising the machine-readable aspect of the standard. Enabling the creation of good tools for RPMN means we must have a good means for technical users to easily interact with the artifacts.
 
 We show here an example of the object tree for the workflow module frtb_workflow_module. We can see that we navigated down the tree of composed objects on the left to find an object called GIRR_Risk_Factor of class UserTask. We then look at the attribute values of that class in the properties view at the bottom right. We note that one on the attributes is actually a reference to another object from the bird data model module (an object also called GIRR_Risk_Factor but of class XClass). We highlight these links is the following image, you can match the red crosses and the blue crosses:
 
@@ -200,17 +198,17 @@ We can also see that this object called GIRR_Risk_Factor of class XClass exists 
 The object instance trees are used in the Eclipse Free BIRD tools reference implementation to greatly facilitate code generation of other object-oriented languages, to create visual representations, and to support upload from other formats such as SQLDeveloper which is heavily used in the BIRD project.
 
 The link between text files and object trees following the UML model
-The grammar of all text formats for all artefacts are stored in an .xtext file.
+The grammar of all text formats for all artifacts are stored in an .xtext file.
 Eclipse Xtext is similar in style to EBNF description of grammars.
 
-Xtext files not only describe the grammar but also describe how a text sentence in the grammar is converted into an Abstract Syntax Tree (AST) where the AST is described as an object instance tree where the objects specifically are instances of the UML classes describing the artefacts (Xcore datamodel ,BPMN-lite etc)
+Xtext files not only describe the grammar but also describe how a text sentence in the grammar is converted into an Abstract Syntax Tree (AST) where the AST is described as an object instance tree where the objects specifically are instances of the UML classes describing the artifacts (Xcore datamodel ,BPMN-lite etc)
 
-The XText file for RPMN  lives at https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.openregspecs.dsl/src/org/eclipse/efbt/openregspecs/dsl/OpenRegSpecs.xtext
+The XText file for XCoreL lives at https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.openregspecs.dsl/src/org/eclipse/efbt/openregspecs/dsl/OpenRegSpecs.xtext
 Here we see one section which shows how a grammar rule links items of text to attributes of the UML model:
 
 https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/select.PNG
  
-The Xtext file refers to the data model via the open_reg_specs.ecore file…amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RPMN including its smart navigable text editors, code generators and visualisations.
+The Xtext file refers to the data model via the open_reg_specs.ecore file…amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of XCoreL including its smart navigable text editors, code generators and visualisations.
 
 The format of XText files is described here https://www.eclipse.org/Xtext/documentation/301_grammarlanguage.html
 Eclipse Xtext does come with a set of open source tools (written in Java), but we use it in the specification to show how a grammar is linked to a UML diagram which can contain items of the AST.
@@ -221,12 +219,12 @@ Given the open-ness and long-standing adoption of the XText standard we consider
 
 Practically, we also have already excellent tools available in Java and Python.
 
-We could argue that the use of XText gives some advantage to RPMN language support tools written in Java or Python as they have useful open source  tools already built around the XText standard. But it is possible to write these in different languages also .
+We could argue that the use of XText gives some advantage to XCoreL language support tools written in Java or Python as they have useful open source  tools already built around the XText standard. But it is possible to write these in different languages also .
 
-We note that for both Java and Python tools using Xtext we have great examples of code generation from the AST produced by the grammar…and we use this in practice to convert from our basic Xcore-lite  data model  into other languages (like Java, Python, C-Sharp, Scala, XBase)…so even Java or Python RPMN Tools can be used to create runtimes in C-sharp, Scala, etc.
+We note that for both Java and Python tools using Xtext we have great examples of code generation from the AST produced by the grammar…and we use this in practice to convert from our basic Xcore-lite  data model  into other languages (like Java, Python, C-Sharp, Scala, XBase)…so even Java or Python XCoreL Tools can be used to create runtimes in C-sharp, Scala, etc.
 
 # Lineage model
-RPMN has an unrivalled lineage model, which has been a design goal from its very inception and never compromised on. It is based on only the basic concepts of the object-oriented paradigm, and the concept of derived versus non derived objects, and the concept of lists of objects.
+XCoreL has an unrivaled lineage model, which has been a design goal from its very inception and never compromised on. It is based on only the basic concepts of the object-oriented paradigm, and the concept of derived versus non derived objects, and the concept of lists of objects.
 
 ## What is Object Oriented Paradigm
 In the object-oriented paradigm, we define classes and attributes and operations. The operations are limited in terms of what inputs they can use in their executable logic….they can only use the attributes defined in class, and any parameters passed to the operation. 
@@ -242,7 +240,7 @@ Eclipse Free BIRD tools contains a very generic simplified object-oriented langu
 
 ## Derived and Non-Derived Entities
 
-In RPMN we split our entities into derived and non-derived entities.
+In XCoreL we split our entities into derived and non-derived entities.
 
 Derived entities contain attributes which are derived from attributes of other entities via operations.
 
@@ -342,7 +340,7 @@ Thirdly, it is important to note that not all banks report all regulations and a
 Since we have transitive and divisible attribute lineage, we can find the subset of fields required for a bank’s subset of reporting requirements…there is no point in a bank providing all the fields required for FRTB SBA to a data model if they don’t need to report FRTB SBA.
 For anyone involved in regulatory reporting it is a life spend mostly determining what is the long line of processing to determine how a number should or did get into a box..if we can just show the lines that saves a lot of time and effort.
 
-We highlight this with an old example from an earlier revision of RPMN. Here green lines where described as yellow dotted lines, and green entities were final outputs required for reports, and I this example we put the non-derived entities at the top of the diagram not the bottom. We see in this example that we greyed-out anything not required via transitive lineage for one of the report cells to show the concept of divisible attribute lineage.
+We highlight this with an old example from an earlier revision of XCoreL . Here green lines where described as yellow dotted lines, and green entities were final outputs required for reports, and I this example we put the non-derived entities at the top of the diagram not the bottom. We see in this example that we greyed-out anything not required via transitive lineage for one of the report cells to show the concept of divisible attribute lineage.
 
 ![divisiable](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/DD_Vismode.PNG)
 
@@ -368,10 +366,10 @@ We show here the 24 lines of code that was required for step 1 in the reference 
 
 A 20-minute demo showing the execution of the executable FRTB transformations is available at https://youtu.be/DtlwacMIaSM
 
-Note that instead of generating straight Java or Python, we prefer to generate structures that are understood by frameworks, whereby the frameworks can autogenerate lots of stuff for us like user interface forms, data validations, automatic persistence, and others. In the case of Django this is done by creating annotated Python classes with a particular set of annotations. For Eclipse Modelling Framework this is done by creating XCore with the Xtend extensions, which in turn autogenerates persistence, visualisation and data validation components in Java compatible with the Eclipse Modelling Framework (and its many extensions)
+Note that instead of generating straight Java or Python, we prefer to generate structures that are understood by frameworks, whereby the frameworks can auto-generate lots of stuff for us like user interface forms, data validations, automatic persistence, and others. In the case of Django this is done by creating annotated Python classes with a particular set of annotations. For Eclipse Modelling Framework this is done by creating XCore with the Xtend extensions, which in turn auto-generates persistence, visualisation and data validation components in Java compatible with the Eclipse Modelling Framework (and its many extensions)
 
 # Scenarios and Tests
-When we derive a derived attribute, we can consider that there might be a few different scenarios for how it is derived according to certain circumstances or edge cases. In RPMN we allow these scenarios to be defined so as to make the description of requirements easier, and to give the tests a cleaner definition of coverage, and to simplify lineage in the case where we are interested in a particular subset of possible scenarios.
+When we derive a derived attribute, we can consider that there might be a few different scenarios for how it is derived according to certain circumstances or edge cases. In XCoreL we allow these scenarios to be defined so as to make the description of requirements easier, and to give the tests a cleaner definition of coverage, and to simplify lineage in the case where we are interested in a particular subset of possible scenarios.
 
 ## Scenarios in workflow
 
@@ -379,7 +377,7 @@ In our workflow module we note the scenarios that can be associated with the der
 
 ![scenario inflation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_example_inflation2.PNG)
  
-We note in the description of the scenario a data condition where this scenario should apply. And we note the required attributes for the calculation for each scenario (it happens to be the case that there are no required attributes for our inflation scenario as the desired behaviour is to default the tenor attribute to zero). Note that this means we have information about lineage without needing to define the executable code.
+We note in the description of the scenario a data condition where this scenario should apply. And we note the required attributes for the calculation for each scenario (it happens to be the case that there are no required attributes for our inflation scenario as the desired behavior is to default the tenor attribute to zero). Note that this means we have information about lineage without needing to define the executable code.
 
 ## Scenario Operations 
 In our data model we create an operation for each scenario, the name of the operation concatenates the name of the derived attribute and the name of the scenario as shown here, optionally we can put executable code in an object oriented language of our choice as a string.:
@@ -396,7 +394,7 @@ We noted previously that we may want to use red lines to show the lineage from a
 
 There is an interesting case where we may want to focus on one scenario, or we may know that a reporting bank never uses a particular scenario. In which case we could display lineage in this case by ignoring the required attributes that came from unused scenarios.
 
-We also may want to use the below visual conception of lineage whereby we show the lineage of each scenario specifically. This example below is from an old slightly out of date example of RPMN. Here we are showing output layers and their attributes in light green, and their selection layers in dark green. We show derived attributes in light yellow boxes, and for each scenario of the derived attribute we show this as a dark yellow circle. We show non derived entities and their attributes in red boxes. Then we show the lineage between a selection layer and the attributes with lines, and we show the lineage between scenarios and other attributes (derived or non-derived) with lines. 
+We also may want to use the below visual conception of lineage whereby we show the lineage of each scenario specifically. This example below is from an old slightly out of date example of XCoreL . Here we are showing output layers and their attributes in light green, and their selection layers in dark green. We show derived attributes in light yellow boxes, and for each scenario of the derived attribute we show this as a dark yellow circle. We show non derived entities and their attributes in red boxes. Then we show the lineage between a selection layer and the attributes with lines, and we show the lineage between scenarios and other attributes (derived or non-derived) with lines. 
  
 ![full lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_lineage1.PNG)
 
@@ -428,7 +426,7 @@ Note that the inputs are from the entities associated with selectAttributes and 
  
 Note that here our source entity for the generation transformation rule is a derived entity. In some cases it is nice to show a test has the non-derived entities that were used to derive the derived entites….this is then truly start to finish and desirable by some banks who like a “test boundary” that starts with non-derived entities and ends up with end results, so that  we show end to end processing in a test boundary understood by users who probably  only ever populate the non-derived tables.
 
-If we are to do this then this means that we will be exercising more than one derivation transformation rule, and potentially only selected scenarios for those derivation tranformations. 
+If we are to do this then this means that we will be exercising more than one derivation transformation rule, and potentially only selected scenarios for those derivation transformations. 
 
 To this end , E2E scope can also used for this case and can specify a list of scenarios like this:
 
@@ -487,18 +485,18 @@ This link can followed easily in the smart text editor/navigator in the referenc
 
 
 
-# Translation to RPMN from existing Formats
+# Translation to XCoreL from existing Formats
 [TBC]   
 Object Instance Trees again
 
 Code independence and porting
 
-Example , load from BIRD to RPMN in Python
+Example , load from BIRD to XCoreL in Python
 
 ## Disjoint Subtyping 
 
 [TBC]   
- We note in the FRTB example that we do not have Disjoint subtyping but this is currently  common pattern used in parts of the BIRD Logical DataModel . We believe we can represent this following this pattern: https://en.wikipedia.org/wiki/Composition_over_inheritance we look to address this in the translation from BIRD to RPMN in Eclipse Free BIRD Issue 
+ We note in the FRTB example that we do not have Disjoint subtyping but this is currently  common pattern used in parts of the BIRD Logical DataModel . We believe we can represent this following this pattern: https://en.wikipedia.org/wiki/Composition_over_inheritance we look to address this in the translation from BIRD to XCoreL in Eclipse Free BIRD Issue 
 
 ## Combined primary keys
 [TBC]   
@@ -508,7 +506,7 @@ We note in the FRTB example that we do not have combined identifiers but this is
 [TBC]   
 There are a few rules to follow in text formats, most of these are common in modern languages, and relate to naming of identifiers (e.g. starts with a letter, contains no spaces), and restriction of special characters including circumflexes, graves and acutes.
 
-# Licencing and the lineage of intellectual property rights.
+# Licensing and the lineage of intellectual property rights.
 
 [TBC]   
 As a project governed by the Eclipse Foundation, with its clear IP governance procedure, users have peace of mind in using it.
