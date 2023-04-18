@@ -12,25 +12,16 @@ The Eclipse Free BIRD Tools project defines this specification, and it also prov
 In describing the standard, we use some screenshots from the reference implementation and FRTB example to help describe the concepts.
 XCoreL provides:
 
-•	A clear link between regulatory  logic (transformations) and data models.
+•	A clear link between high level regulatory  logic (logical transformations) and data models.
 
-•	The ability to use any modern Object Oriented language (such as Python, Java, C sharp, C++,  Scala)  for executable transformations and all its mature runtimes, language and debug support. Executable transformations are optional if we prefer to stick to more business friendly, language independent, specifications of transformations. There is a clear link between any executable transformation and its business-friendly specification
-
-•	The ability to use a range of existing libraries (e.g.  Eclipse Modelling Framework or Python’s Django) to support the generation of persistence, UI form generation , object relational mapping, web based API’s in order to auto-generate useful working proto-types from the XCoreL artefacts which  can generate required report data.
-
-•	The ability to have full attribute lineage pre-execution.
-
-•	The ability to have full data lineage post-execution through an object instance tree created by the execution of functions.
-
-•	The ability to specify lineage and specify behavior independent of execution language (commonly described as specification and function documentation in software projects).
 
 •	The ability to create example input and expected results for well-defined test scenarios, as a means of specifying very detailed behavior without choosing a programming language for execution…following the practices of test-driven development.
 
-•	Great compatibility with current approach and architecture of BIRD project, such as LDM , IL , derivation and generation transformations, and business-friendly logical transformations.
+•	Great compatibility with current approach and architecture of BIRD project, such as LDM , IL , generation transformations, and business-friendly logical transformations.
 
-•	Collaborative development between subject matter experts, to produce human and machine readable artifacts usable by frameworks for generating working prototypes which are extendable (collaboratively ) by technical programmers.
+•	Collaborative development between subject matter experts, to produce human and machine readable artifacts usable by frameworks for generating working prototypes which are extendable  by technical programmers.
 
-•	Reuse of existing standards and frameworks wherever possible. We have no need to re-invent the wheel here, the problem is in no way new, we generally can wire up slightly adapted, well tested, well understood, well documented existing wheels to achieve the result and we should do this rather than try to create something from scratch for a well-known problem that just needs an open, non-proprietary, standard to allow collaboration.
+•	Reuse of existing standards and frameworks wherever possible. We have no need to re-invent the wheel here, the problem is not new, we generally can wire up slightly adapted, well tested, well understood, well documented existing wheels to achieve the result and we should do this rather than try to create something from scratch for a well-known problem that just needs an open, non-proprietary, standard to allow collaboration.
 
 # XCoreL Artefacts and representations
 
@@ -59,9 +50,9 @@ So, for any stored XCoreL text file we can represent this as a visualisation or 
 ## Simple Text Formats
 
 ### Modules
-Note that when we write text files we always use the .rpmn extension.
+Note that when we write text files we always use the .xcorel extension.
 
-Each .rpmn file will describe a ‘module’ and that module will be of a module type which relates to one of the 5 artefact types. The first word of the file specifies which kind of module it is. Each module is given a name…it is likely to match the file name with the .rpmn extension removed. The second word in the file gives the module name. For example all data model modules start with the word  package, here we show a data model module called bird. 
+Each .xcorel file will describe a ‘module’ and that module will be of a module type which relates to one of the 5 artefact types. The first word of the file specifies which kind of module it is. Each module is given a name…it is likely to match the file name with the .rpmn extension removed. The second word in the file gives the module name. For example all data model modules start with the word  package, here we show a data model module called bird. 
 
 ![module_name](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_name.PNG)
 
@@ -143,9 +134,6 @@ These are in Psuedo-SQL, text is fine for displaying these
 ### Requirements
  We don’t have an official visualisation for these, but they are suitable for display in a tree structure of sections and subsections.
 
-### Lineage
-
- Although it is not one of the primary artefacts, we enforce lineage within XCoreL derivation transformations and have a number of ways to visualise it conceptually…for now we do not make these visualisations a mandatory part of the specification but we describe them in the lineage section of this document.
 
 ## Object instance Trees matching UML
 
@@ -223,20 +211,7 @@ We could argue that the use of XText gives some advantage to XCoreL language sup
 
 We note that for both Java and Python tools using Xtext we have great examples of code generation from the AST produced by the grammar…and we use this in practice to convert from our basic Xcore-lite  data model  into other languages (like Java, Python, C-Sharp, Scala, XBase)…so even Java or Python XCoreL Tools can be used to create runtimes in C-sharp, Scala, etc.
 
-# Lineage model
-XCoreL has an unrivaled lineage model, which has been a design goal from its very inception and never compromised on. It is based on only the basic concepts of the object-oriented paradigm, and the concept of derived versus non derived objects, and the concept of lists of objects.
 
-## What is Object Oriented Paradigm
-In the object-oriented paradigm, we define classes and attributes and operations. The operations are limited in terms of what inputs they can use in their executable logic….they can only use the attributes defined in class, and any parameters passed to the operation. 
-
-Attributes in classes might be numbers or strings or dates or a member of an enumerated list.
-
-Classes might have a composition of (contain) 1 or more objects of another class (contained objects can only exist within a containing object)
-Also attributes might be associated with (refer to) 1 or more object which is an instance of  another class . 
-
-We can create instances of the classes (called objects) which have real values for the attributes…the classes themselves just act as cookie cutters for the objects.
-
-Eclipse Free BIRD tools contains a very generic simplified object-oriented language (a subset of Eclipse Xcore), which is not executable and only covers the very basics of classes, attributes, and relationships, and enables easy code generation of other languages like Java or Python. The basics of XCore are described here https://wiki.eclipse.org/Xcore
 
 ## Derived and Non-Derived Entities
 
@@ -246,38 +221,8 @@ Derived entities contain attributes which are derived from attributes of other e
 
 The names of entities which are derived entities, end in the text “_derived”.
 
-For each derived entity we will have a relationship to the objects it was derived from (which would be instances of another class). This might be a 1 to one relationship for simpler regulation like FinRep (e.g party-> party_derived), but could also be 1toN or Nto1 for things like netting or splitting or matching which occur a lot in the CoRep regulation.
-
-Visually we might choose to show derived entities in red and non-derived in yellow with a grey line between a derived entity and the entity it was derived from. 
-
-We may want to add the attributes underneath in yellow boxes, note that for the derived entity we do not show here the relationship attributes (as these are reflected by the grey arrows) but in the non-derived entities we do show the relationship attributes (like The Risk Factor in this example, which provides a link between the Delta_sensitivity entity and the GIRR_risk_factor entity).
-
-Note that in the attribute names, in the yellow boxes we replace underscores in the names of attributes with spaces, this makes the display much more readable. The actual attributes are not allowed to have spaces in their names, as described in the “naming conventions and restrictions” section of this document
-
-There is an interesting case where we might want to choose to reflect visually some relationship attributes as attributes in the derived entity , this is a special (optional) approach to processing which is described in a separate section of this specification called “referenced Objects as calculated  attributes”
-
-Note that it is possible in multi-step regulations like CoRep that we will have derived entities derived from derived entities so that we can keep full track of lineage.
-
-![lineage grey](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/linege_grey.PNG)
  
-For each attribute of a derived entity we add an operation, with no parameters, for calculating it, we use the same name as the attribute but with the additional text “_default”…we will show later in the “scenarios” section of this document that there might be multiple scenarios for creating one attribute, and we will show how we deal with that later…for now we focus on this default scenario. Optionally this can be filled in in the text representation for executable transformations and follows the basic rules of OO paradigm to determine what other attributes it can use. The operation can use any other attributes from the same derived entity, or attributes from the related objects. The logic is written as a string in quote marks and can be in any OO language, we will see later that it is quite easy to generate working code in that language.
-
-Note that we can use language specific editors to write and check that executable code.
-
-In the following example we have the operations which only ever refer to the attributes of the class or to attributes of the associated object called theRiskFactor or the associated N objects called theDeltaSensitivities.
- 
-![code example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/code_example.PNG)
-
-We note here that the operations are designed to calculate the attribute with the same name. 
-Visually we might choose to show a red line between derived attribute and the source attributes used in the function like so:
-
-![lineage red](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_red.PNG)
- 
-This is showing attribute lineage, we note that we are showing also the entity which the attribute belongs to which is an important part of the lineage which is not captured if we model operations in isolation from  where their parameters come from (such as standalone BIRD VTL operations, outside of the context from where they are called, or SMCubes Variables to SMCubes variables regardless of their cube in BIRD). Transitive lineage also gives true lineage of derived fields calculated from derived fields (by “following the red lines”) as described in the transitive lineage section of this document.
-
-We can also note that there is an order required in calculating derived attributes, e.g. we cannot calculate Weighted_GIRR_delta_sensitivity until we have calculated GIRR_delta_risk_weight. This order is specified in the service tasks of the workflow modules, since each service task relates to the derivation of one of these attributes (see workflow example above from the visualisation section)
-
-We note that all operations are side-effect free and immutable, i.e.   they do not set any variables other than the one they are assigned to set (and they only set it once per object, and nothing else sets/amends that variable) and they do not use any other variables outside of the limited scope that they are allowed to use.
+For each attribute of a derived entity we add an operation, with no parameters, for calculating it.
 
 ## Entity Lists
 
@@ -285,206 +230,18 @@ For each entity, we have a second entity that contains a list of those entities 
 
 For a “DerivedTable” it will have an association to one or more other entity list which is used to create that list…in the basic case we have 1 to 1 relationship and we create one derived entity for an associated  non -derived entity (e.g. Party and Party_derived in the BIRD data model). But we have other cases like netting/matching/splitting where we have Nto1, or 1 toN relationships, potentially to more than one other entity list. By convention we start the name of those associations with source lists with the word “source_”
 
-We also have an operation for creating the list of derived entities from the source lists of entities. This is often a simple case of creating one item in the list for each item in a single source list. It can be more complex though such as here in the FRTB example where we filter and net things:
-
-![table creation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/table_creation.PNG)
- 
-Note that it clearly makes sense that this operation to create the list of derived entities, from other list(s) should be run before the derived attributes are set on the newly created objects. As a convention, in our workflow, the running of this operation is depicted by a service task that created the id of the derived entity.  
-
-We can show the lineage from this operation by putting green lines between the entity and the attributes that were used from items in the list like this:
-
-![linege green](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_green.PNG)
- 
- So, for example if we were netting a set of trades by currency, then our function to create the new objects would need to look at the currency field of each object in the source list. We can then say really that any attribute in the new object is based not only on the attributes from their operations (reflected by red lines) but also from the green  lines as the object never could have been created in the first place without that field (currency in this example)
-
-Note that this operation should actually set the attribute which represents the id when it creates the object.
-
-The other extremely important thing done by this operation is that it sets the association between the newly created derived object and the existing objects from the source list(s) that can be used in the calculation of the other derived attributes of the object….this is what gives us excellent attribute AND data lineage as we are building up a relationship between the objects used to create new objects with a knowledge of which fields were used. When we have actually run the calculation we can show the list of  objects visually as tables, and show these relations between objects as lines as follows (we are here linking objects to objects, visually we are putting a line to the id field of the linked objects) because of the similarities to Excel we like to call this Row lineage, we are showing where which rows in source tables were used in the creation of rows in a target table:
-
-![row lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
- 
-Since we know that the calculation of attributes is from specific attributes of these source instances/rows we can show that lineage also, we could show for all cells  which would be quite a busy diagram so we  show just 2  cells here. 
- 
-![cell lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/cell_lineage.PNG)
-
-There are probably  better ways to show this information (such a visualisation would get pretty busy for a lot of data). We note that the cells used to derive a cell, are always in the rows that are used to derive the row associated with the attribute/cell. 
-
-We note that we like to call this lineage “Cell lineage” as it is very similar to the concept of excel formula (since we know the formula for creating the row from the operation that is calculating the attribute)
-
-Note that we like to call row and cell lineage “Data lineage” as opposed to “Attribute Lineage” since it is a post-execution concepts. Attribute and Data lineage are related as we see in this 20 second  visualisation https://www.youtube.com/watch?v=YVgpGv_PK4U
-
-For completeness, we do allow the setting of other attributes in the created object at the point where we are creating the object instances. For example, if we are creating more than one item from each source item (like cashflows from a security, or creating notional positions from derivatives for CoRep’s market risk regulation) we might want to populate an attribute called index at this time. Order is something that might be set like this also (like ordering size of exposures to get the top 10 large exposures for COREPs large exposure report).… we note that to calculate order we needed to have the full set of items from the source list, so it is only really possible to do that at the point of instance creation.
-
-Visually such attributes can be coloured in red since they are not following the same lineage rules as the other attributes… 
-
-![order example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/order_exmple.PNG)
- 
-we note that to calculate order we needed to have the full set of items from the source list.
-
-## Transitive and divisible lineage
-
-### Transitive attribute lineage  
-
-Note that it is very common in CoRep to have multiple steps of processing required in order to populate a template. This occurs in FRTB but we have only showed the first step in our example for now. Multiple steps can be shown as derived entities which have as their source other derived entities. Typically in industry solutions it is hard to show the lineage for these CoRep calculations , however the lineage properties  of XCoreL make it easy. For any attribute in a derived entity, we can say that the it is dependent on the attributes of its source entity that are pointed to by red lines, and also those pointed to from the associated  derived entity by green lines. If the source entity(s) are themselves derived entities, then we can recursively apply that process to find out what non-derived attributes the attribute is based upon.
-
-### Divisible Attribute lineage
-
-Since we know the operations associated with red lines and green lines, we can create a cutdown version of processing for just one attribute (or even multiple attributes). We noted previously that for a generation rule for one report we can represent this as a set of derivation translations (which are the operations). So, from this we could consider for one report, or even one cell in a report, what is the subset of non-derived fields required, and the subset of logic required. This is extremely powerful for several reasons. 
-
-First, divisible attribute lineage helps us to understand or debug logic for a report or report cell by throwing away hundreds of items and operations that are not needed for that task so we can see the wood for the trees.. Divisible data lineage also provides a neat way to focus on just the calculations and intermediate calculated values that were used in the calculation of a report or report cell.
-
-Second, we can take an incremental approach to data mapping from a banks data to the regulatory data model. So at first a bank can map just the data required for report 1 by using lineage to  get the subset of fields required for report 1. This can be checked and reviewed before mapping further fields. A common finding when banks try to map all required data as a “big bang” exercise is that they try to map everything before running the logic, and then on the first run of the logic  almost everything falls over or gives mostly unexpected/empty results, and then a lengthy and expensive debug process follows for the next 6 months.
-
-Thirdly, it is important to note that not all banks report all regulations and all approaches for each regulation, and that they may even use different systems for some regulations if they are confident in existing systems. So a bank might report COREP but use the maturity ladder approach for market risk and not FRTB for market risk. Or they might use an internal model for all of market risk, or they might have a small trading book and therefore have a waiver so they don’t need to report market risk, or they might have spent so much time invested in an existing product from COREP market risk that they decide to do that part of COREP with a separate system.
-
-Since we have transitive and divisible attribute lineage, we can find the subset of fields required for a bank’s subset of reporting requirements…there is no point in a bank providing all the fields required for FRTB SBA to a data model if they don’t need to report FRTB SBA.
-For anyone involved in regulatory reporting it is a life spend mostly determining what is the long line of processing to determine how a number should or did get into a box..if we can just show the lines that saves a lot of time and effort.
-
-We highlight this with an old example from an earlier revision of XCoreL . Here green lines where described as yellow dotted lines, and green entities were final outputs required for reports, and I this example we put the non-derived entities at the top of the diagram not the bottom. We see in this example that we greyed-out anything not required via transitive lineage for one of the report cells to show the concept of divisible attribute lineage.
-
-![divisiable](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/DD_Vismode.PNG)
-
-# Code generation
-
-We noted before that by using XCore as the skeleton for object-oriented classes we can put code as text strings in any OO language to describe the operations… in the Eclipse Free BIRD Tools reference implementation we use a language called XTend  (https://www.eclipse.org/xtend/index.html) which actually works well with XCore syntax for classes. 
-
-Since we have the object instance tree for the AST of the XCore text it is surprisingly easy to traverse this to make code in the object-oriented language of your choice. A common way to do this is with a templating language. 
-
-The out of the box java tools that come with Eclipse XText provide a hook for doing this code generation process and promote the use of Eclipse XTend templates https://www.eclipse.org/xtend/documentation/203_xtend_expressions.html#templates 
-and we do this in the reference implementation in the following file : https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.openregspecs.dsl/src/org/eclipse/efbt/openregspecs/dsl/generator/OpenRegSpecsGenerator.xtend
-
-In this generation we need to 2 things
-
-1.)	Traverse the object instance tree of the data model modules to create the class files in the target language (e.g. Python or Java or Xtend)
-
-2.)	Traverse the object instance tree of the workflow modules, to run the operations of the class files in the correct order…note that the 
-operations take no parameters, and they are used to set the attributes with the same name as the operations.
-
-We show here the 24 lines of code that was required for step 1 in the reference implementation to show that it is not too tricky:
- 
-![code gen](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/code_genaration.PNG)
-
-A 20-minute demo showing the execution of the executable FRTB transformations is available at https://youtu.be/DtlwacMIaSM
-
-Note that instead of generating straight Java or Python, we prefer to generate structures that are understood by frameworks, whereby the frameworks can auto-generate lots of stuff for us like user interface forms, data validations, automatic persistence, and others. In the case of Django this is done by creating annotated Python classes with a particular set of annotations. For Eclipse Modelling Framework this is done by creating XCore with the Xtend extensions, which in turn auto-generates persistence, visualisation and data validation components in Java compatible with the Eclipse Modelling Framework (and its many extensions)
-
-# Scenarios and Tests
-When we derive a derived attribute, we can consider that there might be a few different scenarios for how it is derived according to certain circumstances or edge cases. In XCoreL we allow these scenarios to be defined so as to make the description of requirements easier, and to give the tests a cleaner definition of coverage, and to simplify lineage in the case where we are interested in a particular subset of possible scenarios.
-
-## Scenarios in workflow
-
-In our workflow module we note the scenarios that can be associated with the derivation of an attribute. Here is an example from FRTB where we have a scenario called “default” used where the GIRR Risk Factor is not of type “Inflation”, and a second scenario called “inflation” where the GIRR Risk Factor is of type “Inflation” (in this case we are going to default the tenor to zero)
-
-![scenario inflation](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_example_inflation2.PNG)
- 
-We note in the description of the scenario a data condition where this scenario should apply. And we note the required attributes for the calculation for each scenario (it happens to be the case that there are no required attributes for our inflation scenario as the desired behavior is to default the tenor attribute to zero). Note that this means we have information about lineage without needing to define the executable code.
-
-## Scenario Operations 
-In our data model we create an operation for each scenario, the name of the operation concatenates the name of the derived attribute and the name of the scenario as shown here, optionally we can put executable code in an object oriented language of our choice as a string.:
-
-![scenario code](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_code.PNG)
- 
-We also have an operation which returns  the name of the scenario that should be run. The name of the operation concatenates the name of the derived attribute and the text “_scenario”.  Optionally we can put executable code in an object-oriented language of our choice as a string to reflect the data condition. For example:
-
-![sceanrio choice](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/scenario_choice.PNG)
- 
-## Visualisation of scenario lineage.
-
-We noted previously that we may want to use red lines to show the lineage from a derived attribute to its source attributes. Technically its source attributes are the union of the required attributes for each scenario, plus any attributes that were required in order to determine which is the correct scenario. We note that these items are available in the workflow module description as required attributes, and the left had side of data-constraints. If we optionally choose to write executable code, we should only use the required attributes mentioned in the workflow description in order to keep things consistent. We note that we do not need the executable operation in order to know the lineage.
-
-There is an interesting case where we may want to focus on one scenario, or we may know that a reporting bank never uses a particular scenario. In which case we could display lineage in this case by ignoring the required attributes that came from unused scenarios.
-
-We also may want to use the below visual conception of lineage whereby we show the lineage of each scenario specifically. This example below is from an old slightly out of date example of XCoreL . Here we are showing output layers and their attributes in light green, and their selection layers in dark green. We show derived attributes in light yellow boxes, and for each scenario of the derived attribute we show this as a dark yellow circle. We show non derived entities and their attributes in red boxes. Then we show the lineage between a selection layer and the attributes with lines, and we show the lineage between scenarios and other attributes (derived or non-derived) with lines. 
- 
-![full lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_lineage1.PNG)
-
-Conceptually we could just choose one selection layer, and a subset of scenarios, and show the lineage just for that (and usefully know the subset of non-derived fields required for that particular case)…this selection can be contained in what is called an E2E scope which is  described in the next section. We show such a selection below for one selection layer and all related scenarios by removing anything that is not pointed to. 
-
-![lineage filtered](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_lineage1_filteres.PNG)
-
-Scenarios in tests, unit tests and E2E tests.
-
-In our tests, described in test modules, we highlight which scenario(s) we are testing in any test.
-
-Tests of derivation transformation rules describe the inputs and expected results of a derivation transformation for an attribute (which in our workflow is defined as a ‘Service Task”). We have seen in our lineage section that we know the required attributes, and which source entities they are from. So in our tests, for each source entity we create a xmi file which has the information of all the attributes.  We call these files input files.
-
-We have a csv file for the derived entity which has the names of the entities attributes as column headers. We call this the “expected results” file and it should populate values for the derived attribute that we are testing.
-
-Each test also has a scope. We can have a UnitTest Scope or an E2EScope (End To End Scope). If we are just testing a derivation transformation rule we will choose UnitTest Scope. This will describe the scenarios that we want to include in the scope, and so therefore we can have a test that is limited to a particular scenario.
-
-The following example shows a test for our default scenario for the tenor attribute:
-
-![tenor test](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/test_tenor_default.PNG)
- 
-For generation rules we use an E2E Scope, since we are going all the way to the End of processing (to produce the output layer data required for a report)..this allows us to specify the output layer, and the particular selection layer that we are testing. Here is an example:
-
-![e2e test 1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/e2etest1.PNG)
- 
-Note that the inputs are from the entities associated with selectAttributes and where clauses  in the generation rule, so in this example it is just one entity ,i.e the Netted_delta_sensitivities_per_risk_factor_and_tenor_derived entity from the GIRR_Net_Sensitivity_Layer selection layer described in the generation rules below :
-
-![generation layer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generatin_layer_for_test.PNG)
- 
-Note that here our source entity for the generation transformation rule is a derived entity. In some cases it is nice to show a test has the non-derived entities that were used to derive the derived entites….this is then truly start to finish and desirable by some banks who like a “test boundary” that starts with non-derived entities and ends up with end results, so that  we show end to end processing in a test boundary understood by users who probably  only ever populate the non-derived tables.
-
-If we are to do this then this means that we will be exercising more than one derivation transformation rule, and potentially only selected scenarios for those derivation transformations. 
-
-To this end , E2E scope can also used for this case and can specify a list of scenarios like this:
-
-![multiple sceanrios](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/e2e_scope_multiple_sceanrios.PNG)
-  
-
-# Optional - Referenced Objects as calculated attributes 
-
-[To be reviewed and completed with an example, this section delves deeper into object oriented concepts, and may need to be simplified for readers not familiar with object oriented concepts.] 
-  
-For reference in this discussion, we show again our lineage visualisations. 
-
-In this previous lineage diagram, we showed that our derived entity has a link to the source entities.
- 
-![grey lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/linege_grey.PNG)
-
-we saw previously in the data model module these links are described as “referred to” entities within an entity. 
-
-https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/referrs_to_entities.PNG
- 
-In Object Oriented terminology, these (and the other attributes of the class) are called instance variables, this is because they will have a value for each “instance” (object) of the class 
-
-Note that Delta_sensitivity and GIRR_risk_factor are both Classes/Entities and so these attributes are referencing (pointing to)  other objects of those classes .Note that [0..-1] here  means that we are pointing to a list  of Delta_sensitivity objects and [1..1] here means we are pointing to exactly one GIRR_Risk_factor object.
-
-We showed this linkage of objects previously as  
-
-![linege rows](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/row_lineage.PNG)
-
-These 2 “reference” attributes were set in the code that created the List/Table object that contains the list of derived objects : in this case it was 
- 
-![creat table](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/table_creation.PNG)
- 
-Note that the other attributes of the class (shown as yellow boxes) are not references to objects but are usually of type String, Double (Numeric) , or take a value from an enumerated value (such as Currency) …we call these primitive types. 
-
-Now we note that the 2 “referred to” instance variables can be used in the executable code of the operations used to calculate the other attributes as we see below, at which point we use the “.” Symbol (sometimes called de-referencing) to access individual attributes of these objects. We can also use .get(n) to get the nth  item in a list of objects. 
-
-![used references](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/used_reference_entities.PNG)
-
-We also showed visually this link between attributes of the derived entity and the items they used from objects of the referred entities. For example we see below, that since Netted_Delta_sensitivities_identifier  references theRisk_factor.risk_factor_indentifier and the DeltaSensitivities.get(0).tenor, the it has a red line pointing  to those 2 attributes in the visualisation below.
-
-![red linege](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lineage_red.PNG) 
-
-We consider in this section a special case of processing where we allow calculated attributes (the yellow boxes) to be references to objects instead of just primitives. To enable simple lineage, we restrict this to the case where they are references to non-derived entities. 
-We also allow the case where such an attribute of a class may have a type (such as Risk Factor) and the reference stored in the object could be to an object of any subclass of that type (again restricted to non-derived entities). 
-
-This optional approach allows greater abstraction, which in some cases simplifies things, and in some cases adds more complexity.  It allows us to create concise and maintainable  translations on datamodels which  have the concept of inheritance, which can be nice or can be confusing depending on the experience of the user. 
+We also have an operation for creating the list of derived entities from the source lists of entities. 
  
 
-# Linking to regulations/requirements
 
-At the start of our workflow modules we can describe any links between workflow  activities   and sections of  regulatory text or additional business from our requirement_ text modules.  The workflow activities are the tasks, subprocesses or scenarios.  We call each link an activityTag. For example below we describe a link from the Service task for calculating the tenor attribute  to 2 regulatory references .
-
-![tsk tag](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/task_tag.PNG)
  
-This link can followed easily in the smart text editor/navigator in the reference implementation. 
 
 
 
+
+ 
+
+ 
 # Translation to XCoreL from existing Formats
 [TBC]   
 Object Instance Trees again
