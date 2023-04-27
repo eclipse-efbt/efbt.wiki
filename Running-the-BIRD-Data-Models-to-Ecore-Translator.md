@@ -2,8 +2,8 @@
 
 Eclipse free BIRD Tools provides a configurable tools which takes files representing the BIRD datamodel, published by the ECB, and converts them into  a Datmodel in the open Ecore standard.
 
-BIRD currently publishes the input layer and logical data model in a format specifi to the free (but not open source) SQLDeveoper data modelling tool. BIRD publishes the output layers currently as MSAccess databases (lthought this may change to a web based API in the near future)
-Ecore models can be stored as XMI or as human readable XCore format, the tool produces both. The XCore and XMI files contain the sam information, we can always easily convert from Ecore to Xcore and back again without loss of information.
+BIRD currently publishes the input layer and logical data model in a format specifi to the free (but not open source) SQLDeveloper data modelling tool. BIRD publishes the output layers currently as MSAccess databases (althought this may change to a web based API in the near future)
+Ecore models can be stored as XMI or as JSON or as human readable XCore or human readable Ecore4Reg format.
 
 So the process has 2 steps
 
@@ -26,8 +26,8 @@ Open the datamodel by choosing file->data modeler->open and choose the dmd file 
 
 To export choose file->data modeler-export->CSV.
 
-You can then choose which model you want to export. This could be LDM or a relational Input Layer, for input layer you can choose enriched or not, or with full names or not. You can choose one. If you are choosing an input layer we find that enriched with full names is a good choice.
-Note that some of these files exported are more relevant for th relational  input layer (such as DM_tables.csv and DM_Columns.csv) and may be empty if you are exporting the LDM.
+You can then choose which model you want to export. This could be LDM or a relational Input Layer, for input layer you can choose enriched or not, or with full names or not. You can choose one (for now we choose enriched input layer with full names). If you are choosing an input layer we find that enriched with full names is a good choice.
+Note that some of these files exported are more relevant for the relational  input layer (such as DM_tables.csv and DM_Columns.csv) and may be empty if you are exporting the LDM.
 
 Not all the files are needed for the translation to Ecore, the subset we use is as follows:
 
@@ -55,7 +55,7 @@ DM_Attributes.csv
 
 DM_Relations.csv
 
-Note that although these are in csv format, they may not all bi in csv utf-8 format.
+Note that although these are in csv format, they may not all be in csv utf-8 format.
 
 For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format.
 
@@ -79,27 +79,36 @@ cube_structure_item
 
 variable_set_enumeration
 
-so we choose in turn each of these tables in the left hand naviation panel, and right click on it and choose export -> Excel. Once exported, save the Excel file as CSV UTF-8, and give it the same name as the table but in lower case.
+if you want to run the transformations creator you need these following 2 files also:
+
+transformations
+
+tranformation_schemes
+
+so we choose in turn each of these tables in the left hand navigation panel, and right click on it and choose export -> Excel. Once exported, save the Excel file as CSV UTF-8, and give it the same name as the table but in lower case.
 
 This is all the files we need.
 
 ## Runnning the import:
 
-We need to run this file in a Python interpreter :
+We should have a local copy of that github repository, and a python interpreter installed.
 
-https://github.com/eclipse/efbt/blob/develop/openregspecs/python/src/ecore/import_to_ecore_manager.py
+Or Alternatively:
 
-This means we should have a local copy of that github repository, and a python interpreter installed.
+Using Github CodeSpaces is a super easy way to do this as it opens a version of VSCode in the browser and already has Python installed, and a terminal for running the script
 
-Using Github CodeSpaces is a super easy way to do this as it opens a version of VSCode in the browser and already has Python installed, and a terminal for running pip and python commands.
+We need to run this script in the root directory of the repository (this is the default directory opened in CodeSpaces):
 
-The file has 2 dependencies which can usually be installed by typing:
+./runMatchingAlgorithm.sh   (which creates the ecore, ecore4reg, and json files and also runs a matching algorithm between enriched input layer and output layer to provide matches files) you can look in the ecore4reg\python\results\  directory for results
+ 
+or you can run the create the script:
 
-pip install pyecore
+./createTransformationsWithJSON.sh
 
-pip install unidecode
+which will also create ecore files, json files, and  transformation rules as ecore4reg files
 
-We can makes some changes to some variables in the file to change the behaviour.
+Fro advanced users we can makes some changes in the ecore4reg\python\context.py to some variables in the file to change the behavior, we will make this easier soon.
+
 The defaults are:
 
 importLDM = False
@@ -118,12 +127,9 @@ context.fileDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\git\\ef
 
 context.outputDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\ws\\results3\\src'
 
-You should certainly change the fileDirectory to point to where you have stored the csv files.
+If running locally you should certainly change the fileDirectory to point to where you have stored the csv files. The default works fine with Code spaces
 
-Change the outputDirectory to where you would like the output files stored.
+If running locally you should certainlythe outputDirectory to where you would like the output files stored.The default works fine with Code spaces
 
-Set importLDM=True and importIL=False if you want to import the LDM instead of the input layer.
+Set importLDM=True and importIL=False if you want to import the LDM instead of the input layer (we havent tested LDM inport in a while, currently doing so)
 
-You can usually run the python program just by running 
-
-python import_to_ecore_manager.py, from within the same directory as this file.
