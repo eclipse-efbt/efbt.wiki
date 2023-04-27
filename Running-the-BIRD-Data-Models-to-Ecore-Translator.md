@@ -89,6 +89,9 @@ so we choose in turn each of these tables in the left hand navigation panel, and
 
 This is all the files we need.
 
+These files should be put in the ecore4reg\python\resourecesfinrep28 directory if running the matching algorithm on finrep 30 output layers, or in 
+ecore4reg\python\resourecesfinrep28 directory if running the creatTransformations script for finrep28 output layers and VTL transformations
+
 ## Runnning the import:
 
 We should have a local copy of that github repository, and a python interpreter installed.
