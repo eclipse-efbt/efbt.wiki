@@ -89,12 +89,11 @@ so we choose in turn each of these tables in the left hand navigation panel, and
 
 This is all the files we need.
 
-These files should be put in the ecore4reg\python\resourecesfinrep28 directory if running the matching algorithm on finrep 30 output layers, or in 
-ecore4reg\python\resourecesfinrep28 directory if running the creatTransformations script for finrep28 output layers and VTL transformations
+These files should be put in the ecore4reg\python\resources directory if running the matching algorithm on finrep 30 output layers (or the createECoreLDMWithJSON script to create an Ecore LDM) , or in ecore4reg\python\resourecesfinrep28 directory if running the creatTransformations script for finrep28 output layers and VTL transformations
 
-## Runnning the import:
+## Running the import:
 
-We should have a local copy of that github repository, and a python interpreter installed.
+We should have a local copy of that Github repository, and a python interpreter installed.
 
 Or Alternatively:
 
@@ -102,13 +101,13 @@ Using Github CodeSpaces is a super easy way to do this as it opens a version of 
 
 We need to run this script in the root directory of the repository (this is the default directory opened in CodeSpaces):
 
-./runMatchingAlgorithm.sh   (which creates the ecore, ecore4reg, and json files and also runs a matching algorithm between enriched input layer and output layer to provide matches files) you can look in the ecore4reg\python\results\  directory for results
+./runMatchingAlgorithm.sh   (which creates the ecore, ecore4reg, and json files and also runs a matching algorithm between enriched input layer and output layer to provide matches files) you can look in the ecore4reg\python\results\  directory for results...and look at the sub-directories of this folder.
  
 or you can run the create the script:
 
 ./createTransformationsWithJSON.sh
 
-which will also create ecore files, json files, and  transformation rules as ecore4reg files
+which will also create ecore files, json files, and  transformation rules as ecore4reg files, you can look in the ecore4reg\python\resultsfinrep28\   directory for results...and look at the sub-directories of this folder.
 
 Also if you would like to create an ecore version of the LDM you can run:
 
