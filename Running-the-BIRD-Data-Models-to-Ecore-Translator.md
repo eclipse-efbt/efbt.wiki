@@ -1,8 +1,8 @@
 # Running the BIRD Data Models to Ecore Translator
 
-Eclipse free BIRD Tools provides a configurable tools which takes files representing the BIRD datamodel, published by the ECB, and converts them into  a Datmodel in the open Ecore standard.
+Eclipse free BIRD Tools provides a configurable tools which takes files representing the BIRD datamodel, published by the ECB, and converts them into  a data model in the open Ecore standard.
 
-BIRD currently publishes the input layer and logical data model in a format specifi to the free (but not open source) SQLDeveloper data modelling tool. BIRD publishes the output layers currently as MSAccess databases (althought this may change to a web based API in the near future)
+BIRD currently publishes the input layer and logical data model in a format specific to the free (but not open source) SQLDeveloper data modelling tool. BIRD publishes the output layers currently as MSAccess databases (although this may change to a web based API in the near future)
 Ecore models can be stored as XMI or as JSON or as human readable XCore or human readable Ecore4Reg format.
 
 So the process has 2 steps
@@ -12,7 +12,7 @@ So the process has 2 steps
 2.)	Run the translation tool
 
 ## Get the files for translation
-We can get the SQLDevelopor MSAcess files at at the BIRD Content page  https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/reporting/html/bird_content.en.html  . We have tested this with the BIRD 6.1 files for input layers in  SQLdeveloper and the MSAccess 5.0 output layers …we prefer 5.0 over 5.02 as it contains finrep output layers.
+We can get the SQLDeveloper and MSAcess files at at the BIRD Content page  https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/reporting/html/bird_content.en.html  . We have tested this with the BIRD 6.1 files for input layers in  SQLdeveloper and the MSAccess 5.0 output layers …we prefer 5.0 over 5.02 as it contains Finrep output layers.
 
 From SQLDeveloper and MSAccess we need to export CSV files, and ensure that they are in UTF-8 file format.
 
@@ -110,29 +110,9 @@ or you can run the create the script:
 
 which will also create ecore files, json files, and  transformation rules as ecore4reg files
 
-Fro advanced users we can makes some changes in the ecore4reg\python\context.py to some variables in the file to change the behavior, we will make this easier soon.
+Also if you would like to create an ecore version of the LDM you can run:
 
-The defaults are:
+./createECoreLDMWithJSON.sh 
 
-importLDM = False
 
-importIL=True
-
-importROL=True
-
-persistToXML = True
-
-persistToRPMN = True
-
-context.useSubDomains = True
-
-context.fileDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\git\\efbt\\openregspecs\\python\\resources24jan'
-
-context.outputDirectory = 'C:\\Users\\LENOVO\\freebirdtools-develop-dec22\\ws\\results3\\src'
-
-If running locally you should certainly change the fileDirectory to point to where you have stored the csv files. The default works fine with Code spaces
-
-If running locally you should certainlythe outputDirectory to where you would like the output files stored.The default works fine with Code spaces
-
-Set importLDM=True and importIL=False if you want to import the LDM instead of the input layer (we havent tested LDM inport in a while, currently doing so)
 
