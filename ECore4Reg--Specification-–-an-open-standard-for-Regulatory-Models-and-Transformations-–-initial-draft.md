@@ -123,7 +123,7 @@ And then one small UML diagram for splitting information into separate modules t
 
 Most of these models are based on existing well used standards, however we remove lots from those standards that we don’t need for this task, and we make sure that we can link between the artefacts. For example, the SQL_Lite UML model, in its “where clause” will link an item of class ELAttribute from the data model (ecore-lite) UML as shown below marked with a red X. 
 
-![sqllite](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sql_lite%20class%20diagram.png)
+![sqllite](https://github.com/eclipse/efbt/blob/develop/ecore4reg/model/core_model/images/sql_lite%20class%20diagram.png)
 
 
 
