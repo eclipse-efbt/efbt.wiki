@@ -27,7 +27,8 @@ Open the datamodel by choosing file->data modeler->open and choose the dmd file 
 
 To export choose file->data modeler-export->CSV.
 
-You can then choose which model you want to export. This could be LDM or a relational Input Layer, for input layer you can choose enriched or not, or with full names or not. You can choose one (for now we choose enriched input layer with full names). If you are choosing an input layer we find that enriched with full names is a good choice.
+You can then choose which model you want to export. This could be LDM or a relational Input Layer, for input layer you can choose enriched or not, or with full names or not. If you will be running the createECoreLDMWithJSON script you should choose the Logical Data Model. If you are choosing an input layer we find that enriched input layer (not enriched input layer with full names ) is a good choice...if there are 2 of these choose the one with less tables.
+
 Note that some of these files exported are more relevant for the relational  input layer (such as DM_tables.csv and DM_Columns.csv) and may be empty if you are exporting the LDM.
 
 Not all the files are needed for the translation to Ecore, the subset we use is as follows:
