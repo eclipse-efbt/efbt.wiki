@@ -1,0 +1,36 @@
+# The scripts 
+Eclipse Free BIRD Tools contains a number of easy to run scripts to perform useful tasks with the artifacts of BIRD. 
+
+There are different ways to run any script, including and easy no-install approach using Github codespaces, running the scripts is documented at ...
+
+The input to the scripts is a set of files downloaded from the BIRD website.  Instructions of how to download the information from the BIRD website is documented here.....The input files should be placed in the directory ecore4reg/python/resources. 
+The results are placed in the subdirectories of ecore4reg/python/results which are cleared as the first step of all scripts.
+
+Some scripts also require some CSV files exported form the SQLDeveloper version of the BIRD LDM or Enriched Input Layer . Instructions of how to export these are  documented here.....note that some scripts require exports from a SQLdeveloper model using codes such as PRTY instead of long names such as Party. Some scripts need an export from the  Enriched Input Layer and some from the Logical Data Model.
+
+## generate_generation_transformations.sh
+
+This script creates generation transformations for Finrep in excel format and in pseudoSQL. It does not require input files from SQLDeveloper.
+
+## create_model_from_website.sh 
+
+This script creates latest finrep ecore files including subdomains in the output layers...input layers come from website definition of input layer cubes (enriched input layer). Because  the website does not yet include the table relationship information in an easy to access way we supplement this with the relationship information from the SQLDeveloper export files. 
+
+Here we must have exported the Enriched input layer (which uses codes) and not the Enriched input layer with full names
+
+## run_matching_algorithm_from_website.sh
+
+runs a matching algorithm on input and output models using field name comparison. Input layers come from SQLDeveloper output layers come from the ECB website definition of output layers.
+Here we must have exported the Enriched input layer with full names
+
+## create_finrep30_ecore_with_subdomains.sh 
+ creates latest finrep ecore files including subdomains in the output layers...input layers come from SQLDeveloper. output layer items
+here we must have exported the Enriched input layer with full names
+
+## create_finrep30_ecore_without_subdomains.sh  
+
+creates latest finrep ecore files not including subdomains in the output layers (we use the ultimate domain here)...input layers come from SQLDeveloper, here we must have exported the Enriched input layer with full names
+
+## createECoreLDMWithJSON.sh 
+
+creates an Ecore LDM from SQLdeveloper export files, here we must have exported the Logical Data Model when downloading from SQLDeveloper
