@@ -3,10 +3,11 @@ Eclipse Free BIRD Tools contains a number of easy to run scripts to perform usef
 
 There are different ways to run any script, including and easy no-install approach using Github codespaces, running the scripts is documented at ...
 
-The input to the scripts is a set of files downloaded from the BIRD website.  Instructions of how to download the information from the BIRD website is documented here.....The input files should be placed in the directory ecore4reg/python/resources. 
-The results are placed in the subdirectories of ecore4reg/python/results which are cleared as the first step of all scripts.
+The input to the scripts is a set of files downloaded from the BIRD website.  Instructions of how to download the information from the BIRD website is documented at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website . The input files should be placed in the directory ecore4reg/python/resources. 
 
-Some scripts also require some CSV files exported form the SQLDeveloper version of the BIRD LDM or Enriched Input Layer . Instructions of how to export these are  documented here.....note that some scripts require exports from a SQLdeveloper model using codes such as PRTY instead of long names such as Party. Some scripts need an export from the  Enriched Input Layer and some from the Logical Data Model.
+The results are placed in the sub-directories of ecore4reg/python/results which are cleared as the first step of all scripts.
+
+Some scripts also require some CSV files exported form the SQLDeveloper version of the BIRD LDM or Enriched Input Layer . Instructions of how to export these are  documented at https://github.com/eclipse/efbt/wiki/Export-Files-form-SQLDeveloper note that some scripts require exports from a SQLdeveloper model using codes such as PRTY instead of long names such as Party. Some scripts need an export from the  Enriched Input Layer and some from the Logical Data Model.
 
 ## generate_generation_transformations.sh
 
