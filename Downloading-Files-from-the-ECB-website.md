@@ -10,8 +10,6 @@ cube_structure
 
 cube_structure_item
 
-variable
-
 domain
 
 member
