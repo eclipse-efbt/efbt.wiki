@@ -25,7 +25,7 @@ When the upload is completed, then In the terminal on the bottom right just type
 
 you can look in the ecore4reg\python\results\ directory directory for results...and look at the sub-directories of this folder.
 
-You can donwload any of these files such as generation_transformations.csv by right clicking and choosing download
+You can download any of these files such as generation_transformations.csv by right clicking and choosing download
 
 Or Alternatively:
 
