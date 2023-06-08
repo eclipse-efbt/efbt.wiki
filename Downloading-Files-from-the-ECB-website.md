@@ -1,6 +1,6 @@
 ### Download files from website:
 
-We need to download information about the following as as csv files:
+We need to download information about the following as csv files:
 
 axis_ordinate
 
@@ -28,11 +28,11 @@ variable
 
 variable_set_enumeration
 
-We can find these in the bird website meta data download page at https://bird.ecb.europa.eu/cm
+We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
-Simply click export in the top left, choose CSV as file type (not XLSX) choose the related cube, and choose export.
+Simply click Export in the top left, choose CSV as file type (not XLSX), choose the related cube, and choose export.
 
-Do this for each item mentioned above, after each single file is exported, save the file again as "CSV UTF-8"  with the lower case file name as above, such as variable.csv
+Do this for each item mentioned above, after each single file is exported save the file again as "CSV UTF-8"  with the lower case file name as above, such as variable.csv
 
 This is all the files we need.
 
