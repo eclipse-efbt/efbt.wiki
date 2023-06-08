@@ -1,7 +1,7 @@
 # The scripts 
 Eclipse Free BIRD Tools contains a number of easy to run scripts to perform useful tasks with the artifacts of BIRD. 
 
-There are different ways to run any script, including and easy no-install approach using Github codespaces, running the scripts is documented at ...
+There are different ways to run any script, including and easy no-install approach using Github codespaces, running the scripts is documented at https://github.com/eclipse/efbt/wiki/Running-the-scripts
 
 The input to the scripts is a set of files downloaded from the BIRD website.  Instructions of how to download the information from the BIRD website is documented at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website . The input files should be placed in the directory ecore4reg/python/resources. 
 
