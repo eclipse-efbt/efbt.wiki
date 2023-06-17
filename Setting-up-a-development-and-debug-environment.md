@@ -18,7 +18,7 @@ When saving these files be careful not to accidentally change the file extension
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of Dec 2022 the latest release is 2022-12
+As of June 2023 the latest release is 2023-06
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
@@ -35,7 +35,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 17 (currently EFBT is compiled using java 11, tested on JustJ JRE 17  at runtime) and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 17  and ensure bundle_pools tickbox is clicked as follows:
 
 ![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
  
@@ -58,7 +58,7 @@ Choose a local installation directory, and click on "look at all variables".
  
 or you may want to choose git@github.com:eclipse/efbt.git if you will be commiting changes to the repository.
 
-Also  choose your version 11  JDK, note that this can be any JDK (does not need to be version 11), and we override it anyway to make sure that the JustJ JDK is used for compilation.
+Also  choose your version 17  JDK
 
 Click Next then Finish, Accept the licenses . 
 You may be asked if you accept the unsigned content , you can accept this.
@@ -72,9 +72,9 @@ In the unlikely case that this fails these steps would need to be done manually.
 
 Close the welcome screen to see the folders.
 
-This step also installs all necessery and useful tools to do developement. It also installs all plugins which are required to build the project.
+This step also installs all necessary and useful tools to do development. It also installs all plugins which are required to build the project.
 
-You will see under the chosen installation directory is now an eclipse directory which includes the eclipse exectable needed to run the IDE in future, a ws (workspace directory) for storing working settings and eclipse configuration, and also a git directory which stores the code.
+You will see under the chosen installation directory is now an eclipse directory which includes the eclipse executable needed to run the IDE in future, a ws (workspace directory) for storing working settings and eclipse configuration, and also a git directory which stores the code.
 
 ## Simplifying layout using working sets
 
@@ -104,17 +104,17 @@ The Maven script will aslo compile all the Java files.
 
 ## Compile from within the IDE
 
-After the JAva classes are generated, if you wish to make small changes then these could be compiled by running the Maven script again. Alternatively they cn be compiled in the IDE automatically if you set up the compiler settings as follows:
+After the Java classes are generated, if you wish to make small changes then these could be compiled by running the Maven script again. Alternatively they can be compiled in the IDE automatically if you set up the compiler settings as follows:
 
 Compilation from within the IDE is well tested with JustJ 17,
 
-so you should choose the justJ JRE as default JRE and make sure it is default for JavaSE-11 environent. This can be done in the windws->preference->Java->installed JREs and  This can be done in the windows->preference->Java->installed JREs->Execution Environments tabs as below.
+so you should choose the justJ JRE as default JRE and make sure it is default for JavaSE-17 environent. This can be done in the windows->preference->Java->installed JREs and  This can be done in the windows->preference->Java->installed JREs->Execution Environments tabs as below.
 
 ![installed_jres](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/Java_Installed_JRE.PNG)
 
 ![execution_environments](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JAva_ExecutionEnvironemnts.PNG)
 
-Compilation should be done to compliance level of Java 11 (even if using a Java 17 JRE), this should be set in the windows->preference->Java->Compiler settings as below (with --release option checked)
+Compilation should be done to compliance level of Java 17 , this should be set in the windows->preference->Java->Compiler settings as below (with --release option checked)
 
 ![java_compiler](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/JavaCompiler.PNG)
 
@@ -128,7 +128,7 @@ Double click on Eclipse Application
 
 Change the name to efbt
 
-Chose JavaSE11 as exection environment
+Chose JavaSE17 as exection environment
 
 Then click apply.
 
@@ -136,7 +136,7 @@ Then click apply.
 
 To run this configuration go again to Run -> run configurations, choose the efbt run configuration and click run.
 
-To degug this configuration go again to run -> debug configurations, choose the efbt run configuration and click debug.
+To debug this configuration go again to run -> debug configurations, choose the efbt run configuration and click debug.
 
 when you run or debug then  second eclipse workbench should appear.
 
