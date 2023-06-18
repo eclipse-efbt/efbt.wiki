@@ -11,13 +11,17 @@ Some scripts also require some CSV files exported form the SQLDeveloper version 
 
 ## generate_generation_transformations.sh
 
-This script creates generation transformations for Finrep in excel format and in pseudoSQL. It does not require input files from SQLDeveloper.
+This script creates generation transformations for Finrep in Excel format and in pseudoSQL. It does not require input files from SQLDeveloper.
 
 ## create_model_from_website.sh 
 
 This script creates latest finrep ecore files including subdomains in the output layers...input layers come from website definition of input layer cubes (enriched input layer). Because  the website does not yet include the table relationship information in an easy to access way we supplement this with the relationship information from the SQLDeveloper export files. 
 
 Here we must have exported the Enriched input layer (which uses codes) and not the Enriched input layer with full names
+
+## create_transformations_and_model_with_codes.sh
+
+Does the combined action of the 2 scripts above, and has the same requirements
 
 ## run_matching_algorithm_from_website.sh
 
