@@ -28,13 +28,9 @@ Does the combined action of the 2 scripts above, and has the same requirements
 runs a matching algorithm on input and output models using field name comparison. Input layers come from SQLDeveloper output layers come from the ECB website definition of output layers.
 Here we must have exported the Enriched input layer with full names
 
-## create_finrep30_ecore_with_subdomains.sh 
- creates latest finrep ecore files including subdomains in the output layers...input layers come from SQLDeveloper. output layer items
-here we must have exported the Enriched input layer with full names
-
 ## create_finrep30_ecore_without_subdomains.sh  
 
-creates latest finrep ecore files not including subdomains in the output layers (we use the ultimate domain here)...input layers come from SQLDeveloper, here we must have exported the Enriched input layer with full names
+creates latest finrep ecore files not including subdomains in the output layers (we use the ultimate domain here)...input layers come from SQLDeveloper, here we must have exported the Enriched input layer with full names.currently creates input layer only.
 
 ## createECoreLDMWithJSON.sh 
 
