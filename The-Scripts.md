@@ -15,7 +15,7 @@ This script creates generation transformations for Finrep in Excel format and in
 
 ## create_model_from_website.sh 
 
-This script creates latest finrep ecore files including subdomains in the output layers...input layers come from website definition of input layer cubes (enriched input layer). Because  the website does not yet include the table relationship information in an easy to access way we supplement this with the relationship information from the SQLDeveloper export files. 
+This script creates latest finrep ecore files including subdomains in the output layers...input layers come from website definition of input layer cubes (enriched input layer). Because  the website does not yet include the table relationship information in an easy to access way we supplement this with the relationship information from the SQLDeveloper export files. CORRECTION ...the website includes the relationships so we will amend and get this information from the website.
 
 Here we must have exported the Enriched input layer (which uses codes) and not the Enriched input layer with full names
 
