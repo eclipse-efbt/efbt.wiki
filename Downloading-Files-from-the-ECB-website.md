@@ -26,6 +26,8 @@ variable
 
 variable_set_enumeration
 
+member_mapping_item
+
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
 Simply click Export in the top left, choose CSV as file type (not XLSX), choose the related cube, and choose export.
