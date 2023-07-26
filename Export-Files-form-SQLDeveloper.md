@@ -2,7 +2,7 @@
 
 You can get the SQLDeveloper version of the BIRd data model from https://github.com/DGSbird/BIRD-data-models.
 
-Choose Code->local-> doneload as zip, and then Unzip the SQLDeveloper files.
+Choose Code->local-> download as zip, and then Unzip the SQLDeveloper files.
 
 Download and start the Oracle SQLdeveloper tool.
 
