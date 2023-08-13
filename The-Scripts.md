@@ -34,4 +34,8 @@ creates latest finrep ecore files not including subdomains in the output layers 
 
 ## createECoreLDMWithJSON.sh 
 
-creates an Ecore LDM from SQLdeveloper export files, here we must have exported the Logical Data Model when downloading from SQLDeveloper
+creates an Ecore LDM from SQLdeveloper export files, here we must have exported the Logical Data Model when downloading from SQLDeveloper. This requires a file called arcs,csv which contains the information about disjoint subtypes. This file can be created by following the instructions at [get_arcs](https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script)  
+
+## explode_subtypes.sh
+
+Takes a table from the LDM (default is the Instruments table) and exands the subtypes and  disjoint subtypes. This requires a file called arcs,csv which contains the information about disjoint subtypes. This file can be created by following the instructions at [get_arcs](https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script)  
