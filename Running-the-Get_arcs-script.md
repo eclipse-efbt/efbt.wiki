@@ -17,7 +17,7 @@ Open the transformations dialog
 
 create new script called Get Arcs, save it an run it (click save and then click apply)
 
-https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/run_script_images/copy_get_arcs_script.PNG
+![copy_arcs](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/run_script_images/copy_get_arcs_script.PNG)
 
 you can get the contents to paste in here at:
 
