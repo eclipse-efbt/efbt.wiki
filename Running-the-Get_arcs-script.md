@@ -4,3 +4,31 @@
 The Get_arcs script get information about arcs from SQLDeveloper which describes disjoint subtypes in the BIRD LDM
 
 It should be run from within the transformatioins window of SQL Developer.
+
+The resulting csv file should be put into the resources directory if you are running the python explode_subtypes or createECoreLDMWithJSON scripts.
+
+## Steps
+
+open the BIRD LDM within Sqldeveloper 
+
+Open the transformations dialog
+
+![opn_transformations_dialog](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/run_script_images/open_transformations.PNG)
+
+create new script called Get Arcs, save it an run it (click save and then click apply)
+
+https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/run_script_images/copy_get_arcs_script.PNG
+
+you can get the contents to paste in here at:
+
+[arcs.txt](https://github.com/eclipse/efbt/blob/develop/ecore4reg/python/sqldev_scripts/get_arcs.txt)
+
+Copy the resulting comma separated results from the output log message
+
+![copy_results](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/run_script_images/copy_get_arcs_results.PNG)
+
+Remove the time stamps (It runs so quick that they are mostly the same, so you can do replace in Notepad)
+
+Save this as arcs.csv in the resources directory
+
+
