@@ -28,6 +28,27 @@ variable_set_enumeration
 
 member_mapping_item
 
+If you are running the create_sdd_analysis_model_with_csv.sh script then you also need these following files too:
+
+axis
+
+axis_ordinate
+
+cell_position
+
+combination
+
+combination_item
+
+ordinate_item
+
+table_cell
+
+table
+
+variable_set
+
+
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
 Simply click Export in the top left, choose CSV as file type (not XLSX), choose the related cube, and choose export.
