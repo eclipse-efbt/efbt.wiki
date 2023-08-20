@@ -38,7 +38,7 @@ creates an Ecore LDM from SQLdeveloper export files, here we must have exported 
 
 ## explode_subtypes.sh
 
-Takes a table from the LDM (default is the Instruments table) and exands the subtypes and  disjoint subtypes. This requires a file called arcs,csv which contains the information about disjoint subtypes. This file can be created by following the instructions at [get_arcs](https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script)  
+Takes the root tables from the LDM  and exands their subtypes and  disjoint subtypes. This requires a file called arcs.csv which contains the information about disjoint subtypes. This file can be created by following the instructions at [get_arcs](https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script). The results are put in the results/csv directory. The results show summary breakdowns for the root table,showing valid combinations of subclass discriminators, and full breakdowns showing the required attributes for any discriminator combination.
 
 ## create_sdd_analysis_model_with_csv.sh
 Takes lots of SDD information from the BIRD website downloads, and creates a usable Ecore4Reg model for doing analysis on SDD objects. It also exports one such analysis in the results/csv folder where the details of SDD combinations are output for each finrep report cell, alongside the cell details (template, column, row). We need more website files for this script since it captures almost all of SDD. These extra files are listed at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website
