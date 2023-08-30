@@ -1,6 +1,6 @@
 # LDM -> Ecore/UML translation and concepts
 
-## Flat Class
+# Flat Class
 
 One class per entity in the LDM , such as Other Loan, Instrument or Deposit.
 Flat classes have simple attributes, and any relationships they might be involved in are described as technical foreign or primary keys.
