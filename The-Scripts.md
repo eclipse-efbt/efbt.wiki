@@ -7,7 +7,7 @@ There are different ways to run any script, including an easy no-install approac
 
 This script creates generation transformations for Finrep in Excel format and in RegDNA format.
 
-## create_ldm_and_explode_subtypes.sh.sh 
+## create_ldm_and_explode_subtypes.sh
 
 creates an LDM in RegDNA format from SQLdeveloper export files, here we must have exported the Logical Data Model when downloading from SQLDeveloper. This requires a file called arcs,csv which contains the information about disjoint subtypes. This file can be created by following the instructions at [get_arcs](https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script)  
 
