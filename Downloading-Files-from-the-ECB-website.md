@@ -28,8 +28,6 @@ variable_set_enumeration
 
 member_mapping_item
 
-If you are running the create_sdd_analysis_model_with_csv.sh script then you also need these following files too:
-
 axis
 
 axis_ordinate
@@ -48,6 +46,10 @@ table
 
 variable_set
 
+framework
+
+maintenance_agency
+
 
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
@@ -59,5 +61,5 @@ Do this for each item mentioned above, after each single file is exported save t
 
 This is all the files we need.
 
-These files should be put in the ecore4reg\python\resources directory 
+These files should be put in the appropriate resources resources directory 
  
