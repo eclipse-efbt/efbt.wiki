@@ -2,8 +2,11 @@ Using Github CodeSpaces is a super easy way to run the scripts. It opens a versi
 
 Here are the steps to run a script:
 
+To run the generate_generation_transformations.sh script
 Get the required input files from the website as documented at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website .
-Some scripts also need files from SQLDeveloper, the documentation of the script at https://github.com/eclipse/efbt/wiki/The-Scripts will say if a script needs this or not. If needed follow the instructions at https://github.com/eclipse/efbt/wiki/Export-Files-form-SQLDeveloper.
+
+To run the create_ldm_and_explode_subtypes.sh
+We need files from SQLDeveloper,  follow the instructions at https://github.com/eclipse/efbt/wiki/Export-Files-form-SQLDeveloper.
 
 Sign in to Github with an account (Github accounts are free)
 
@@ -13,7 +16,15 @@ Switch from master branch to its develop branch by clicking on “Master” and 
 
 Click on Code-> CodeSpaces -> “+” to create a new codespace on develop.
 
-On codespaces file explorer navigate to ecore4reg->python-> resources
+To upload files needed for create_ldm_and_explode_subtypes.sh
+
+On codespaces file explorer navigate to bird->bird_utilities->ldm_tools->resources
+
+Right click on resources and choose “upload”, and choose the csv files that you have locally.
+
+To upload files needed for generate_generation_transformations.sh
+
+On codespaces file explorer navigate to bird->birdseed_creator->resources
 
 Right click on resources and choose “upload”, and choose the csv files that you have locally.
 
@@ -23,9 +34,13 @@ When the upload is completed, then In the terminal on the bottom right just type
 
 ./generate_generation_transformations.sh
 
-you can look in the ecore4reg\python\results\ directory directory for results...and look at the sub-directories of this folder.
+or
 
-You can download any of these files such as generation_transformations.csv by right clicking and choosing download
+./create_ldm_and_explode_subtypes.sh
+
+you can look in the relecant results\ directory directory for results which will be in the same folder as the relevant resources directory...and look at the sub-directories of this results folder.
+
+You can download any of these results files by right clicking and choosing download
 
 Or Alternatively:
 
