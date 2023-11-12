@@ -1,3 +1,5 @@
+# This is currently being re-written as version 1.3 introduces a much neater directory structure, currently available in the develop branch 
+
 # File Structure and Project design
 
 This page is slightly out of date, and will be updated shortly.
