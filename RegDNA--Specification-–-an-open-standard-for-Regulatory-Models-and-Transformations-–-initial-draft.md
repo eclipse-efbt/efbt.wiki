@@ -1,14 +1,14 @@
 # Introduction
 
-We describe here the standard of ECore4Reg and its approach to describing regulatory models, and regulatory transformations .
+We describe here the standard of RegDNA  and its approach to describing regulatory models, and regulatory transformations .
 					
 
-ECore4Reg allows well tested practices and technologies to be applied to this problem. ECore4Reg is intended to work well with the BIRD project, but can be used for other regulatory projects and other datamodels. 
+RegDNA allows well tested practices and technologies to be applied to this problem. RegDNA is intended to work well with the BIRD project, but can be used for other regulatory projects and other datamodels. 
 
 The Eclipse Free BIRD Tools project defines this specification, and it also provides a reference implementation of the standard with tool support and an example describing a complex prudential regulation (FRTB SBA, part of the EBA Corep market risk regulation)
 
 In describing the standard, we use some screenshots from the reference implementation and FRTB example to help describe the concepts.
-ECore4Reg provides:
+RegDNA provides:
 
 •	A clear link between high level regulatory  logic (logical transformations) and data models.
 
@@ -21,9 +21,9 @@ ECore4Reg provides:
 
 •	Reuse of existing standards and frameworks wherever possible. We have no need to re-invent the wheel here, the problem is not new, we generally can wire up slightly adapted, well tested, well understood, well documented existing wheels to achieve the result and we should do this rather than try to create something from scratch for a well-known problem that just needs an open, non-proprietary, standard to allow collaboration.
 
-# ECore4Reg Artefacts and representations
+# RegDNA Artefacts and representations
 
-ECore4Reg describes these 3 artifacts of regulatory processing:
+RegDNA describes these 3 artifacts of regulatory processing:
 
 •	Data Model 		– the meta data describing things like derivatives and loans
 
@@ -32,7 +32,7 @@ ECore4Reg describes these 3 artifacts of regulatory processing:
 •	Business Requirements/Regulations – regulatory rules, or extra documentation
 
 
-For each of these artifacts ECore4Reg describes them, and the links between them, with these 3 interchangeable formats
+For each of these artifacts RegDNA describes them, and the links between them, with these 3 interchangeable formats
 
 •	Simple text formats, suitable for business users and version-control friendly.
 
@@ -40,14 +40,14 @@ For each of these artifacts ECore4Reg describes them, and the links between them
 
 •	An object tree which is in line with a particular UML class diagram (used by technical users and tool developers as a standard means to interact with the artifacts in an object-oriented language).
 
-So, for any stored ECore4Reg text file we can represent this as a visualisation or an object tree also, it is always possible to translate between these 3 formats.
+So, for any stored RegDNA text file we can represent this as a visualisation or an object tree also, it is always possible to translate between these 3 formats.
 
 ## Simple Text Formats
 
 ### Modules
-Note that when we write text files we always use the .ecore4reg extension.
+Note that when we write text files we always use the .regdna extension.
 
-Each .ecore4reg file will describe a ‘module’ and that module will be of a module type which relates to one of the 3 artefact types. The first word of the file specifies which kind of module it is. Each module is given a name…it is likely to match the file name with the .ecore4reg extension removed. The second word in the file gives the module name. For example all data model modules start with the word  package, here we show a data model module called bird. 
+Each .regdna file will describe a ‘module’ and that module will be of a module type which relates to one of the 3 artefact types. The first word of the file specifies which kind of module it is. Each module is given a name…it is likely to match the file name with the .regdna extension removed. The second word in the file gives the module name. For example all data model modules start with the word  package, here we show a data model module called bird. 
 
 ![module_name](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/module_name.PNG)
 
@@ -123,22 +123,22 @@ And then one small UML diagram for splitting information into separate modules t
 
 Most of these models are based on existing well used standards, however we remove lots from those standards that we don’t need for this task, and we make sure that we can link between the artefacts. For example, the SQL_Lite UML model, in its “where clause” will link an item of class ELAttribute from the data model (ecore-lite) UML as shown below marked with a red X. 
 
-![sqllite](https://github.com/eclipse/efbt/blob/develop/ecore4reg/model/core_model/images/sql_lite%20class%20diagram.png)
+![sqllite](https://github.com/eclipse/efbt/blob/develop/regdna/model/core_model/images/sql_lite%20class%20diagram.png)
 
 
 
 SQL-lite is a very cut down simplification of SQL
 
 We also combine all these models into one model file stored in the Ecore format at 
-https://github.com/eclipse/efbt/blob/develop/openregspecs/model/model/ecore4reg.ecore
+https://github.com/eclipse/efbt/blob/develop/openregspecs/model/model/regdna.ecore
 
-For historical reasons the file is, for now, called open_reg_specs (since Ecore4Reg is a way to create open specifications for regulatory artifacts)
+For historical reasons the file is, for now, called open_reg_specs (since RegDNA is a way to create open specifications for regulatory artifacts)
 
 We note that Ecore is a software-language-independent standard for model driven engineering which acts as the reference implementation for OMG’s EMOF (essential Meta-Object-Facility) standard. EMOF is a cutdown version of CMOF (Comprehensive Meta-Object-Facility). CMOF is the standard used to describe both UML and BPMN in OMG specifications. As a note, Eclipse Xcore  is a human readable text focussed version of Ecore , which can easily be converted to and from the ECore format.
 
 There are a number of useful open-source tools built around the Ecore standard. For example frameworks   which will generate Java or Python classes representing the classes in Ecore files (Eclipse Modelling Framework and PyEcore frameworks)
 
-Using the Eclipse Free BIRD Tools reference implementation  we can visualise the object tree associated with the ECore4Reg text files if we want to, this is a nice addition but not essential for business users. The main purpose of the object tree is to allow a consistent way for technical users and technical software to interact with the artifacts, effectively standardising the machine-readable aspect of the standard. Enabling the creation of good tools for ECore4Reg means we must have a good means for technical users to easily interact with the artifacts.
+Using the Eclipse Free BIRD Tools reference implementation  we can visualise the object tree associated with the RegDNA text files if we want to, this is a nice addition but not essential for business users. The main purpose of the object tree is to allow a consistent way for technical users and technical software to interact with the artifacts, effectively standardising the machine-readable aspect of the standard. Enabling the creation of good tools for RegDNA means we must have a good means for technical users to easily interact with the artifacts.
  
 The object instance trees are used in the Eclipse Free BIRD tools reference implementation to greatly facilitate code generation of other object-oriented languages, to create visual representations, and to support upload from other formats such as SQLDeveloper which is heavily used in the BIRD project.
 
@@ -148,12 +148,12 @@ Eclipse Xtext is similar in style to EBNF description of grammars.
 
 Xtext files not only describe the grammar but also describe how a text sentence in the grammar is converted into an Abstract Syntax Tree (AST) where the AST is described as an object instance tree where the objects specifically are instances of the UML classes describing the artifacts (e.g. ecore-lite datamodel)
 
-The XText file for ECore4Reg lives at https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.ecore4reg.dsl/src/org/eclipse/efbt/openregspecs/dsl/Ecore4Reg.xtext
+The XText file for RegDNA lives at https://github.com/eclipse/efbt/blob/develop/openregspecs/dsl/org.eclipse.efbt.openregspecs.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/openregspecs/dsl/Regdna.xtext
 Here we see one section which shows how a grammar rule links items of text to attributes of the UML model:
 
 https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/select.PNG
  
-The Xtext file refers to the data model via the open_reg_specs.ecore file…amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of ECore4Reg including its smart navigable text editors, code generators and visualisations.
+The Xtext file refers to the data model via the open_reg_specs.ecore file…amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RegDNA including its smart navigable text editors, code generators and visualisations.
 
 The format of XText files is described here https://www.eclipse.org/Xtext/documentation/301_grammarlanguage.html
 Eclipse Xtext does come with a set of open source tools (written in Java), but we use it in the specification to show how a grammar is linked to a UML diagram which can contain items of the AST.
@@ -164,7 +164,7 @@ Given the open-ness and long-standing adoption of the XText standard we consider
 
 Practically, we also have already excellent tools available in Java and Python.
 
-We could argue that the use of XText gives some advantage to ECore4Reg language support tools written in Java or Python as they have useful open source  tools already built around the XText standard. But it is possible to write these in different languages also .
+We could argue that the use of XText gives some advantage to RegDNA language support tools written in Java or Python as they have useful open source  tools already built around the XText standard. But it is possible to write these in different languages also .
 
 We note that for both Java and Python tools using Xtext we have great examples of code generation from the AST produced by the grammar…and we use this in practice to convert from our basic Xcore-lite  data model  into other languages (like Java, Python, C-Sharp, Scala, XBase)…so even Java or Python XCoreL Tools can be used to create runtimes in C-sharp, Scala, etc.
 
@@ -172,7 +172,7 @@ We note that for both Java and Python tools using Xtext we have great examples o
 
 ## Derived and Non-Derived Entities
 
-In ECore4Reg we split our entities into derived and non-derived entities.
+In RegDNA we split our entities into derived and non-derived entities.
 
 Derived entities contain attributes which are derived from attributes of other entities via operations.
 
@@ -199,18 +199,18 @@ We also have an operation for creating the list of derived entities from the sou
  
 
  
-# Translation to ECore4Reg from existing Formats
+# Translation to RegDNA from existing Formats
 [TBC]   
 Object Instance Trees again
 
 Code independence and porting
 
-Example , load from BIRD to ECore4Reg in Python
+Example , load from BIRD to RegDNA in Python
 
 ## Disjoint Subtyping 
 
 [TBC]   
- We note in the FRTB example that we do not have Disjoint subtyping but this is currently  common pattern used in parts of the BIRD Logical DataModel . We believe we can represent this following this pattern: https://en.wikipedia.org/wiki/Composition_over_inheritance we look to address this in the translation from BIRD to ECore4Reg in Eclipse Free BIRD Issue 
+ We note in the FRTB example that we do not have Disjoint subtyping but this is currently  common pattern used in parts of the BIRD Logical DataModel . We believe we can represent this following this pattern: https://en.wikipedia.org/wiki/Composition_over_inheritance we look to address this in the translation from BIRD to RegDNA in Eclipse Free BIRD Issue 
 
 ## Combined primary keys
 [TBC]   
