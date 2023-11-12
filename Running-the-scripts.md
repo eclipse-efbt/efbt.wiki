@@ -6,7 +6,7 @@ To run the generate_generation_transformations.sh script
 Get the required input files from the website as documented at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website .
 
 To run the create_ldm_and_explode_subtypes.sh
-We need files from SQLDeveloper,  follow the instructions at https://github.com/eclipse/efbt/wiki/Export-Files-form-SQLDeveloper.
+We need files from SQLDeveloper,  follow the instructions at https://github.com/eclipse/efbt/wiki/Export-Files-form-SQLDeveloper.  Yopu will also need the arcs file which can be obtained following these instructions https://github.com/eclipse/efbt/wiki/Running-the-Get_arcs-script
 
 Sign in to Github with an account (Github accounts are free)
 
