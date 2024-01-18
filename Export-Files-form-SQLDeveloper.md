@@ -26,6 +26,8 @@ DM_Attributes.csv
 
 DM_Relations.csv
 
+DM_Mapping.csv
+
 Note that although these are in csv format, they may not all be in csv utf-8 format.
 
 For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format.
