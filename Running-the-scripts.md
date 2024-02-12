@@ -16,6 +16,10 @@ Switch from master branch to its develop branch by clicking on “Master” and 
 
 Click on Code-> CodeSpaces -> “..” ,then choose create codespace with options, and choose 4-core machine type to create a new codespace on develop...see below:
 
+![codespace0](https://github.com/eclipse/efbt/blob/master/org.eclipse.efbt.wiki_images/install_guide/codeSapaceWithOptions0.PNG)
+
+![codespace](https://github.com/eclipse/efbt/blob/master/org.eclipse.efbt.wiki_images/install_guide/codeSapaceWithOptions.PNG)
+
 
 
 To upload files needed for create_ldm_and_explode_subtypes.sh
