@@ -14,7 +14,9 @@ Go to the eclipse EFBT Github page https://github.com/eclipse/efbt
 
 Switch from master branch to its develop branch by clicking on “Master” and choosing “Develop”
 
-Click on Code-> CodeSpaces -> “+” to create a new codespace on develop.
+Click on Code-> CodeSpaces -> “..” ,then choose create codespace with options, and choose 4-core machine type to create a new codespace on develop...see below:
+
+
 
 To upload files needed for create_ldm_and_explode_subtypes.sh
 
