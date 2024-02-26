@@ -147,9 +147,18 @@ Under the src directory add create  file called temp.regdna
 
 When prompted choose to convert this to an XText projects
 
-Write some regDNA (CTRL+Space will give you auto-complete options)
+Write some regDNA (CTRL+Space will give you auto-complete options), for example:
+package temp_package
 
-Generated artefacts will appear under the src-gen folder.
+type String wraps String
+
+class abc
+{ 
+	id String  def
+}
+
+
+Generated ecore and Xcore artefacts will appear under the src-gen folder.
 
 
 
