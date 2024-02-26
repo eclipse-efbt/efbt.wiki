@@ -37,7 +37,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 
 You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 17  and ensure bundle_pools tickbox is clicked as follows:
 
-![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre11.PNG)
+![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre17.PNG)
  
 
 Click next. You may find that freebird tools project has been added automatically to github projects, if not add it by selecting github Projects, then clicking + , then finding FreeBIRDTools.setup that you saved earlier. 
