@@ -155,8 +155,11 @@ package temp_package
 type String wraps String
 
 class abc
+
 { 
+
 	id String  def
+
 }
 
 
