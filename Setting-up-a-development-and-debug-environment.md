@@ -102,7 +102,7 @@ These Java files are created by running the Maven script that exists in the root
 
 The Maven script will also compile all the Java files.
 
-NB...due to issue https://github.com/eclipse/efbt/issues/1147 the maven script is currently not generating the java files for RegDNA, and so we generate them manually from the .genmodel file (we will create a wiki to describe this simple process) ...we check in the created java files, the maven script continues to compile these
+NB...due to issue https://github.com/eclipse/efbt/issues/1147 the maven script is currently not generating the java files for RegDNA, and so we generate them manually from the .genmodel file (see https://github.com/eclipse/efbt/wiki/Updating-Ecore-files) ...we check in the created java files, the maven script continues to compile these..If you do not need to change the ecore files (whichis the normal case), then you don't need to generate Java files from RegtDNA ecore files , since the generated Java files are already checked in to the repository.
 
 ## Compile from within the IDE
 
