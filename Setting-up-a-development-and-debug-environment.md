@@ -96,11 +96,13 @@ A description of the file layout and overall design of Eclipse Free BIRD Tools i
 
 Java files representing the Models are generated from the Ecore models.
 
-Also the java code for a text editor for the DSL is generated from the Ecore models and a grammar file called OpenRegSpecs.xtext. This .xtext file defines the grammar and how the Ecore classes can be used to store the contents of text written in that grammar.
+Also the java code for a text editor for the DSL is generated from the Ecore models and a grammar file called regDNA.xtext. This .xtext file defines the grammar and how the Ecore classes can be used to store the contents of text written in that grammar.
 
 These Java files are created by running the Maven script that exists in the root directory of the code called efbt. Instructions on running the Maven Script can be found at [Building-the-application](https://github.com/eclipse/efbt/wiki/Building-the-application).
 
 The Maven script will also compile all the Java files.
+
+NB...due to issue https://github.com/eclipse/efbt/issues/1147 the maven script is currently not generating the java files for RegDNA, and so we generate them manually from the .genmodel file (we will create a wiki to describe this simple process) ...we check in the created java files, the maven script continues to compile these
 
 ## Compile from within the IDE
 
