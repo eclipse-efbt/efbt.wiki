@@ -152,6 +152,7 @@ Write some regDNA (CTRL+Space will give you auto-complete options), for example:
 
 package temp_package
 
+
 type String wraps String
 
 class abc
@@ -161,6 +162,7 @@ class abc
 	id String  def
 
 }
+
 
 
 Generated ecore and Xcore artefacts will appear under the src-gen folder.
