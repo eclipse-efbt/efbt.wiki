@@ -148,6 +148,8 @@ Under the src directory add create  file called temp.regdna
 When prompted choose to convert this to an XText projects
 
 Write some regDNA (CTRL+Space will give you auto-complete options), for example:
+
+
 package temp_package
 
 type String wraps String
