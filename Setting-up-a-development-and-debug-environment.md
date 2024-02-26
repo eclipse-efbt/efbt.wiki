@@ -18,7 +18,7 @@ When saving these files be careful not to accidentally change the file extension
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of June 2023 the latest release is 2023-06
+As of Feruary 2024 the latest release is 2023-12
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
