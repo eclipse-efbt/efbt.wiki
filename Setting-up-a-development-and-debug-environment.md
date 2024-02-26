@@ -121,7 +121,9 @@ From tool bar choose Run -> run configurations
 
 Double click on Eclipse Application
 
-Change the name to efbt
+Change the name to efbt.
+
+Under 'program to ruin' choose run a product, and select  to org.eclipse.platform.ide from the dropdown.
 
 Chose JavaSE17 as exection environment
 
@@ -137,15 +139,17 @@ when you run or debug then  second eclipse workbench should appear.
 
 In debug mode you can set breakpoints in the initial IDE workbench.
  
-Close the welcome tab.
+Close the welcome tab if it appears.
 
-Choose File->New->Example form the Toolbar
+Create a new Java project in the new eclipse workbench.
 
-Choose 'EFBT Example' to open the example projects
+Under the src directory add create  file called temp.regdna
 
-Choose the "build automatically" option from the project dropdown menu 
+When prompted choose to convert this to an XText projects
 
-Choose the modelling perspective from the perspective selector on the top right hand corner.
+Write some regDNA (CTRL+Space will give you auto-complete options)
+
+Generated artefacts will appear under the src-gen folder.
 
 
 
