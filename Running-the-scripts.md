@@ -22,13 +22,13 @@ Click on Code-> CodeSpaces -> “..” ,then choose create codespace with option
 
 
 
-To upload files needed for create_ldm_and_explode_subtypes.sh
+To upload files needed for create_ldm_and_explode_subtypes.sh:
 
 On codespaces file explorer navigate to bird->bird_utilities->ldm_tools->resources
 
 Right click on resources and choose “upload”, and choose the csv files that you have locally.
 
-To upload files needed for generate_generation_transformations.sh
+To upload files needed for generate_generation_transformations.sh:
 
 On codespaces file explorer navigate to bird->birdseed_creator->resources
 
