@@ -104,7 +104,7 @@ Then install it by clicking thought the screens with default choices and accepti
 
 Restart the application when requested.
 
-Do the same process to install the "EMF - Eclipse Modeling Framework Xcore SDK" and then the "Ecore Diagram Editor (SDK)"
+Do the same process to install the "Eclipse plug-in Development Environment"  you can find this by typing  "Eclipse plug-in"
 
 In the chosen install directory , under the subdirectory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory fro the eclipse IDE, so you should change the line:
 
