@@ -20,11 +20,11 @@ This is a set Java Classes Generated from the model...the Java files are autogen
 
 ### 3.)	SDD Model
 
-This is a set of .ecore files dewscribing trhe model of SDD, it is used in the python code to translate from BIRD realted artefactsfollwoing the SDD model, inot the RegDNA model
+This is a set of .ecore files describing the model of SDD, it is used in the python code to translate from BIRD related artifacts following the SDD/SMCubes model, into the RegDNA model
 
 ### 4.)	PyEcore Models
 
-This is a set Python Classes Generated from the model by pyEcore from the regDNA and SDD ecore models. These are then used to translate from BIRD artefacts into Instances of the classes.
+This is a set Python Classes Generated from the model by pyEcore from the regDNA and SDD ecore models. These are then used to translate from BIRD artifacts into Instances of the classes.
 
 ### 5.)	RegDNA DSL
 
@@ -32,7 +32,7 @@ This is a set of java classes generated using XText from the model to create a D
 
 ### 6.)	RegPot Desktop Componenents
 
-These are components of used in the desktop platfrom for using RegDNA to run transforamtions
+These are components of used in the desktop platfrom for using RegDNA to run transformations
 
 ### 7.)	SQLDeveloper files
 
@@ -45,7 +45,7 @@ These XML files can be opened with SQLDeveloper tool by opening the frtb.dmd fil
 The Oomph description of the pre configured Eclipse IDE environment to simplify development of the Eclipse Free BIRD Tools project is put in the Dev_ide Working Set
 
 ## 9.) Installation Working Set
-When the project is built with Maven, the resulting archived update site is stored here. This archive can be installed into a fresh eclipse platform if desired, this is the artefact that is stored in the eclipe efbt download site also.
+When the project is built with Maven, the resulting archived update site is stored here. This archive can be installed into a fresh eclipse platform if desired, this is the artifact that is stored in the Eclipe efbt download site also.
 
 
 
