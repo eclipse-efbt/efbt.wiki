@@ -1,13 +1,13 @@
 
 RegDNA Specification
 # Contents
-[Introduction	3](#_toc160202521)
+[1 Introduction](#_toc160202521)
 
-[Overview	3](#_toc160202522)
+[1.1 Overview	3](#_toc160202522)
 
-[Standards based approach	3](#_toc160202523)
+[1.2 Standards based approach	3](#_toc160202523)
 
-[RegDNA as a simple language	4](#_toc160202524)
+[1.3 RegDNA as a simple language	4](#_toc160202524)
 
 [Tools	4](#_toc160202525)
 
