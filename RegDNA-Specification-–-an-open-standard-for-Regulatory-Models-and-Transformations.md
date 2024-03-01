@@ -1,5 +1,8 @@
 
 RegDNA Specification
+
+Currently under construction, adding image links
+
 # Contents
 [1 Introduction](#_toc160202521)
 
