@@ -395,7 +395,7 @@ Using RegDNA we can present a way of defining the rules that are needed to chang
 
 The transformation should allow tracing of items from the reporting format back to data model attributes from specific entities, we call this attribute lineage. The transformations should also allow making executable transformations that can trace the data items (actual numbers produced by running the transformations in the reportable information back to the original data in the data model, we call this data lineage...this 30 second video shows a visual difference between attribute lineage and data lineage.
 
-https://youtu.be/YVgpGv\_PK4U
+[https://youtu.be/YVgpGv\_PK4U](https://youtu.be/YVgpGv_PK4U)
 ## <a name="_toc160202549"></a>Derivation transformations
 Derivation transformations describe how to attributes in the  enriched input layer should be calculated from attributes in the input layer and/or other attributes in the enriched input layer.
 ## <a name="_toc160202550"></a>Derivations that are single attribute enrichments 
