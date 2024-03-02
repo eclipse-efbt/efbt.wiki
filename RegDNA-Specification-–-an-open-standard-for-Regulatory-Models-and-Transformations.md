@@ -376,25 +376,17 @@ Contents of ‘Instrument by Origin’ Arc:
 
 In ECore, and therefore in RegDNA we describe the same as 
 
-![A screenshot of a computer screen
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.011.png)
+![ecore_disjoint](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/ecore_disjoint.PNG)
 
 Note that the arrows black diamonds refer to a ‘containment’ relationship in Ecore, which is also known as a ‘composition relationship’ in UML, and the lines with white arrow heads are inheritance/subtyping. This allows the same case as in disjoint subtyping where we must choose a subtype from each delegate.
 
 Note that in RegDNA (as in XCore) containment relationships are described using the keyword ‘contains’ and inheritance using the keywork ‘extends’ …when we have an entity that exists only to be a supertype we use the abstract keyword to depict this, as in:
 
-![A yellow and black text
+![contains_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/contains_example.PNG)
 
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.012.png)
+![abstract_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/abstract_example.PNG)
 
-![A black text on a white background
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.013.png)
-
-![A white background with black text
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.014.png)
+![extends_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/extends_example.PNG)
 
 
 # <a name="_toc160202547"></a>Logical Transformations
@@ -414,9 +406,7 @@ An example of this would be gross\_carrying\_amount, which could be described as
 
 Here is an  example from an entity called BIRD\_ABSTRCT\_INSTRMNT\_RL which happens to have a reference to the BIRD\_INSTRMNT entity
 
-![A computer screen shot of a computer code
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.015.png)  
+![python_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/python_example.PNG)  
 ### <a name="_toc160202553"></a>dependencies
 We describe the lineage as 'dep' annotations (dep for dependencies). If we generate from this example platform that is python-based, we would use the dependencies in the Python function.
 
@@ -472,9 +462,7 @@ The refers sections in these entities always refer to the  entities that were us
 ### <a name="_toc160202558"></a>Example
 In this example we have a derived entity called Netted\_delta\_sensitivities\_per\_risk\_factor\_and\_tenor\_derived which is derived from the entities called Delta\_sensitivity and GIRR\_Risk\_factor.
 
-![A screenshot of a computer program
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.016.png)
+![GIRR_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/GIRR_example.PNG)
 
 In the generated platform we will have an operation that takes those populated source entities and creates instances of the derived entity. 
 
@@ -504,9 +492,7 @@ Note that like single attribute operation, these operation to create the links a
 ### <a name="_toc160202559"></a>Example of Lineage
 Here is an example of lineage in derived entities. We see that operations can be considered as excel formula, we have used the ‘show precedents’ feature in excel to point to arrows to the source cells of a formula.
 
-![A screenshot of a computer
-
-Description automatically generated]
+![excel_formula_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
 
 You can see that one netted sensitivity in row 17 is taking values from 2 rows (7 and 8) we can say that rows 7 and 8 are source rows for …in fact all derived items in row17  are taking as input items from the rows 7 and 8, or from row 17…all operations in one row, take inputs from the same ‘source rows’
 
@@ -534,9 +520,7 @@ We note that there is a process in BIRD that determined what are the attributes 
 
 The input to BIRD’s mapping process is the details shown in the Finrep F05.01  annotated template here.
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.018.png)
+![annotated_template_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/annotated_template_example.PNG)
 
 The dimensions of that annotated template  are shown below 
 
@@ -558,17 +542,13 @@ We plan to populate this output layer entity with many rows, so that we can filt
 
 We describe how to get data from input layer entity rows into output layer entity rows in a RHS ->LHS format, but what does the RHS look like :
 
-![A blue arrow pointing to a blue line
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.019.png)
+![lhs_rhs](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/lhs_rhs.PNG)
 
 Further more …we can ask what does 1 of these rows in an output layer entity represent? Is it a loan ? an asset? An exposure?
 
 Let us consider the report cells in a Finrep report F01.01, that are the result of an aggregation of rows of an output layer entity.
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.020.png)
+![f101_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/f101_example.PNG)
 
 
 
