@@ -195,7 +195,7 @@ RegDNA not only simplifies the creation of artefacts (regulatory data models and
 
 Automatic generation of software artefacts from core definitions is the most common way of software engineering today. No longer do we have to manually create database structures, user interface and database communication, and data-aware forms for each domain concept such as a 'loan'. This means that we can automatically generate functional platform prototypes, instead of developing them from scratch, reducing costs, increasing ROI for commercial platforms, and significantly lowering the maintenance burden associated with handwritten solutions...as we say in the software world, 'what you write yourself you must maintain'.
 
-From text in RegDNA we can automatically generate the ‘implementation’ artefacts needed for a technical platform. Following the DNA theme we like to call one description of regulatory logic and datamodels, such as the data models and transformations of the BIRD project, a ‘RegSeed’...or in the case of BIRD a BIRDSeed.
+From text in RegDNA we can automatically generate the ‘implementation’ artefacts needed for a technical platform. Following the DNA theme we like to call one description of regulatory logic and datamodels, such as the data models and transformations of the BIRD project, a ‘RegSeed’.
 
 Also following the theme we like to call the code/tools to generate a platform a ‘RegPot’...when we combine the RegSeed and the Regpot we can auto generate a RegPlatfrom with the implementation artefacts required. The seed contains all the business information, the pot knows about the technical implementation. 
 
@@ -203,7 +203,7 @@ Eclipse Free BIRD Tools currently automatically generates one platform that is d
 
 The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing Regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platfrom with the necessary services is visualized below:
 
-![regpot](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/regpot.PNG)
+![regpot](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/regpot.png)
 
 
 
@@ -323,9 +323,7 @@ Note that ‘Generation Transformations’ transform from input layer attributes
 ## <a name="_toc160202544"></a>Datamodel examples in RegDNA
 We show here an example here of an BIRD\_EXCHNG\_TRDBL\_DRVTV\_POSTN\_RL entity, taken from the BIRD data model and defined in the RegDNA standard:
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.004.png)
+![input_tables.PNG](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/input_tables.PNG)
 
 We describe the keywords used in the language below.
 
@@ -347,22 +345,16 @@ refers: describes a relationship, this is an association between 2 entities , an
 
 We show below an attribute from another entity also that is a derived attribute, and is therefore described as an op(eration). The details of the operation are not shown (this is left to the generated platform to describe in a modern language like Java or Python) but we do describe what are the dependant fields used in the operation using a, @dep annotation,   in this case BIRD\_ABSTRCT\_INSTRMNT\_RL.CRRYNG\_AMNT and BIRD\_ABSTRCT\_INSTRMNT\_RL.ACCRD\_INTRST… Note that these are described with the entity name, then a ‘.’  then the attribute name,
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.005.png)
+![operation_dependencies](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/operation_dependencies.PNG)
 
 Note that for each attribute or operation we state the type (like String or int) or the enumeration (e.g. PRDNTL\_PRTFL\_domain) the types are described in another package as below:
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.006.png)
+![types_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/types_example.PNG)
 
 
 The enumerations are described in another file, as follows..note that each value has a name, a code and an associated number:
 
-![A screenshot of a computer screen
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.007.png)
-
-
+![sdd_domains](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sdd_domains.PNG)
 
 and use the enum keyword to describe enumeration. Language based tooling can help automatically navigate between enums used to describe the types of attributes, and the list of values represented by an enum.
 ## <a name="_toc160202545"></a>Version differences
@@ -372,21 +364,15 @@ BIRD contains a logical datamodel and a relational model. The logical model cont
 
 In SQL developer we show here that Instrument table has 2 ‘arcs’ which contain sublclasses. The right hand arc is ‘is instrument type by origin ‘ containing subtypes ‘Instrument resulting directly from a Financial contract’ and ‘Instrument resulting directly from a Credit Facility’ and the right hand  is ‘instrument type by product’ containing ‘Over the counter (OTC) Derivative instrument’  , ‘Off-balance instrument’ , ‘Securities financing transaction (SFT)’ and 2 others not in this screenshot. In a simplified manner we can say that we are going to need to choose one subtype from each arc when we represent an instrument. We show the 2 arcs here in blue, and then show refined diagrams showing the content of each arc:
 
-![A computer diagram with green text
+![arc_overview](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/arc_overview.PNG)
 
-Description automatically generated with medium confidence](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.008.png)
+Contents of ‘Instrument by Product’ Arc:
 
-Contents of ‘Intrument by Product’ Arc:
-
-![A screenshot of a computer screen
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.009.png)
+![instrument_by_product_arc](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/instrument_by_product_arc.PNG)
 
 Contents of ‘Instrument by Origin’ Arc:
 
-![A screenshot of a diagram
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.010.png)
+![instrument_by_origin_arc](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/instrument_by_origin_arc.PNG)
 
 In ECore, and therefore in RegDNA we describe the same as 
 
