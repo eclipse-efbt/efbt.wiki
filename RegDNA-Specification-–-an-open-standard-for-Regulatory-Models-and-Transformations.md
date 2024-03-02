@@ -197,15 +197,13 @@ Automatic generation of software artefacts from core definitions is the most com
 
 From text in RegDNA we can automatically generate the ‘implementation’ artefacts needed for a technical platform. Following the DNA theme we like to call one description of regulatory logic and datamodels, such as the data models and transformations of the BIRD project, a ‘RegSeed’...or in the case of BIRD a BIRDSeed.
 
-Also following the theme we like to call the code/tools to generate a platform a ‘RegPot’...when we combine the RegSeed and the Regpot we can auto generate a RegPlatfrom with the implementation artefacts required. The seed contains all the business information, the pot knows about the technical implementation. This is visualized below:
+Also following the theme we like to call the code/tools to generate a platform a ‘RegPot’...when we combine the RegSeed and the Regpot we can auto generate a RegPlatfrom with the implementation artefacts required. The seed contains all the business information, the pot knows about the technical implementation. 
 
 Eclipse Free BIRD Tools currently automatically generates one platform that is desktop based, and stores regulatory data as local files. This platform uses the Java Eclipse Modelling Framework and its Ecore standard to make an implementation based on mature frameworks and components, understood by many developers.
 
 The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing Regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platfrom with the necessary services is visualized below:
 
-![A tree with roots growing in a pot
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.001.png)
+![regpot](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/regpot.PNG)
 
 
 
@@ -261,13 +259,9 @@ ORM frameworks also handle common issues like the differences between vendors' d
 ## <a name="_toc160202536"></a>Different modelling approaches
 When we model a domain (such as financial data needed for regulatory reporting) we typically model using entity relationship diagrams, and there are many tools for this. The methods of modelling look fairly similar regardless of the tool or standard used.  We can see below a part of the BIRD data model described in the SQLDeveloper tool, and then the ‘Ecore Tools’ tool:
 
-![A screenshot of a computer
+![sqldeveloper_er](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sqldeveloper_er.PNG)
 
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.002.png)
-
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.003.png)
+![ecore_er](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/ecore_er.PNG)
 
 However  the methods do differ slightly, and also the means of storing models and working with them is different between tools.
 ## <a name="_toc160202537"></a>Software focused models vs database focused models
