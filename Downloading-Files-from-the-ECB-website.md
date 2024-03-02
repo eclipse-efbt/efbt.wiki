@@ -44,6 +44,8 @@ framework
 
 maintenance_agency
 
+member_hierarchy
+
 
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
