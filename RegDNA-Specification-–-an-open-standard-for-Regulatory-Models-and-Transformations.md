@@ -6,147 +6,147 @@ Currently under construction, adding image links
 # Contents
 [1 Introduction](#_toc160202521)
 
-[1.1 Overview	3](#_toc160202522)
+[1.1 Overview](#_toc160202522)
 
-[1.2 Standards based approach	3](#_toc160202523)
+[1.2 Standards based approach](#_toc160202523)
 
-[1.3 RegDNA as a simple language	4](#_toc160202524)
+[1.3 RegDNA as a simple language](#_toc160202524)
 
-[Tools	4](#_toc160202525)
+[1.4 Tools](#_toc160202525)
 
-[Platforms	4](#_toc160202526)
+[1.5 Platforms](#_toc160202526)
 
-[Ecosystems of platforms, tools, and content	5](#_toc160202527)
+[1.6 Ecosystems of platforms, tools, and content](#_toc160202527)
 
-[Software-friendly standards	5](#_toc160202528)
+[1.7 Software-friendly standards](#_toc160202528)
 
-[Auto-generation of software	5](#_toc160202529)
+[1.7.1 Auto-generation of software](#_toc160202529)
 
-[Pluggable workbenches	7](#_toc160202530)
+[1.7.2 Pluggable workbenches](#_toc160202530)
 
-[Don’t re-invent the wheel	7](#_toc160202531)
+[1.8 Don’t re-invent the wheel](#_toc160202531)
 
-[Artefact descriptions	8](#_toc160202532)
+[1.9 Artefact descriptions](#_toc160202532)
 
-[Model of computation, lineage	8](#_toc160202533)
+[1.10 Model of computation, lineage](#_toc160202533)
 
-[Data Models	8](#_toc160202534)
+[2 Data Models](#_toc160202534)
 
-[The key roles of models in modern software	8](#_toc160202535)
+[2.1 The key roles of models in modern software](#_toc160202535)
 
-[Different modelling approaches	9](#_toc160202536)
+[2.2 Different modelling approaches](#_toc160202536)
 
-[Software focused models vs database focused models	10](#_toc160202537)
+[2.3 Software focused models vs database focused models](#_toc160202537)
 
-[Open modelling standards vs closed modelling standards	11](#_toc160202538)
+[2.3.1 Open modelling standards vs closed modelling standards](#_toc160202538)
 
-[Reuse of open standards	11](#_toc160202539)
+[2.4 Reuse of open standards](#_toc160202539)
 
-[Terminology	11](#_toc160202540)
+[2.5 Terminology](#_toc160202540)
 
-[Input Layer	12](#_toc160202541)
+[2.6 Input Layer](#_toc160202541)
 
-[Enriched Input Layer	12](#_toc160202542)
+[2.7 Enriched Input Layer](#_toc160202542)
 
-[Output Layers	12](#_toc160202543)
+[2.8 Output Layers](#_toc160202543)
 
-[Datamodel examples in RegDNA	13](#_toc160202544)
+[2.9 Datamodel examples in RegDNA](#_toc160202544)
 
-[Version differences	15](#_toc160202545)
+[2.10 Version differences](#_toc160202545)
 
-[Logical datamodels and disjoint subtyping	15](#_toc160202546)
+[2.11 Logical datamodels and disjoint subtyping](#_toc160202546)
 
-[Logical Transformations	18](#_toc160202547)
+[3 Logical Transformations](#_toc160202547)
 
-[Introduction	18](#_toc160202548)
+[3.1 Introduction](#_toc160202548)
 
-[Derivation transformations	19](#_toc160202549)
+[3.2 Derivation transformations](#_toc160202549)
 
-[Derivations that are single attribute enrichments	19](#_toc160202550)
+[3.3 Derivations that are single attribute enrichments](#_toc160202550)
 
-[overview	19](#_toc160202551)
+[3.3.1 overview](#_toc160202551)
 
-[example	19](#_toc160202552)
+[3.3.2 example](#_toc160202552)
 
-[dependencies	19](#_toc160202553)
+[3.3.3 dependencies](#_toc160202553)
 
-[Platform model of computation	19](#_toc160202554)
+[3.3.4 Platform model of computation](#_toc160202554)
 
-[Derivations that are not single attribute enrichment	20](#_toc160202555)
+[3.4 Derivations that are not single attribute enrichment](#_toc160202555)
 
-[Examples from Corep	20](#_toc160202556)
+[3.4.1 Examples from Corep](#_toc160202556)
 
-[Representation in RegDNA	21](#_toc160202557)
+[3.4.2 Representation in RegDNA](#_toc160202557)
 
-[Example	21](#_toc160202558)
+[3.4.3 Example](#_toc160202558)
 
-[Example of Lineage	22](#_toc160202559)
+[3.4.4 Example of Lineage](#_toc160202559)
 
-[Generation transformations	23](#_toc160202560)
+[3.5 Generation transformations](#_toc160202560)
 
-[Example data	23](#_toc160202561)
+[3.5.1 Example data](#_toc160202561)
 
-[The output layer	24](#_toc160202562)
+[3.5.2 The output layer](#_toc160202562)
 
-[Input Slices	26](#_toc160202563)
+[3.5.3 Input Slices](#_toc160202563)
 
-[Foundational data sets	26](#_toc160202564)
+[3.5.4 Foundational data sets](#_toc160202564)
 
-[Dealing with messy regulations	27](#_toc160202565)
+[3.5.5 Dealing with messy regulations](#_toc160202565)
 
-[Example Transformations	28](#_toc160202566)
+[3.5.6 Example Transformations](#_toc160202566)
 
-[Output Layer-> report cells	32](#_toc160202567)
+[3.6 Output Layer-> report cells](#_toc160202567)
 
-[Overview	32](#_toc160202568)
+[3.6.1 Overview](#_toc160202568)
 
-[Report Layout description in RegDNA	32](#_toc160202569)
+[3.6.2 Report Layout description in RegDNA](#_toc160202569)
 
-[Report filter and aggregation in RegDNA	33](#_toc160202570)
+[3.6.3 Report filter and aggregation in RegDNA](#_toc160202570)
 
-[Example of filters and aggregation in excel example	34](#_toc160202571)
+[3.6.4 Example of filters and aggregation in excel example](#_toc160202571)
 
-[Consistent model of computation	35](#_toc160202572)
+[3.6.5 Consistent model of computation](#_toc160202572)
 
-[Tests	35](#_toc160202573)
+[4 Tests](#_toc160202573)
 
-[Model of computation	36](#_toc160202574)
+[5 Model of computation](#_toc160202574)
 
-[Lineage model	37](#_toc160202575)
+[6 Lineage model](#_toc160202575)
 
-[The importance of lineage	37](#_toc160202576)
+[6.1 The importance of lineage](#_toc160202576)
 
-[Attribute lineage – pre-execution of transformations.	37](#_toc160202577)
+[6.2 Attribute lineage – pre-execution of transformations.](#_toc160202577)
 
-[Attribute lineage for single attribute derivation transformations	37](#_toc160202578)
+[6.2.1 Attribute lineage for single attribute derivation transformations](#_toc160202578)
 
-[Entity to entity lineage for data set transformations	37](#_toc160202579)
+[6.2.2 Entity to entity lineage for data set transformations](#_toc160202579)
 
-[Entity to attribute lineage for data set transformations	37](#_toc160202580)
+[6.2.3 Entity to attribute lineage for data set transformations](#_toc160202580)
 
-[Attribute lineage for the input slices of generation transformations.	38](#_toc160202581)
+[6.2.4 Attribute lineage for the input slices of generation transformations.](#_toc160202581)
 
-[data lineage -post-execution of transformations	38](#_toc160202582)
+[6.3 data lineage -post-execution of transformations](#_toc160202582)
 
-[row lineage	38](#_toc160202583)
+[6.3.1 row lineage](#_toc160202583)
 
-[cell lineage	38](#_toc160202584)
+[6.3.2 cell lineage](#_toc160202584)
 
-[Transitive lineage	39](#_toc160202585)
+[6.4 Transitive lineage](#_toc160202585)
 
-[Divisible executable lineage	39](#_toc160202586)
+[6.5 Divisible executable lineage](#_toc160202586)
 
-[overview	39](#_toc160202587)
+[6.5.1 overview](#_toc160202587)
 
-[Test data creation	40](#_toc160202588)
+[6.5.2 Test data creation](#_toc160202588)
 
-[Incremental mapping	40](#_toc160202589)
+[6.5.3 Incremental mapping](#_toc160202589)
 
-[Partial implementation of a reporting framework(s)	40](#_toc160202590)
+[6.5.4 Partial implementation of a reporting framework(s)](#_toc160202590)
 
-[Enemies of divisible lineage	41](#_toc160202591)
+[6.5.5 Enemies of divisible lineage](#_toc160202591)
 
-[Technical definition of RegDNA	41](#_toc160202592)
+[6.5.6 Technical definition of RegDNA](#_toc160202592)
 
 
 # <a name="_toc160202521"></a>Introduction
