@@ -30,19 +30,13 @@ member_mapping_item
 
 axis
 
-axis_ordinate
-
 cell_position
 
 combination
 
 combination_item
 
-ordinate_item
-
 table_cell
-
-table
 
 variable_set
 
