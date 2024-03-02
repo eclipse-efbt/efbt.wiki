@@ -589,9 +589,8 @@ Any standard for describing regulatory logic must be capable of dealing with the
 
 Before we describe fully the generation transformations we show an example of generation rules for F05.01 described using RegDNA, using the BIRD input layer data model as input. You will see that there is 2 input slices with a main entity and filter, and these have lhs->rhs ‘per attribute transformations’, with the attributes matching the attributes above
 
-![A screen shot of a computer
+![generation_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generation_example.PNG)
 
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.021.png)
 #### *Output layer*
 The generation rules are stored as one file per output layer, which is one per report for template-based regulations like Finrep. The output layer for the generation transformation is highlighted with the ‘outputLayerEntity’ keyword.
 #### *Main entity*
@@ -610,11 +609,9 @@ Not all the information that we require for the per-attribute transformations of
 This is not described and is left as a technical aspect of the generated platform to deal with. This is to make sure that the input slices can be understood by business users without being overwhelmed by the details of how the technical join happens. The technical join will be defined in the language of the platform….it is best defined by technical users.
 
 ##### Example of the hidden join using the example data
-In this file ‘generation\_transforamtions\_example.xlsx’, derived from the example input data in input\_data.zip, we see examples of the hidden joins for the loans and advances input slice of F05.01and Non-Negotiable bonds input slice of F5.01. These are in the tabs named ‘loans and advances joined ‘ and ‘Non-Negotiable bonds joined’ . You will see that all the linked entities for a input slice are shown in the csv file. The join produces a ‘flat’ structure. We see that we show in the flat result where each attribute came from by using the original attribute names in the second row and  the name of the entity from which they came from in the first row…e.g.
+In this file ‘generation\_transforamtions\_example.xlsx’, derived from the example input data in input\_data.zip, we see examples of the hidden joins for the loans and advances input slice of F05.01and Non-Negotiable bonds input slice of F5.01. These are in the tabs named ‘loans and advances joined ‘ and ‘Non-Negotiable bonds joined’ . You will see that all the linked entities for a input slice are shown in the csv file. The join produces a ‘flat’ structure. We see that we show in the flat result where each attribute came from by using the original attribute names in the second row and  the name of the entity from which they came from in the first row, e.g.
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.022.png) 
+![joined_data](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/joined_data.PNG) 
 
 #### *Filter*
 Each input slice has an optional filter. The filter gives a view of how we filter the main entity and its linked entities to get just the subset of data that we need. It focusses on describing the filters on the main entity but can filter on linked entities also. We do not include technical filters needed here to make the flattening happen, this is the responsibility of the hidden join.
@@ -623,14 +620,12 @@ Often we re-use filters, and input slice names, within a reporting framework lik
 ##### Example of the filter using the example data
 We show an example of how the filter is applied, we can see this in the tabs Loan\_and\_Advances\_Filtered, and Non\_Negotiable\_bonds\_Filtered of the generations\_transformation\_example.xlsx file. Note that the filter removed the OTC derivative row and the guarantee  the in Loans\_and\_Advances input slice, since it does not meet the filter (TYP\_INSTRMNT =5 or TYP\_INSTRMNT=14 is not in the filter).
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.023.png)
+![filter1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/filter1.PNG)
 
 #### *Per-attribute transformations*
 To generate rows in the Output Layer entity, for each relevant input slice,  we define for one row from the input slice (which includes attributes  of the main entity, and might include attributes from the linked entities) and say which attribute  from the input slice is used to populate each attribute in the row of the output layer entity. We show again here the example of per-attribute-transformations from one of the ‘Loans and advances’ input slice for the F05.01 report.
 
-![A close-up of a computer screen
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.024.png)
+![per_attribute_transforms](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/per_attribute_transforms.PNG)
 
 Note that for each per-attribute transformation the left hand side  will be one attribute (or derived attribute) from the input slice (i.e. from its main entity or a linked entity), and  it will have the same type as the right hand side attribute from the output layer entity even if that type is an enumeration. Note that we refer to attributes with qualified names, so we note the package, entity, and attribute separated by dots. Where the left-hand side attribute is a derived attribute we use the keyword selectDerivedAttribute, if it is not a derived attribute then we use the keyword selectAttribute.
 
@@ -647,15 +642,15 @@ We have used Excel formula for each cell to just retrieve the item mentioned in 
 
 Using Excels feature to visualize links between Excel formula’s inputs and outputs (‘show precedents’ ) we visualize the data lineage in Excel for some of the cells.
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.025.png)
+![some_formula_precedents](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/some_formula_precedents.PNG)
 
 Note that in the non\_negotiable\_bond\_transformed tab we do the same for non-negotiable bond, For the special case of defaulting, we have just set the cell to a specific value(we highlight these in yellow 
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.026.png)
+![defaults_in_yellow](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/defaults_in_yellow.PNG)
 
 and in the  union\_of\_transformations tab, we just take the 1 resulting row from   the transformed\_non\_negotiable\_bond tab and put it below the 2 resulting rows from the transformed\_loans\_and \_advances tab. This represents our populated output layer as below
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.027.png)
+![excel_output_layer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_output_layer.PNG)
 
 For some regulations (like IREF and Anacredit) we can stop processing when we produce the output layer entities, as this represents the submittable format. In template based regulations like Finrep , we need a further step to create the values for the report cells from each output layer entity. This step is a fairly simple applications of detailed filters on selected values from enumerated values (such as held\_for\_sale\_indicator = held\_for\_sale), and the aggregation of numeric fields (such as carrying amount)..We will show in the next section how we can easily create the report cell.
 
@@ -667,10 +662,7 @@ We describe the report layout and the ‘output layer to report cell’ logic in
 ### <a name="_toc160202569"></a>Report Layout description in RegDNA
 The first section of the file describes the rows and columns (we will add sheets in future also), we show an example here, the keywords highlighted in red are hopefully  quite clear and simple to understand, we also mention after the **outputLayer** keyword the name of the output layer entity….with tool support for the language this will be validated immediately to see if it is a valid entity, and in fact will usually allow for auto-completion if you type the first few characters
 
-![A screenshot of a computer program
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.028.png)
-
+![report_piv](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/report_piv.PNG)
 
 
 ### <a name="_toc160202570"></a>Report filter and aggregation in RegDNA
@@ -680,16 +672,14 @@ It may be more efficient in future to define the filters per row and per column 
 
 For each cell we describe the cell with an optional ID, described after the keyword **datapointID**, and highlight which row and column it is for. We then describe, after the metric keyword, the numeric attribute that we will be summing (GRS\_CRRYNG\_AMT in the example below.) We then describe the filters to that we plan to apply in the filter sections.
 
-![A screenshot of a computer program
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.029.png)
+![filters1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/filters1.PNG)
 
 Note that for filter we do not have a shorthand to say ‘all enumerated literal of an attribute’ or a particular subset. We do not have the concept of hierarchies for literals of an enumeration, this is because we wish to keep things simple and usable by  common software frameworks that do auto-generation of datastores and visual frontends/web APIs.
 
 ### <a name="_toc160202571"></a>Example of filters and aggregation in excel example 
 We can show this as an example of spreadsheet filter. It in tab F05\_01\_filtered int e example spreadsheet. Here we have just used the Excel filter functionality to filter on the required attributes of the output layer entity, and then used the sum functionality of excel for the metric (we show the result in red). In this case we have applied the filters for the cell in row0060 and col0060 in this example, and summed the relevant metric which is carrying \_amount. Note that we filtered out anything that did not have an institutional sector of S14\_household.
 
-![](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.030.png)
+![house_hold_filter](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/house_hold_filter.PNG)
 
 ### <a name="_toc160202572"></a>Consistent model of computation
 Note that we can still consider this ‘output layer entity -> report cell’ process as an example of many individual  dataset to dataset transformations (one for each cell), with lineage to the source rows (that met the filters for that cell), however  in this case our target dataset has one column and one row (i.e. it is one cell)
