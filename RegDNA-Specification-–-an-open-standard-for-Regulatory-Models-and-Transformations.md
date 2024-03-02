@@ -725,7 +725,7 @@ This is the subtle example of which attributes are required to select the correc
 ### <a name="_toc160202583"></a>row lineage
 After we have executed out transformations
 
-![full_row_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
+![full_row_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_row_lineage.PNG)
 
 ### <a name="_toc160202584"></a>cell lineage
 From the row lineage described above and the attribute lineage of derivation transformation rules we can create a cell lineage, as show here
@@ -771,6 +771,3 @@ output layers with lots of columns can give problems, partly as they require ful
 # <a name="_toc160202592"></a>Technical definition of RegDNA
 How is the RegDNA  standard defined? The Regdna.xtext file (https://github.com/eclipse/efbt/blob/develop/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/Regdna.xtext ) defines a grammar which refers to the data model via the regDNA.ecore file ( https://github.com/eclipse/efbt/blob/develop/regdna/eclipse\_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore ) …amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RegDNA including its smart navigable text editors, code generators, and data aware forms.
 
-[A screenshot of a computer
-
-Description automatically generated]: Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.017.png
