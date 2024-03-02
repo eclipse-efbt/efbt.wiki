@@ -159,41 +159,41 @@ HTML was invented by Tim Berners-Lee in 1993, as a standard for making web pages
 
 Now HTML is managed by the www consortium, a vendor neutral organization, and has inspired the creation of many commercial web browsers such as Chrome, Firefox, Edge, Opera, which have made the standard universal for making web pages.
 
-Imagine a world where content creators had to make web pages differently for every browser..this is the situation we have now with regulatory data models and logic.
+Imagine a world where content creators had to make web pages differently for every browser, this is the situation we have now with regulatory data models and logic.
 
-RegDNA is an open standard, accessible to everyone, and governed by the Eclipse Foundation in a vendor neutral way (the Eclipse Foundation oversees over 400 open source projects and specifications, including the Eclipse IDE and the Java Enterprise Edition specification, which are both used by millions of developers
+RegDNA is an open standard, accessible to everyone, and governed by the Eclipse Foundation in a vendor neutral way (the Eclipse Foundation oversees over 400 open source projects and specifications, including the Eclipse IDE and the Java Enterprise Edition specification, which are both used by millions of developers.
 
 The ‘Eclipse Free BIRD Tools’ project provides a free and open source reference implementation of tools that use the standard, and a platform for running regulatory logic defined in RegDNA.
 
 The RegDNA standard is 'software friendly', it is designed to enable and facilitate the development of other tools and platforms based on the standard, free or commercial, by any party, creating an ecosystem of interoperable and exchangeable tools around the standard.
 
 ## <a name="_toc160202524"></a>RegDNA as a simple language
-RegDNA is a very simple language. There are free and open tools for editing and navigating the language, and for splitting sentences into components to help create new artifacts (like visualizations or translations to other technologies
+RegDNA is a very simple language. There are free and open tools for editing and navigating the language, and for splitting sentences into components to help create new artifacts such as visualizations or translations to other technologies
 
 It is easy to see the changes between different versions of regulatory logic or data models written in RegDNA.
 
 For more complex logic and calculations, RegDNA uses well-structured placeholders that can be filled with functions in mature programming languages such as Java, Python or C-sharp. These functions are limited to ensure they are simple and focused on specific parts of regulatory logic.
 
-RegDNA is designed to be easy to use as a basis for code generation (for example to Java, Python or C-sharp so that executable versions run in mature frameworks that are familiar to millions of developers.
+RegDNA is designed to be easy to use as a basis for code generation (for example to Java, Python or C-sharp) so that executable versions run in mature frameworks that are familiar to millions of developers.
 
 ## <a name="_toc160202525"></a>Tools 
 Tools are like HTML editors for the HTML standard. They help non-technical experts in regulation write text in the RegDNA language, with features such as auto-completion, validation, visualization, source control, and collaboration. They enhance speed, productivity, quality assurance, and collaboration efficiency.
 
 RegDNA is designed to make it easy to create tools, by giving easy access to the structure of descriptions written in RegDNA, to enable navigation and visualization.
 ## <a name="_toc160202526"></a>Platforms
-Platforms are the web-browsers for HTML. They can run the content to create regulatory reports by executing regulatory logic and calculation on a concrete implementations of regulatory data models (e.g. data models stored as XML files or tables in a relational database)
+Platforms are like the web-browsers for HTML. They can run the content to create regulatory reports by executing regulatory logic and calculation on a concrete implementations of regulatory data models (e.g. data models stored as XML files or tables in a relational database)
 
 RegDNA compatible platforms are intended to stop the vendor lock-in problem in regulatory reporting, allowing banks to stay with vendors as long as they are helpful, and giving them a way to switch to another vendor using the same standard, just like someone might change from a Microsoft browser to Firefox or Chrome.
 
 ## <a name="_toc160202527"></a>Ecosystems of platforms, tools, and content
 RegDNA enables the creation of an eco-system of compatible tools, platforms, and content. This is partly because of the financial incentive for platform or tools developers to follow the standard. Who would create a browser today that does not support HTML?
 
-The open-source Eclipse Free BIRD Tools project ensures there is always one free example of tools and platforms. The license of this example also lets it be used freely as the foundation for other free or commercial tools and platforms so that vendors do not have to start building tools from scratch if they want.
+The open-source Eclipse Free BIRD Tools project ensures that there is always one free and open source example of tools and platforms. The license of this example also lets it be used freely as the foundation for other free or commercial tools and platforms so that vendors do not have to start building tools from scratch if they want.
 ## <a name="_toc160202528"></a>Software-friendly standards
 ### <a name="_toc160202529"></a>Auto-generation of software
 RegDNA not only simplifies the creation of artefacts (regulatory data models and logic, but also enables the creation of artefacts that can be used to automatically generate functional platforms.
 
-Automatic generation of software artefacts from core definitions is the most common way of software engineering today. No longer do we have to manually create database structures, user interface and database communication, and data-aware forms for each domain concept such as a 'loan'. This means that we can automatically generate functional platform prototypes, instead of developing them from scratch, reducing costs, increasing ROI for commercial platforms, and significantly lowering the maintenance burden associated with handwritten solutions...as we say in the software world, 'what you write yourself you must maintain'.
+Automatic generation of software artefacts from core definitions is the most common method of software engineering today. No longer do we have to manually create database structures, user interface and database communication, and data-aware forms for each domain concept such as a 'loan'. This means that we can automatically generate functional platform prototypes, instead of developing them from scratch, reducing costs, increasing ROI for commercial platforms, and significantly lowering the maintenance burden associated with handwritten solutions...as we say in the software world, 'what you write yourself you must maintain'.
 
 From text in RegDNA we can automatically generate the ‘implementation’ artefacts needed for a technical platform. Following the DNA theme we like to call one description of regulatory logic and datamodels, such as the data models and transformations of the BIRD project, a ‘RegSeed’.
 
@@ -201,7 +201,7 @@ Also following the theme we like to call the code/tools to generate a platform a
 
 Eclipse Free BIRD Tools currently automatically generates one platform that is desktop based, and stores regulatory data as local files. This platform uses the Java Eclipse Modelling Framework and its Ecore standard to make an implementation based on mature frameworks and components, understood by many developers.
 
-The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing Regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platfrom with the necessary services is visualized below:
+The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platfrom with the necessary services is visualized below:
 
 ![regpot](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/regpot.png)
 
@@ -209,7 +209,7 @@ The Eclipse modelling framework itself is a framework that takes models and logi
 
 
 #### *Ecore and the Eclipse modelling Framework*
-Ecore is a reference implementing OMG's EMoF standard for model driven engineering, and it is very similar to OMG's UML as a modelling standard.
+Ecore is a reference implementing OMG's EMoF standard for model driven engineering, it is very similar to OMG's UML as a modelling standard.
 
 The Eclipse Modeling Framework can automatically generate implementation components based on Ecore descriptions, such as storing data in XML files, or making data aware forms for editing data.
 
