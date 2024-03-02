@@ -690,9 +690,7 @@ RegDNA does not provide a specific way to describe test data, however when a pla
 
 Since platforms likely use auto-generation they will have a way to create data-aware forms that understand the types of attributes and the allowed enumerated values. Here is an example from the reference implementation. 
 
-![A screenshot of a computer
-
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.031.jpeg)
+![ccy_dropdown](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/ccy_dropdown.PNG)
 
 We see on the bottom right here a panel that knows what attributes are needed for the BIRD Instrument entity, the types for each attribute (e.g. text or numeric or date) and what are the allowed literals for enumerated attributes (such as the dropdown that you can see for the allowed currencies)
 
@@ -720,22 +718,19 @@ This is the lineage of how an entity  is derived from one or more entities such 
 This is the subtle example of which attributes are required to select the correct rows in the creation of a derived entity, such as the requirement to know the In our example we needed  "Delta\_sensitivity.Risk\_factor\_Identifier","Delta\_sensitivity.Tenor",and "Risk\_factor.Risk\_factor\_Identifier" to ensure we can create the correct reference links in Netted\_delta\_sensitivities\_per\_risk\_factor\_and\_tenor\_derived
 
 ### <a name="_toc160202581"></a>Attribute lineage for the input slices of generation transformations.
-![A screenshot of a computer
 
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.032.png)
+![slice_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/slice_lineage.PNG)
+
 ## <a name="_toc160202582"></a>data lineage -post-execution of transformations
 ### <a name="_toc160202583"></a>row lineage
 After we have executed out transformations
 
-![A screenshot of a computer
+![full_row_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
 
-Description automatically generated](Aspose.Words.4aeae689-9d1f-4c2b-ab75-777472af468c.033.png)
 ### <a name="_toc160202584"></a>cell lineage
 From the row lineage described above and the attribute lineage of derivation transformation rules we can create a cell lineage, as show here
 
-![A screenshot of a computer
-
-Description automatically generated]
+![excel_formula_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
 
 video link to attribute vs data lineage https://youtu.be/YVgpGv\_PK4U
 ## <a name="_toc160202585"></a>Transitive lineage
