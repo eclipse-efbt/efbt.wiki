@@ -506,7 +506,7 @@ Generation transformations do not calculate new results as this is the responsib
 
 There is a 2  stage approach for generations transformations in RegDNA, first split/join the input layer data into ‘input slices’, then transform per attribute. 
 ### <a name="_toc160202561"></a>Example data
-We have attached here csv files following the BIRD 6.3 format providing an example of a  loan to a central bank , a loan to a household party with a guarantee, an  OTC derivative, and a non-negotiable bond. For enumerated values we have provided long names along with the codes . this data is attached as  a zip file called ‘input data.zip’
+We have attached here csv files following the BIRD 6.3 format providing an example of a  loan to a central bank , a loan to a household party with a guarantee, an  OTC derivative, and a non-negotiable bond. For enumerated values we have provided long names along with the codes . This data is attached as  a zip file at [input_data.zip](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/input_data.zip)
 
 ### <a name="_toc160202562"></a>The output layer
 In this example we have a transformation to an output layer entity  for an F5.01 Finrep report.
@@ -608,16 +608,16 @@ Not all the information that we require for the per-attribute transformations of
 This is not described and is left as a technical aspect of the generated platform to deal with. This is to make sure that the input slices can be understood by business users without being overwhelmed by the details of how the technical join happens. The technical join will be defined in the language of the platform….it is best defined by technical users.
 
 ##### Example of the hidden join using the example data
-In this file ‘generation\_transforamtions\_example.xlsx’, derived from the example input data in input\_data.zip, we see examples of the hidden joins for the loans and advances input slice of F05.01and Non-Negotiable bonds input slice of F5.01. These are in the tabs named ‘loans and advances joined ‘ and ‘Non-Negotiable bonds joined’ . You will see that all the linked entities for a input slice are shown in the csv file. The join produces a ‘flat’ structure. We see that we show in the flat result where each attribute came from by using the original attribute names in the second row and  the name of the entity from which they came from in the first row, e.g.
+In this file [generations_transformation_example.xlsx](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generations_transformation_example.xlsx), derived from the example input data in input\_data.zip, we see examples of the hidden joins for the loans and advances input slice of F05.01and Non-Negotiable bonds input slice of F5.01. These are in the tabs named ‘loans and advances joined ‘ and ‘Non-Negotiable bonds joined’ . You will see that all the linked entities for a input slice are shown in the csv file. The join produces a ‘flat’ structure. We see that we show in the flat result where each attribute came from by using the original attribute names in the second row and  the name of the entity from which they came from in the first row, e.g.
 
 ![joined_data](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/joined_data.PNG) 
 
 #### *Filter*
-Each input slice has an optional filter. The filter gives a view of how we filter the main entity and its linked entities to get just the subset of data that we need. It focusses on describing the filters on the main entity but can filter on linked entities also. We do not include technical filters needed here to make the flattening happen, this is the responsibility of the hidden join.
+Each input slice has an optional filter. The filter gives a view of how we filter the main entity and its linked entities to get just the subset of data that we need. It focuses on describing the filters on the main entity but can filter on linked entities also. We do not include technical filters needed here to make the flattening happen, this is the responsibility of the hidden join.
 
 Often we re-use filters, and input slice names, within a reporting framework like Finrep, but this is not enforced. We might see ‘Loans and Advances’ input slice name, with the same filter, but different per-column transformations, in the generation rules for different Finrep reports. 
 ##### Example of the filter using the example data
-We show an example of how the filter is applied, we can see this in the tabs Loan\_and\_Advances\_Filtered, and Non\_Negotiable\_bonds\_Filtered of the generations\_transformation\_example.xlsx file. Note that the filter removed the OTC derivative row and the guarantee  the in Loans\_and\_Advances input slice, since it does not meet the filter (TYP\_INSTRMNT =5 or TYP\_INSTRMNT=14 is not in the filter).
+We show an example of how the filter is applied, we can see this in the tabs Loan\_and\_Advances\_Filtered, and Non\_Negotiable\_bonds\_Filtered of the [generations_transformation_example.xlsx](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generations_transformation_example.xlsx) file. Note that the filter removed the OTC derivative row and the guarantee  the in Loans\_and\_Advances input slice, since it does not meet the filter (TYP\_INSTRMNT =5 or TYP\_INSTRMNT=14 is not in the filter).
 
 ![filter1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/filter1.PNG)
 
@@ -635,7 +635,7 @@ We also have a special case where we might just set the attribute of the row in 
 
 ##### Example of per attribute transformation with example data.
 
-In the example spread sheet , in the loans\_and \_advances\_transformed  tab we see at the top the filtered loans and advances again (just a repeat from the loans\_and\_advances\_filtered\_tab), and at the bottom (which is post-transformation)  we see that we have one row for each row in that filtered dataset, and one column for each attribute in the output layer entity. 
+In the [generations_transformation_example.xlsx](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generations_transformation_example.xlsx) spreadsheet , in the loans\_and \_advances\_transformed  tab we see at the top the filtered loans and advances again (just a repeat from the loans\_and\_advances\_filtered\_tab), and at the bottom (which is post-transformation)  we see that we have one row for each row in that filtered dataset, and one column for each attribute in the output layer entity. 
 
 We have used Excel formula for each cell to just retrieve the item mentioned in the per-attribute transformation. 
 
