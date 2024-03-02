@@ -242,7 +242,7 @@ To create a platform, which executes an executable version of regulatory logic, 
 
 This model of computation can be understood by anyone who understands Excel. RegDNA is designed to facilitate this model of computation to ensure quality, lineage enabled, performant platforms.
 
-<a name="_toc160202534"></a>Data Models 
+# <a name="_toc160202534"></a>Data Models 
 ## <a name="_toc160202535"></a>The key roles of models in modern software
 A common way of designing modern software applications is to use a view, model and store pattern.
 
