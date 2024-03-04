@@ -90,10 +90,10 @@ You may see  warning because the features are not in a signed with a certificate
 When prompted you can then choose "Restart Now" which will restart the application.
 
 
-## Make sure there is not too littel memory allocated
+## Make sure there is not too little memory allocated
 
 
-In the chosen install directory , under the subdirectory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory for the eclipse IDE. If you see the following line :
+In the chosen install directory , under the sub-directory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory for the eclipse IDE. If you see the following line :
 
 -Xmx512m
  
