@@ -90,27 +90,14 @@ You may see  warning because the features are not in a signed with a certificate
 When prompted you can then choose "Restart Now" which will restart the application.
 
 
-## Install the Sirius Specifier Environment
+## Make sure there is not too littel memory allocated
 
-To make use of special visual features and navigations we should install another set of features that come with Eclipse called the Sirius Specifier Environment.
 
-Again, on the right of the Eclipse menu bar Choose help -> install software. Then we choose the location as eclipse site for the current release of Eclipse, it will already exist in the list, for example as of June 2023 this is  https://download.eclipse.org/releases/2023-06 .
-
-This will give a list of features. Search for Sirius, then find the specifier environment and select it. like this:
-
-![sirius](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/sirius.PNG)
-
-Then install it by clicking thought the screens with default choices and accepting the license.
-
-Restart the application when requested.
-
-Do the same process to install the "Eclipse plug-in Development Environment"  you can find this by typing  "Eclipse plug-in"
-
-In the chosen install directory , under the subdirectory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory fro the eclipse IDE, so you should change the line:
+In the chosen install directory , under the subdirectory  eclipse, you should see the executable and also a file called eclipse.ini. eclipse.ini is a configuration file which by default provides very little memory for the eclipse IDE. If you see the following line :
 
 -Xmx512m
  
-to 
+ you should change it to 
 
 -Xmx4096m
 
