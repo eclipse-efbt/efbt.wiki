@@ -597,13 +597,12 @@ We use the mainEntity keyword to state the ‘main entity’
 
 The ‘main entity’ in generation rules is an entity where 1 row produced in the output layer entity will have 1 related row in the ‘main entity’ and not more than one row. For example  for an input slice that relates to loans and advances, this would be the instrument entity in BIRD which contains things like the id of a loan, it would not be the party entity , we don’t have one loan per party. Note that this does not mean we have one row in the output layer entity for every row in the main entity….for example the instrument table in BIRD must be filtered to get just the items relevant to the loans and advances items (excluding other things like OTC derivatives which also exist in the instrument entity)
 
-These linked tables are not actually explicitly defined but looking at the LHS part
-
-of the transformation, we see which linked entities are used.
 #### *Input Slice*
 Under the ‘main entity’, we list all input slices with that main entity, for that report. The input slice has a name given after the inputSlice keyword. The input slice contains a list of per-column transformations which we describe in a section below.
 #### *Linked entities*
 Not all the information that we require for the per-attribute transformations of an input slice is available in the related main entity. There will be a few entities from which we need to get extra information, like BIRD\_PRTY for a loan counteparty’s institutional sector, or ‘BIRD\_ABSTRCT\_INSTRMNT\_RL’ for the carrying amount of the loan…note that there might be technical tables that help with finding the related rows in those tables like ‘BIRD\_INSTRMNT\_ENTTY\_RL\_ASSGNMNT’, and we do not include these in linked entities, but they will eventually be used  in the technical execution of the ‘hidden join’. Note that there might be 2 parties for a loan (maybe due to a joint loan) but we might only be interested one (e.g. the main debtor), in this case it is the responsibility the hidden join to choose the correct one so that it produces a flat structure.
+
+These linked tables are not actually explicitly defined but looking at the LHS part of the transformation, we see which linked entities are used.
 #### *The hidden join*
 This is not described and is left as a technical aspect of the generated platform to deal with. This is to make sure that the input slices can be understood by business users without being overwhelmed by the details of how the technical join happens. The technical join will be defined in the language of the platform….it is best defined by technical users.
 
