@@ -591,7 +591,7 @@ Before we describe fully the generation transformations we show an example of ge
 ![generation_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generation_example.PNG)
 
 #### *Output layer*
-The generation rules are stored as one file per output layer, which is one per report for template-based regulations like Finrep. The output layer for the generation transformation is highlighted with the ‘outputLayerEntity’ keyword.
+The generation rules are stored as one file per output layer entity, which is one per report for template-based regulations like Finrep. The output layer for the generation transformation is highlighted with the ‘outputLayerEntity’ keyword.
 #### *Main entity*
 We use the mainEntity keyword to state the ‘main entity’
 
