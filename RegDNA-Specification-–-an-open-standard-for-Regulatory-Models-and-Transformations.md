@@ -493,7 +493,7 @@ Here is an example of lineage in derived entities. We see that operations can be
 
 ![excel_formula_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
 
-You can see that one netted sensitivity in row 17 is taking values from 2 rows (7 and 8) we can say that rows 7 and 8 are source rows for row 17 …in fact all derived items in row17  are taking as input items from the rows 7 and 8, or from row 17…all operations in one row, take inputs from the same ‘source rows’
+You can see that one netted sensitivity in row 17 is taking values from 2 rows (7 and 8) we can say that rows 7 and 8 are source rows for row 17 …in fact all derived items in row17  are taking items from the rows 7 and 8 as input items, or from row 17…all operations in one row, take inputs from the same ‘source rows’
 
 `
 `Note that we can have entites built from entities built from entities, representing the multiple dependent steps that are common in common in COREP processing.
