@@ -725,7 +725,7 @@ After we have executed our transformations
 
 ![full_row_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_row_lineage.PNG)
 
-Here the yellow lines like the rows of a dataset according to the example data provided.
+Here the yellow lines link the rows of a dataset according to the example data provided.
 
 Note that there is actually some  slight errors in this image, particularly it is
 
