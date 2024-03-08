@@ -721,9 +721,17 @@ This is the subtle example of which attributes are required to select the correc
 
 ## <a name="_toc160202582"></a>data lineage -post-execution of transformations
 ### <a name="_toc160202583"></a>row lineage
-After we have executed out transformations
+After we have executed our transformations
 
 ![full_row_lineage](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/full_row_lineage.PNG)
+
+Here the yellow lines like the rows of a dataset according to the example data provided.
+
+Note that there is actually some  slight errors in this image, particularly it is
+
+1.) Made form old data that does not yet have a household counterparty
+
+2.) It should only show 1 row per party in the BIRD_PRTY table...in the image it is showing multiple records with the same party S_125W
 
 ### <a name="_toc160202584"></a>cell lineage
 From the row lineage described above and the attribute lineage of derivation transformation rules we can create a cell lineage, as show here
