@@ -729,7 +729,7 @@ Here the yellow lines link the rows of a dataset according to the example data p
 
 Note that there is actually some  slight errors in this image, particularly it is
 
-1.) Made form old data that does not yet have a household counterparty
+1.) Made from old data that does not yet have a household counterparty
 
 2.) It should only show 1 row per party in the BIRD_PRTY table...in the image it is showing multiple records with the same party S_125W
 
