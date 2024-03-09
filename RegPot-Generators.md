@@ -23,7 +23,7 @@ In XText we can learn a lot about the language, and particularly how to use it t
 
 RegDNA has 3 related parts, one for describing data models, one for describing transformations, and one for describing reports. The Ecore classes used for the part of RegDNA that describes data models  are basically the same Ecore classes used for the meta-model of the mature Ecore standard itself, with anything we don’t need removed. It is a bit mind blowing that the Ecore meta-model is defined using Ecore, but this becomes quite demystified in practice when we start using it. There is lots of re-usable documentation on Ecore, its metamodel and how to use it with the Eclipse Modelling Framework (or the Python PYEcore framework). [Here](https://github.com/eclipse/efbt/blob/develop/regdna/model/core_model/ecore_lite.ecore)is the Ecore model behind the part of RegDNA that is responsible for describing data models and we call it Ecore Lite. Where as Ecore meta-model has classes like ECLass and EAttrbuite, Ecore Lite has ELClass and ELAttribute.
  
-The image is Ecore class diagram is stored [here ]( https://github.com/eclipse/efbt/blob/develop/regdna/model/core_model/images/ecore_lite%20class%20diagram.png ) and show below.
+The image of the  Ecore class diagram describing Ecore_lite is stored [here ]( https://github.com/eclipse/efbt/blob/develop/regdna/model/core_model/images/ecore_lite%20class%20diagram.png ) and show below.
 
 ![Ecore Lite]( https://github.com/eclipse/efbt/blob/develop/regdna/model/core_model/images/ecore_lite%20class%20diagram.png )
 
