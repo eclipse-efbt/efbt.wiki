@@ -52,11 +52,17 @@ Reports model, note the reference to the Module class in the bottom left
 
 These models are stored  separately for display purposes and to ease understanding, and then they are merged into 1 model because this is a better technical artefact, that is usable in different technologies including the Python implementation of Ecore (PYEcore), as noted before it is stored [here](https://github.com/eclipse/efbt/blob/develop/regdna/eclipse_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore)  and this is what is referenced by the .xtext  file.
 
-The   Generator  code follows the same approach as all generators that work with the XText framework. Generators  optionally makes uses of a Java templating technology called Xtend, which allows us to traverse a tree of Java objects (representing the Abstract Syntax Tree of RegDNA text) and output a text format. In the Desktop RegPot Example Generator ( available at https://github.com/eclipse/efbt/blob/master/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/generator/RegdnaGenerator.xtend) we generate text  content in the Xcore standard, for another RegPot we might output something else (like Python Django models, or Apache Spark data frames)
+The   Generator  code follows the same approach as all generators that work with the XText framework. Generators  optionally makes uses of a Java templating technology called Xtend, which allows us to traverse a tree of Java objects (representing the Abstract Syntax Tree of a language text, such as RegDNA text) and output a text format. In the Desktop RegPot Example Generator ( available [here](https://github.com/eclipse/efbt/blob/master/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/generator/RegdnaGenerator.xtend)) we generate text  content in the Xcore standard, for another RegPot we might output something else (like Python Django models, or Apache Spark data frames)
 Here is the generator code for translating the RegDNA datamodel to  Xcore.
+
+![xtend_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/xtend_example.PNG)
  
 Note that the code knows about the models, and so it knows that a package has classes, and classes have attributes and references, and that those have types. In fact, it allows code-complete when creating these templates because of its knowledge of the model.
 Note that this code is only about 40 lines. In this example we are creating XCore code from RegDNA ( which is largely  the same as Xcore), but the creation other representations would probably not be much longer since we would be doing the same kind of traversal of the RegDNA Abstract Syntax Tree.
+
+The generator reads in RegDNA text, typically in a directory called src, uses the Xtext grammar definition and its links to Ecore models to convert into a treee of Java objects, then traverses this tree using an XTend template to generate an alternative format (in our example case text bases Xcore files) and then stores the result , usually in a folder called src-gen.
+
+
 
 
 
