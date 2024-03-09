@@ -44,17 +44,22 @@ Note that currently in the generated content we might find we need to do some sm
 
 When we translate generation transformations to XCore, we are basically trying to go from a slightly simplified description of calculation into a more detailed one that is based on the computational model described in the RegDNA specification [here](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#model-of-computation)
 
-For each [Input Slice ](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#input-slices)we are creating an Xcore class. That class refers to some existing Xcore classes that were created in the previous step (Datamodels -> XCore). Specifically the class refers to the Xcore class for the Main Entity (include Link)  , and also to the Xcore class for each Linked Entity (include Link)  
-For each per-attribute transformation described in a slice we are creating an operation. The content of this operation to be generated is normally very clear since per-attribute transformations are restricted to very simple things (selecting an existing attribute, derived attribute, or a literal from and enum) . 
-Once we have created each slice, we create another XCore class which just unions them together. To facilitated theis the Xcore classes for each slice hava a common supertype.
-Reports -> XCore
+For each [Input Slice ](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#input-slices)we are creating an Xcore class. That class refers to some existing Xcore classes that were created in the previous step (Datamodels -> XCore). Specifically the class refers to the Xcore class for the [Main Entity](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#main-entity)   , and also to the Xcore class for each [Linked Entity](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#linked-entities)   
+For each per-attribute transformation described in a slice we are creating an operation. The content of this operation to be generated is normally very clear since  [per-attribute-transformations](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#per-attribute-transformations) are restricted to very simple things (selecting an existing attribute, derived attribute, or a literal from and enum) . 
+
+Once we have created an Xcore class for each slice, we create another XCore class which just unions them together. To facilitated this the Xcore classes for each slice have a common supertype.
+
+### Reports -> XCore
 
 Similar to the above we generate Xcore artefacts from reports and their filters
-Desktop Platfrom components
-The Orchestrator
-The Orchestrator is a component of the Desktop Platfrom. It is responsible for running the transformations that are described in XCore. The code for the Orchestrator is stored here:
-https://github.com/eclipse/efbt/blob/develop/regpot_desktop/components/plugins/org.eclipse.efbt.regpot_desktop.orchestrator/src/org/eclipse/efbt/regpot_desktop/orchestrator/Orchestration.java
 
-The Orchestrator makes use of the CSVConverter component, to make sure the results, and a version of its inputs is stored in CSV also. The code for the CSVConverter is stored here:
-https://github.com/eclipse/efbt/tree/develop/regpot_desktop/components/plugins/org.eclipse.efbt.regpot_desktop.csvconverter/src/org/eclipse/efbt/regpot_desktop/csvconverter
+## Desktop Platfrom components
+
+### The Orchestrator
+
+The Orchestrator is a component of the Desktop Platfrom. It is responsible for running the transformations that are described in XCore. The code for the Orchestrator is stored [here](https://github.com/eclipse/efbt/blob/develop/regpot_desktop/components/plugins/org.eclipse.efbt.regpot_desktop.orchestrator/src/org/eclipse/efbt/regpot_desktop/orchestrator/Orchestration.java):
+
+
+The Orchestrator makes use of the CSVConverter component, to make sure the results, and a version of its inputs is stored in CSV also. The code for the CSVConverter is stored [here](https://github.com/eclipse/efbt/tree/develop/regpot_desktop/components/plugins/org.eclipse.efbt.regpot_desktop.csvconverter/src/org/eclipse/efbt/regpot_desktop/csvconverter):
+
 
