@@ -34,7 +34,7 @@ The grammar of the RegDNA language for describing datamodels is 99 percent the s
 
 Here is the generator code for translating the RegDNA datamodel to  Xcore.
 
-https://raw.githubusercontent.com/eclipse/efbt/develop/org.eclipse.efbt.wiki_images/spec_images/xtend_example.PNG
+![xtedn_example](https://raw.githubusercontent.com/eclipse/efbt/develop/org.eclipse.efbt.wiki_images/spec_images/xtend_example.PNG)
  
 How this code works is described in the general Regpot Generator [documentation](https://github.com/eclipse/efbt/wiki/RegPot-Generators) 
 
