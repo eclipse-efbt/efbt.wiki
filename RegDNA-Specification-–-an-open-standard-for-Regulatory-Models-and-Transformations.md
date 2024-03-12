@@ -568,6 +568,7 @@ To deal with this separate treatment for separate types of financial product we 
 We note that that a common approach in regulatory reporting solutions is to translate from a normalized data models (like the BIRD input layer) with many entities and relationships, into a single ‘flat’ normalized structure with many attributes. These flat structures are sometimes called ‘record types’ or ‘foundational data sets’.
 
 These foundational data sets can be filtered by attributes such as ‘currency’ or ‘held\_for\_sale’ to get the set of rows relevant to report cell, or report row or report column. Then numeric values such as ‘carrying amount’ or ‘notional amount’ can be summed across these rows to get aggregated amounts to populate the cells in the reporting templates of template-based regulations.
+
 #### *Foundational data sets per regulation*
 We note that when such foundation sets are truly flat it is common to have one per regulation or part of regulation, this is because different levels of information are needed for different regulations.
 
@@ -777,3 +778,27 @@ output layers with lots of columns can give problems, partly as they require ful
 # <a name="_toc160202592"></a>Technical definition of RegDNA
 How is the RegDNA  standard defined? The Regdna.xtext file (https://github.com/eclipse/efbt/blob/develop/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/Regdna.xtext ) defines a grammar which refers to the data model via the regDNA.ecore file ( [https://github.com/eclipse/efbt/blob/develop/regdna/eclipse\_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore](https://github.com/eclipse/efbt/blob/develop/regdna/eclipse_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore) ) …amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RegDNA including its smart navigable text editors, code generators, and data aware forms.
 
+# Annex: Auto-generation of slices - discussion
+In our generation transformation rules, we have multiple slices, with per-attribute transformations.
+
+The choice of slices per report, and the per-attribute transformation for that slice provide a compartmentalized unit that is good for business user review, and for visualization to help understand transformations, and provides lineage of analysis all the way to the report template structure. 
+
+We can consider if there might be a way to fully automatically generate the description of those slices, and their per-attribute transformations. In fact they are currently created with a partially automated process in the Eclipse Free BIRD Tools project, allowing for a step of manual review and full completion by business experts. 
+
+We note the restriction that LHS and RHS of a per-attribute transformation should be attributes with the same type (LHS from the input layer and RHS from the output layer), and that the relevant attributes often have  the same name. This can help us ‘find’ the input layer attributes corresponding to output layer entity attributes if we know which slice to look in. 
+
+To do this we could leverage further the fact that we know the relationship between input layer entities (like BIRD_INSTRMRNT and BIRD_PRTY in the example of BIRD) to find ‘linked entities’ and perhaps even generate the ‘hidden join’ in some specific technology. However, we need to take into account the fact that different reporting requirements need different levels of information, as noted in the example of a derivative in section [link](link), and also that it may be detrimental to do full joins of everything for banks with limited reporting. 
+
+We also find that the use of SelectMember in per-attribute transformation is quite  a distinct thing that needs some thought in its choice and so it is difficult to automatically generate, we consider the case of the  
+
+selectMember sdd_domains.RPYMNT_RGHTS_domain.Other_than_on_demand_or_short_notice as output_tables.F_05_01_REF_OutputItem.RPYMNT_RGHTS  
+
+in the in Non_nogotiable_bonds slice example in section [link](link)
+
+That selectMember transformation exists because RPYMNT_RIGHTS exists in the output layer entity F05.01 but not in the input layer information for Non_nogotiable_bonds and we need it to be set to Other_than_on_demand_or_short_notice as this is what is appropriate for loans (and non-negotiable bonds should be treated as loans in Finrep) 
+
+Note that any SelectMember per-attribute transformation could be replaced by a SelectDerivedAttribute if we add appropriate derived attributes.  R for example if we could create a new derived attribute PYMNT_RIGHTS which defaults to the value RPYMNT_RGHTS_domain.Other_than_on_demand_or_short_notice for non-negotiable bonds. That requires the same level of specific thought , but might make automation simpler.  
+
+We currently choose not to do this as it as having a RPYMNT_RIGHTS attribute on a Non_nogotiable_bond is useful for Finrep only. In Finrep non-negotiable bonds must be treated as loans, this is in an example of ‘messy regulation’ ,  and so it feels cleaner to include this in a Finrep specific generation transformation rule, and not in general derivation transformation  which are not specific to any regualtion.
+
+Note that in considering an output layer entity as the attributes that are required for a specific report (as a result of analysis of the report, for example the ‘mapping process’ in the specific example of BIRD) acts as a good starting point of analysis for any such auto-generation, so that we have a consistent chain of analysis. 
