@@ -506,7 +506,8 @@ Generation transformations collect data from the input layer and enriched input 
 
 Generation transformations do not calculate new results as this is the responsibility of the derivation transformations, it is just collecting existing results. We make the assumption that all the attribute names used in the output layer, are also used in the input layer and enriched input layer.
 
-There is a 2  stage approach for generations transformations in RegDNA, first split/join the input layer data into ‘input slices’, then transform per attribute. 
+There is a 2  stage approach for generations transformations in RegDNA, first split/join the input layer data into ‘input slices’, then transform per attribute. Note that we provide high level information (but not complete technical information) about the split/join stage so that we have a level of lineage to the input layer. Without this it would not be possible to know that the input layer is fit for purpose to enable the splits/joins. This is particularly true since we need to know that input attributes exist in the appropriate entities (not just any entity) and that groups of related attributes are accessible together.
+
 ### <a name="_toc160202561"></a>Example data
 We have attached here csv files following the BIRD 6.3 format providing an example of a  loan to a central bank , a loan to a household party with a guarantee, an  OTC derivative, and a non-negotiable bond. For enumerated values we have provided long names along with the codes . This data is attached as  a zip file at [input_data.zip](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/input_data.zip)
 
@@ -567,7 +568,7 @@ The different financial products (like loans and advances, derivatives, securiti
 To deal with this separate treatment for separate types of financial product we split the input layer into a set of parts relevant to Finrep processing, we call these parts ‘input slices’. Since the description of Finrep regulation is often differentiated on different ‘main categories’, this is the way we choose to split the input layer for Finrep reports..note that for market risk in COREP we would split a different way (probably by asset class) and for COREP credit risk yet another way (perhaps by exposure classes which have different treatments in the COREP credit risk regulation).
 
 ### <a name="_toc160202564"></a>Foundational data sets
-We note that that a common approach in regulatory reporting solutions is to translate from a normalized data models (like the BIRD input layer) with many entities and relationships, into a single ‘flat’ normalized structure with many attributes. These flat structures are sometimes called ‘record types’ or ‘foundational data sets’.
+We note that that a common approach in regulatory reporting solutions is to translate from a normalized data models (like the BIRD input layer) with many entities and relationships, into a single ‘flat’ normalized structure with many attributes. These flat structures are sometimes called 'flattened tables', ‘record types’ or ‘foundational data sets’.
 
 These foundational data sets can be filtered by attributes such as ‘currency’ or ‘held\_for\_sale’ to get the set of rows relevant to report cell, or report row or report column. Then numeric values such as ‘carrying amount’ or ‘notional amount’ can be summed across these rows to get aggregated amounts to populate the cells in the reporting templates of template-based regulations.
 
