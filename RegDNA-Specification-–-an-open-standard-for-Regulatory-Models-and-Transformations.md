@@ -779,7 +779,7 @@ output layers with lots of columns can give problems, partly as they require ful
 #### ` `*‘forward thinking’* 
 😊 Well that is a joke, but thinking about regulatory systems from the input layer, and how we can transform in full steps forwards towards output layers can result in processing that makes attributes in intermediate tables mandatory, even when they are only needed for some reports or some report cells. Thinking instead of how we work back from output layers for a report, towards the input layer makes us focus on introducing the smallest number of dependencies.
 
-## Video visualising all the lineae types
+## Video visualizing all the lineae types
 
 This [video](https://youtu.be/fN219efkOF4) shows and discusses all the types of lineage in a visual animation
 
