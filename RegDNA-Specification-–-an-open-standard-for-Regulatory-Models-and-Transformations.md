@@ -778,8 +778,16 @@ Some design decisions make divisible lineage very difficult, and we avoid these 
 output layers with lots of columns can give problems, partly as they require fully complete joins for reports to get fields like ratings, even for reports that don’t need those fields.
 #### ` `*‘forward thinking’* 
 😊 Well that is a joke, but thinking about regulatory systems from the input layer, and how we can transform in full steps forwards towards output layers can result in processing that makes attributes in intermediate tables mandatory, even when they are only needed for some reports or some report cells. Thinking instead of how we work back from output layers for a report, towards the input layer makes us focus on introducing the smallest number of dependencies.
+
+## Video visualising all the lineae types
+
+This [video](https://youtu.be/fN219efkOF4) shows and discusses all the types of lineage in a visual animation
+
+
 # <a name="_toc160202592"></a>Technical definition of RegDNA
 How is the RegDNA  standard defined? The Regdna.xtext file (https://github.com/eclipse/efbt/blob/develop/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/Regdna.xtext ) defines a grammar which refers to the data model via the regDNA.ecore file ( [https://github.com/eclipse/efbt/blob/develop/regdna/eclipse\_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore](https://github.com/eclipse/efbt/blob/develop/regdna/eclipse_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore) ) …amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RegDNA including its smart navigable text editors, code generators, and data aware forms.
+
+
 
 # <a name="_toc160202593"></a> Annex: Auto-generation of slices - discussion
 
