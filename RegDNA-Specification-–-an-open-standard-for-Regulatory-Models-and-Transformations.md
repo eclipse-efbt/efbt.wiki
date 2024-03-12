@@ -147,6 +147,8 @@ The spec refers to example input data, which is available at [input_data.zip](ht
 
 [6.5.6 Technical definition of RegDNA](#_toc160202592)
 
+[7.0 Annex: Automatice Generation Of Slices - a discussion](#_toc160202593)
+
 
 # <a name="_toc160202521"></a>Introduction
 ## <a name="_toc160202522"></a>Overview
@@ -778,7 +780,7 @@ output layers with lots of columns can give problems, partly as they require ful
 # <a name="_toc160202592"></a>Technical definition of RegDNA
 How is the RegDNA  standard defined? The Regdna.xtext file (https://github.com/eclipse/efbt/blob/develop/regdna/dsl/org.eclipse.efbt.regdna.dsl.parent/org.eclipse.efbt.regdna.dsl/src/org/eclipse/efbt/regdna/dsl/Regdna.xtext ) defines a grammar which refers to the data model via the regDNA.ecore file ( [https://github.com/eclipse/efbt/blob/develop/regdna/eclipse\_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore](https://github.com/eclipse/efbt/blob/develop/regdna/eclipse_model/plugins/org.eclipse.efbt.regdna.model/model/regdna.ecore) ) …amazingly just these 2 quite short files together are enough to autogenerate most  of the Eclipse Free BIRD Tools reference implementation of RegDNA including its smart navigable text editors, code generators, and data aware forms.
 
-# Annex: Auto-generation of slices - discussion
+# <a name="_toc160202593"></a> Annex: Auto-generation of slices - discussion
 
 In our generation transformation rules, we have multiple slices, each with per-attribute transformations.
 
