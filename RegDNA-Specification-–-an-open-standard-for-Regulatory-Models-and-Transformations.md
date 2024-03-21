@@ -198,11 +198,11 @@ Automatic generation of software artefacts from core definitions is the most com
 
 From text in RegDNA we can automatically generate the ‘implementation’ artefacts needed for a technical platform. Following the DNA theme we like to call one description of regulatory logic and datamodels, such as the data models and transformations of the BIRD project, a ‘RegSeed’.
 
-Also following the theme we like to call the code/tools to generate a platform a ‘RegPot’...when we combine the RegSeed and the Regpot we can auto generate a RegPlatfrom with the implementation artefacts required. The seed contains all the business information, the pot knows about the technical implementation. 
+Also following the theme we like to call the code/tools to generate a platform a ‘RegPot’...when we combine the RegSeed and the Regpot we can auto generate a RegPlatform with the implementation artefacts required. The seed contains all the business information, the pot knows about the technical implementation. 
 
 Eclipse Free BIRD Tools currently automatically generates one platform that is desktop based, and stores regulatory data as local files. This platform uses the Java Eclipse Modelling Framework and its Ecore standard to make an implementation based on mature frameworks and components, understood by many developers.
 
-The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platfrom with the necessary services is visualized below:
+The Eclipse modelling framework itself is a framework that takes models and logic defined in the Ecore standards and automatically generates usable components . This is the usual scenario for creating platforms...first generate from RegDNA to another mature standard that itself uses auto-generation to create usable implementations, then use that framework to generate the platform that is well supported by a large number of developers. RegDNA is designed to be similar to common standards that create their software artefacts using auto-generation. This approach of combining a Regseed containing regulatory datamodels and logic, with a RegPot containing information on how to create a specific technical platform with the necessary services is visualized below:
 
 ![regpot](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/regpot.png)
 
@@ -779,7 +779,7 @@ output layers with lots of columns can give problems, partly as they require ful
 #### ` `*‘forward thinking’* 
 😊 Well that is a joke, but thinking about regulatory systems from the input layer, and how we can transform in full steps forwards towards output layers can result in processing that makes attributes in intermediate tables mandatory, even when they are only needed for some reports or some report cells. Thinking instead of how we work back from output layers for a report, towards the input layer makes us focus on introducing the smallest number of dependencies.
 
-## Video visualizing all the lineae types
+## Video visualizing all the lineage types
 
 This [video](https://youtu.be/fN219efkOF4) shows and discusses all the types of lineage in a visual animation
 
