@@ -1,6 +1,4 @@
-This document is also available for download as a word document at: [RegDNA spec](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/RegDNASpecificationMarch1.docx)
-
-The spec refers to example input data, which is available at [input_data.zip](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/input_data.zip) and a step by step worked example of executed transformations described in excel workbook [generations_transformation_example.xlsx](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generations_transformation_example.xlsx)
+This spec refers to example input data, which is available at [input_data.zip](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/input_data.zip) and a step by step worked example of executed transformations described in excel workbook [generations_transformation_example.xlsx](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generations_transformation_example.xlsx)
 
 # Contents
 [1 Introduction](#_toc160202521)
