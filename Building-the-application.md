@@ -1,4 +1,4 @@
-Requirements: Maven 3.9.0 or greate and Java 17.
+Requirements: Maven 3.9.6 or greater and Java 17.
 
 To build the application you should:
 
