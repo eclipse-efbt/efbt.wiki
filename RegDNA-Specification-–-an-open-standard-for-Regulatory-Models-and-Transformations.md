@@ -467,7 +467,7 @@ In the generated platform we will have an operation that takes those populated s
 
 That operation will create this data set with just the refers associations set. 
 
-This is quite subtle, note that all the derived attribute operations work once the refers associations are set. Whereas some regulatory solutions might calulate all the item of the 'intermediate' dataset at this point, introducing dependencies to attributes that might not be needed for some report cells or later processing, we do not add these data dependencies, instead we add the operations to caclulate these. The calulations may or may not be called in future, depending what minimal output is required, for exampe calculating one report cell might not need to call all these caclualtions.
+This is quite subtle, note that all the derived attribute operations work once the refers associations are set. Whereas some regulatory solutions might calculate all the items of the 'intermediate' dataset at this point, introducing dependencies to attributes that might not be needed for some report cells or later processing, we do not add these data dependencies, instead we add the operations to caclulate these data items. The calulations may or may not be called in future, depending upon what minimal output is required, for exampe calculating one report cell might not need to call all these calculations.
 
 So creating a derived entity is a 2 step process, first create the table with the referred associations set. And then apply the derived attribute operations.
 
