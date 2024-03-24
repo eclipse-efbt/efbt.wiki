@@ -467,7 +467,7 @@ In the generated platform we will have an operation that takes those populated s
 
 That operation will create this data set with just the refers associations set. 
 
-This is quite subtle, note that all the derived attribute operations work once the refers associations are set. Whereas some regulatory solutions might calculate all the items of the 'intermediate' dataset at this point, introducing dependencies to attributes that might not be needed for some report cells or later processing, we do not add these data dependencies, instead we add the operations to caclulate these data items. The calulations may or may not be called in future, depending upon what minimal output is required, for exampe calculating one report cell might not need to call all these calculations.
+This is quite subtle, note that all the derived attribute operations work once the refers associations are set. Whereas some regulatory solutions might calculate all the items of the 'intermediate' dataset at this point, introducing dependencies to attributes that might not be needed for some report cells or later processing, we do not add these data dependencies, instead we add the operations to calculate these data items. The calculations may or may not be called in future, depending upon what minimal output is required, for exampe calculating one report cell might not need to call all these calculations.
 
 Note that the referred associations may have a cardinality greater than 1, so for example **refers** Delta\_sensitivity [ 0 .. -1 ] in the Netted\_delta\_sensitivities\_per\_risk\_factor\_and\_tenor\_derived entity, may refer to more than one row in the source sensitivities table….these n links will be set in the platform function…
 
