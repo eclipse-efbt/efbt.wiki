@@ -1,4 +1,4 @@
-Requirements: Maven and Java 17.
+Requirements: Maven 3.9.0 or greate and Java 17.
 
 To build the application you should:
 
@@ -12,7 +12,7 @@ In rare occasions you may need to update the maven repository if the maven build
 
 The following zip file will be produced under the root directory to where the GitHub repository was cloned.:
 
-regpot_desktop\installation\releng\org.eclipse.efbt.repository\target\org.eclipse.efbt.repository-1.2.0-SNAPSHOT.zip
+regpot_desktop\installation\releng\org.eclipse.efbt.repository\target\org.eclipse.efbt.repository-1.3.0-SNAPSHOT.zip
 
 This zip file is an eclipse repository and can be used to install Eclipse Free BIRD Tools into an Eclipse IDE.
 We show how to do this in "Installing the Application" in this Wiki.
