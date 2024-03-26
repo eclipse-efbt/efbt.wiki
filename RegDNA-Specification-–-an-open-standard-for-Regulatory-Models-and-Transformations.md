@@ -693,6 +693,7 @@ Some cells in a regulatory reports have validation rules to check that they are 
 which has a validation rule defined by the EBA as :
 
 {r0080} = {r0010} + {r0020} + {r0030} + {r0040} + {r0050} + {r0060} + {r0070} 
+
  
 secondly F01.01 row 380:
 
