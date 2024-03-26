@@ -707,7 +707,7 @@ Which has a validation rule defined by the EBA as :
 Note that one row in the sum is row 250, which is 'Fair value changes of the hedged items in portfolio hedge of interest rate risk'
 
 
-An important question is how we compute these cells. For the case of sums we could consider that these are sums of detailed granular items (so in the example of F05.01 we aggregate data from all the credit card debt, trade recievables, finace leases etc) and can have a useful lineage to all of the granular date for those.  
+An important question is how we compute these cells. For the case of sums we could consider that these are sums of detailed granular items (so in the example of F05.01 we aggregate data from all the credit card debt, trade recievables, finance leases etc) and can have a useful lineage to all of the granular date for those.  
 
  If we consider F01.01 it is a bit more complex (and closer to the general case). It is very common that banks use automated software to compute the numbers in the report cells, but then they need to do manual adjustments. This might be because the granular data is not available and only the aggregate totals are available for a cell, or its only available from another system or another department. For example the detailed info on 'Fair value changes of the hedged items in portfolio hedge of interest rate risk' might only be available in the accounting department, and at aggregate level.  
 
