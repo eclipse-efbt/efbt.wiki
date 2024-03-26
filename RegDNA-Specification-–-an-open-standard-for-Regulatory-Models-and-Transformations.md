@@ -681,6 +681,45 @@ We can show this as an example of spreadsheet filter. It in tab F05\_01\_filtere
 
 ### <a name="_toc160202572"></a>Consistent model of computation
 Note that we can still consider this ‘output layer entity -> report cell’ process as an example of many individual  dataset to dataset transformations (one for each cell), with lineage to the source rows (that met the filters for that cell), however  in this case our target dataset has one column and one row (i.e. it is one cell)
+
+### <a name="_toc_calculated_Cells"></a>Reporting cells as ‘calculated cells’
+
+A common way to calculate the value of reporting cells for regulatory reporting templates in many regulatory solutions, and in RegDNA, is to aggregate detailed data from a flat table of items based on certain filters. This allows a clear lineage from the detailed granular data to the results in report cells. In RegDNA this flat table is called the output layer entity. 
+ 
+Some cells in a rgulatory report have validation rules to check that they are totals of other report  cells. We will call these calculated cells. We give 2 examples of calculated cells from Finrep where we have validation rules to check that they are sums of other cells. First  F05.01, and the cell isn Row 80 
+
+[finrep_f0501_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0501_calculated_cell.png) 
+
+Which has a validation rule defined by the EBA as :
+
+{r0080} = {r0010} + {r0020} + {r0030} + {r0040} + {r0050} + {r0060} + {r0070} 
+ 
+secondly F01.01 row 380:
+
+[finrep_f0101_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0101_calculated_cell.png)
+
+Which has a validation rule defined by the EBA as :
+
+{r0380} = {r0010} + {r0050} + {r0091} + {r0096} + {r0100} + {r0141} + {r0171} + {r0175} + {r0181} + {r0231} + {r0234} + {r0240} + {r0250} + {r0260} + {r0270} + {r0300} + {r0330} + {r0360} + {r0370} + {r0375}
+
+Note tht one row in the sum is row 250, which is 'Fair value changes of the hedged items in portfolio hedge of interest rate risk'
+
+
+An important question is how we compute these cells. For the case of sums we could consider that these are sums of detailed granular items (so in the example of F05.01 we aggregate data from all the credit card debt, trade recievables, finace leases etc) and can have a useful lineage to all of the granular date for those.  
+
+ If we consider F01.01 it is a bit more complex (and closert the general case). It is very common that banks use automated software to compute the numbers in the report cells, but then need to do manual adjustments. This might be because the granular data is not available and only the aggregate totals are available for a cell, or its only available from another system or another department. For example the detailed info on 'Fair value changes of the hedged items in portfolio hedge of interest rate risk' might only be available in the accounting department, and at aggregate level.  
+
+When these updates are done manually, then validations of totals will fail unless we manually update other related cells. We can ask banks to spend millions of dollars to make sure that they can always ‘compute from detailed granular source data’ but is never possible in any but the simplest bank. In banks that have acquired many systems over time, or need to process millions of trades to deal with a source data adjustment in time for a regulatory deadline it is usually not possible, and banks just live with that. 
+
+ The solution almost all software solutions take to this is to treat the report template cells with this kind of validation as ‘calculated cells’ which are not computed from detailed granular data, but instead computed from other report cells which were computed from detailed granular data. 
+
+Manullay Editing of a cell included in that calculation will update the calculated cells. Lineage is still available, and in almost all regulatory solutions the ‘manual adjustment’ is recorded with an audit trail and highlighted to say who did it and why.  
+
+ In RegDNA we have the option to describe how report cells are computed by specifying individual filters of granular data at the cell level, or by combining filters for rows and columns which is more concise and common in regulatory software solutions. In this second case we might find that the combination of row filters and column filters provides a set of filters on detailed data for a ‘computed cell' . Common practice in the definition of report cell logic is to override this with a specific definition of that computed cell, which is usually aligned with any regulatory provided validation rule for that report cell (which enforced total of other cells to be correct).
+
+We have not yet described a method to describe these calculated cells. standards from  the openly published DPM 2.0 methodology might be one useful choice such as DPM-XL or expression languages used in DPM 2.0
+
+
 # <a name="_toc160202573"></a>Tests
 Since banks have the responsibility for the final reports that are submitted to regulators, banks usually do tests with specific data to test specific regulatory logic.
 
