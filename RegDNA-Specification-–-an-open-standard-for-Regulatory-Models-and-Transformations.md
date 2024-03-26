@@ -688,7 +688,7 @@ A common way to calculate the value of reporting cells for regulatory reporting 
  
 Some cells in a rgulatory report have validation rules to check that they are totals of other report  cells. We will call these calculated cells. We give 2 examples of calculated cells from Finrep where we have validation rules to check that they are sums of other cells. First  F05.01, and the cell isn Row 80 
 
-[finrep_f0501_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0501_calculated_cell.png) 
+![finrep_f0501_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0501_calculated_cell.png)
 
 Which has a validation rule defined by the EBA as :
 
@@ -696,7 +696,8 @@ Which has a validation rule defined by the EBA as :
  
 secondly F01.01 row 380:
 
-[finrep_f0101_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0101_calculated_cell.png)
+![finrep_f0101_calculated_cell](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrep_f0101_calculated_cell.png)
+
 
 Which has a validation rule defined by the EBA as :
 
