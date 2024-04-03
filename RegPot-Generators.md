@@ -1,7 +1,7 @@
 # RegPot Generators
 
 ## Overview
-In the Eclipse Free BIRD Tool project, we have the concept of a [RegSeed](https://eclipse.dev/efbt/regseed.html) , which contains the information of regulatory data models and transformations in an implementation-neutral language, and a [RegPot](https://eclipse.dev/efbt/regpot.html) which knowa about technical implementation details such as particular languages(Java/Python/.Net) Frameworks (Ecore/XCore/Python Django/Java Spring) or even specific databases (Oracle/SQLServer) or custom frameworks. When we combine a RegSeed and a RegPot we get a usable implementation, where we can store data such as bonds and loans and execute transformations and report cell allocations.
+In the Eclipse Free BIRD Tool project, we have the concept of a [RegSeed](https://eclipse.dev/efbt/regseed.html) , which contains the information of regulatory data models and transformations in an implementation-neutral language, and a [RegPot](https://eclipse.dev/efbt/regpot.html) which knows about technical implementation details such as particular languages(Java/Python/.Net) Frameworks (Ecore/XCore/Python Django/Java Spring) or even specific databases (Oracle/SQLServer) or custom frameworks. When we combine a RegSeed and a RegPot we get a usable implementation, where we can store data such as bonds and loans and execute transformations and report cell allocations.
 
 ## RegPot Generator 
 The  key part of a RegPot is its ‘generator’. A generator takes the data model and transformations written in the RegDNA standard and translates it into suitable elements for the target implementation. We call the target implementation a ‘Platform’.
