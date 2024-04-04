@@ -48,7 +48,11 @@ The Oomph description of the pre configured Eclipse IDE environment to simplify 
 When the project is built with Maven, the resulting archived update site is stored here. This archive can be installed into a fresh eclipse platform if desired, this is the artifact that is stored in the Eclipe efbt download site also.
 
 
+# Python file structure
 
+We describe here further the detailed breakdown of the python code.
+
+.. in progress
 
 
 
