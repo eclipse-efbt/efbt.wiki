@@ -1,7 +1,7 @@
 # Getting started as a contributor
 
 # Introduction
-Welcome, we aim here to give a good guide to getting started as a developer on eclipse Free BIRD Tools. 
+Welcome, we aim here to give a good guide to getting started as a developer on Eclipse Free BIRD Tools. 
 
 # Feedback
 Feedback is always welcome! please post questions or feedback on the forum for Eclipse Free BIRD Tools at https://www.eclipse.org/forums/index.php/f/518/
