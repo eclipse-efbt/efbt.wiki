@@ -49,7 +49,7 @@ Generating Java files from Ecore files
 Generating Python files form Ecore
 
 # Using Xtext
-[TODO  -ETA 05/04/2024-document the process to change the .xtext grammar definition and rebuild]
+[TODO  -ETA 05/04/2024 ] -document the process to change the .xtext grammar definition and rebuild]
 
 # Writing generators with Xtend templates
 Generators are described  [here](https://github.com/eclipse/efbt/wiki/RegPot-Generators)
