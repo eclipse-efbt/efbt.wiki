@@ -42,7 +42,7 @@ For Java developement we recommend the Eclipse IDE. Eclipse Free BIRD Tools aims
 This wiki https://github.com/eclipse/efbt/wiki/Setting-up-a-development-and-debug-environment  shows how to easily install the Eclispe IDE preconfigured with all the setup needed for development on Eclipse FreeBIRD Tools
 
 # Using ecore
-[TODO  -ETA 05/04/2024-document the process to create and edit ecore files and generate Python or Java code from them]
+[TODO  -ETA 05/04/2024 ] -document the process to create and edit ecore files and generate Python or Java code from them]
 Creating and editing ecore files in Eclipse
 Creating and editing ecore files in VSCode
 Generating Java files from Ecore files
