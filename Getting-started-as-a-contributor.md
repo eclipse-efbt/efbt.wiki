@@ -69,7 +69,9 @@ We will improve it slightly for Python and give a more detailed breakdown.
 For the Java build we use Maven as described [here]( https://github.com/eclipse/efbt/wiki/Building-the-application)
 
 [TODO document more clearly by 5th May 2024] 
+
 ‘build clean’ vs build automatically in Eclipse IDE
+
 What is Tycho?
 
 # Eclipse Plugin developement
