@@ -392,7 +392,7 @@ Note that in RegDNA (as in XCore) containment relationships are described using 
 ## <a name="_toc160202548"></a>Introduction
 Using RegDNA we can present a way of defining the rules that are needed to change data stored in a data model into a format that can be used for reporting, such as report templates or reporting datasets. We want to do this in a way that is simple for business users to understand without knowing technical details, and also in a way that can help in making transformations that can be executed on data. We call these business-friendly transformation ‘logical transformations’. We want anyone who can use basic excel to be able to understand the transformations.
 
-The transformation should allow tracing of items from the reporting format back to data model attributes from specific entities, we call this attribute lineage. The transformations should also allow making executable transformations that can trace the data items (actual numbers produced by running the transformations in the reportable information back to the original data in the data model, we call this data lineage...this 30 second [video](https://youtu.be/ZN3Cvrv6T8U) shows a visual difference between attribute lineage and data lineage.
+The transformation should allow tracing of items from the reporting format back to data model attributes from specific entities, we call this attribute lineage. The transformations should also allow making executable transformations that can trace the data items (actual numbers produced by running the transformations in the reportable information back to the original data in the data model, we call this data lineage...this 30 second [video](https://youtu.be/YVgpGv_PK4U) shows a visual difference between attribute lineage and data lineage.
 
 ## <a name="_toc160202549"></a>Derivation transformations
 Derivation transformations describe how to attributes in the  enriched input layer should be calculated from attributes in the input layer and/or other attributes in the enriched input layer.
@@ -778,7 +778,7 @@ From the row lineage described above and the attribute lineage of derivation tra
 
 ![excel_formula_example](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/excel_formula_example.PNG)
 
-video link to attribute vs data lineage https://youtu.be/YVgpGv\_PK4U
+This [video](https://youtu.be/ZN3Cvrv6T8U) shows attribute vs data lineage for this FRTB example
 ## <a name="_toc160202585"></a>Transitive lineage
 Transitive lineage allows out work backwords from  report cell, or an output layer entity, and see the subset in input layer attributes (or numbers) that were required by ‘following the lines’
 ## <a name="_toc160202586"></a>Divisible executable lineage
