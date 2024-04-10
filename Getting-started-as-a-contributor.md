@@ -42,14 +42,14 @@ For Java developement we recommend the Eclipse IDE. Eclipse Free BIRD Tools aims
 This wiki https://github.com/eclipse/efbt/wiki/Setting-up-a-development-and-debug-environment  shows how to easily install the Eclispe IDE preconfigured with all the setup needed for development on Eclipse FreeBIRD Tools
 
 # Using ecore
-[TODO  -ETA 05/04/2024 ] -document the process to create and edit ecore files and generate Python or Java code from them]
+[TODO  -ETA 15/04/2024 ] -document the process to create and edit ecore files and generate Python or Java code from them]
 Creating and editing ecore files in Eclipse
 Creating and editing ecore files in VSCode
 Generating Java files from Ecore files
 Generating Python files form Ecore
 
 # Using Xtext
-[TODO  -ETA 05/04/2024 ] -document the process to change the .xtext grammar definition and rebuild]
+[TODO  -ETA 15/04/2024 ] -document the process to change the .xtext grammar definition and rebuild]
 
 # Writing generators with Xtend templates
 Generators are described  [here](https://github.com/eclipse/efbt/wiki/RegPot-Generators)
@@ -68,7 +68,7 @@ We will improve it slightly for Python and give a more detailed breakdown.
 # Build
 For the Java build we use Maven as described [here]( https://github.com/eclipse/efbt/wiki/Building-the-application)
 
-[TODO document more clearly by 5th May 2024] 
+[TODO document more clearly by 15th April 2024] 
 
 ‘build clean’ vs build automatically in Eclipse IDE
 
