@@ -90,7 +90,7 @@ The python code creates a set of useful scripts that can be run, there is no vis
 Documentation on how to run the scripts is available [here](https://github.com/eclipse/efbt/wiki/Running-the-scripts )
 
 # Using the generated Eclipse Plugin
-This [video](https://youtu.be/IDpBuz25ZN4) shows a very high level overview of using the application, it also includes an advanced visual representation which is an add-on and not part of the open source platfrom, we will document the process in more detail below soon
+This [video](https://youtu.be/IDpBuz25ZN4) shows a very high level overview of using the application, it also includes an advanced visual representation which is an add-on and not part of the open source platform, we will document the process in more detail below soon
 
 Documentation in progress
 [TODO below]
