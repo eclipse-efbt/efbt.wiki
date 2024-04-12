@@ -1,5 +1,7 @@
 # Overview
 
+Note: We are currently editing this pge to add all the appropriate links and images.
+
 We describe here the process of translating logical transformations written in RegDNA into an executable version following RegDNA’s model of computation (link to be provided). We use generators known as RegPots (link to be provided) to create the executable version for a particular platform. In this case we will show how we generate artefacts in the executable language called XCore to represent the executable version of the logical transformation rules. 
 
 We will show this with reference to full examples.
