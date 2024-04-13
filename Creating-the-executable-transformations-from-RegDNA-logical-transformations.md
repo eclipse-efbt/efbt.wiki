@@ -2,15 +2,15 @@
 
 Note: We are currently editing this pge to add all the appropriate links and images.
 
-We describe here the process of translating logical transformations written in RegDNA into an executable version following RegDNA’s model of computation (link to be provided). We use generators known as RegPots (link to be provided) to create the executable version for a particular platform. In this case we will show how we generate artefacts in the executable language called XCore to represent the executable version of the logical transformation rules. 
+We describe here the process of translating logical transformations written in [RegDNA](https://eclipse.dev/efbt/index.html) into an executable version following RegDNA’s [model of computation](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#platform-model-of-computation). We use generators known as [RegPots](https://eclipse.dev/efbt/regpot.html) to create the executable version for a particular platform. In this case we will show how we generate artefacts in the executable language called [Xcore](https://wiki.eclipse.org/Xcore) to represent the executable version of the logical transformation rules. 
 
 We will show this with reference to full examples.
 
-As prior reading you should read the RegDNA Specifictation (link to be provided)
+As prior reading we recommend that you read the [RegDNA specification](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations)
 
-The examples RegDNA files are stored in an open-source GitHub repository here(link to be provided)
+The examples RegDNA files are stored in an open-source GitHub repository [here](https://github.com/regcommunity/BIRDSeed)
 
-The examples generated XCore files are stored in an open-source GitHub repository here(link to be provided)
+The examples generated XCore files are stored in an open-source GitHub repository [here](https://github.com/BirdSoftwareSolutions/Finrepherence)
 
 The RegDNA specification outlines a model of computation that provides performance, maintainability, excellent lineage, and the ability to visualise the process of computation  in concepts familiar to users of Excel. 
 
@@ -26,7 +26,7 @@ As described in the RegDNA spec (link), we see that platforms generated from Reg
 * Limits on complexity
 
 # Object Oriented approach
-Xcore makes use of XTend (sometimes called XBase) which is a java like language, Xcore is often  called ‘modeling for programmers and programming for modellers’ which highlighted it as a good initial choice for executable transformation rules, it also tightly related to Ecore.
+Xcore makes use of [Xtend](https://eclipse.dev/Xtext/xtend/documentation/index.html) (sometimes called XBase) which is a java like language, Xcore is often  called ‘modeling for programmers and programming for modellers’ which highlighted it as a good initial choice for executable transformation rules, it also tightly related to Ecore.
 
 Xcore is an object-oriented language, which can translate itself to Java.
 
@@ -43,7 +43,7 @@ The fields of the class will be types like int or string for items of the datase
 # What are the datasets? 
 This visual shows a subset of the datasets, populated. (link to be provided)
 
-In total we have a dataset for each entity in the input layer. We have a dataset for each slice, which is to be created by transforming some datasets in the input layer. We have a dataset per report which ’unions’ or ‘adds together’ the data sets for all slices in that report. We have a dataset for each output layer (so again one for each report template), and this is just a direct copy of the dataset which unioned the slices together. 
+In total we have a dataset for each entity in the input layer. We have a dataset for each slice, which is to be created by transforming some datasets in the [input layer](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#_toc160202541). We have a dataset per report which ’unions’ or ‘adds together’ the data sets for all slices in that report. We have a dataset for each output layer (so again one for each report template), and this is just a direct copy of the dataset which unioned the slices together. 
 Once we have the output layer data set, we can apply the filters and aggregation from the reports (link to be provided) In RegDNA.
 
 We create one dataset per report cell, that report cell conceptually is a single table that has one row, which has one column, and the instance (object) of that class holds the value of that report cell.
