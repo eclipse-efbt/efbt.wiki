@@ -81,7 +81,7 @@ We see that this is almost exactly the same as the RegDNA version of the model, 
 
 Note that we are representing each attribute of the entity with a type like int , string, or and enum. The enumerations are described in another XCore file, which again is pretty much identical to the RegDNA file (given the similarity of Xcore and RegDNA) we provide a snippet here:
  
-[enumerations_example1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/enumerations_example1.png)
+![enumerations_example1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/enumerations_example1.png)
 
 Note that these are Xcore classes that generate Java classes, Xcore itself can be run as an interpreted language, or the Java classes can be compiled and then run as pure Java with standard java debuggers, execution environments, etc.
 
@@ -97,7 +97,7 @@ We show an example below for the Loans and Advances Slice:
 
 We remind ourselves that this is generated from the generation rule for loans and advances as shown previously, hopeful you can see the resemblance where we have an operation for each of the per attribute transformations.
 
-[generation_rule_regdna](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generation_rule_regdna.png)
+![generation_rule_regdna](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/generation_rule_regdna.png)
  
 We always use the @dep annotation to highlight for each operation what are its dependent inputs, these are generated in the generation process. We use the dependency annotations a lot when finding the detailed lineage.
 
@@ -129,7 +129,7 @@ The operation, in this case calc_loans_and_advances (which follows the naming co
 
 We can see in the example the filter is encoded as an If statement , in this case we can see clearly  that the filter of the generation rule and check that the TY_INSTRMNT is set to other_ loans, or credit_card_debt etc. In XCore we need to reference the enumerated literal name as upper case. Not the if we edit the XCore file we have autocomplete and validation features to help us. 
 
-Regarding the implementation of the ‘hidden join’ This calculation creates each of the rows for their slice in turn, and on the rows it sets precisely what are its dependant rows by setting the ‘refers to’ fields, which represent the association relationship to that rows dependant rows.  So, we see we have dealt with dependant tables in this class, and create the dependencies between rows. Sowing the seed for excellent  [row lineage](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#row-lineage) which when combined with operation dependencies enables cell lineage (link to be provided). 
+Regarding the implementation of the ‘hidden join’ This calculation creates each of the rows for their slice in turn, and on the rows it sets precisely what are its dependant rows by setting the ‘refers to’ fields, which represent the association relationship to that rows dependant rows.  So, we see we have dealt with dependant tables in this class, and create the dependencies between rows. Sowing the seed for excellent  [row lineage](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#row-lineage) which when combined with operation dependencies enables [cell lineage](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#cell-lineage). 
 
 We should and will also set the dependencies of this function in @dep annotations, this then gives full transitive lineage and enables divisible lineage. This is an important step to give excellent lineage to show what it is truly required from the input layers to populate a single output layer, or even a single cell (pic to be provided)
 
@@ -147,7 +147,7 @@ For the dataset for the report cell, we provide an example below
 ![cell_xcore](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/cell_xcore.png)
 
 # The init function
-The init function calls the init function from the Orchestrator class, which is a component of the Desktop Regpot stored here (link to be provided)
+The init function calls the init function from the Orchestrator class, which is a component of the Desktop Regpot stored [here](https://github.com/eclipse/efbt/blob/develop/regpot_desktop/components/plugins/org.eclipse.efbt.regpot_desktop.orchestrator/src/org/eclipse/efbt/regpot_desktop/orchestrator/Orchestration.java)
 
 The orchestrator is responsible for creating the populated data sets as object instances (instances of the classes we discussed previously) and keeping a list of populated datasets.
 
