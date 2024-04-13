@@ -659,7 +659,7 @@ We describe the report layout and the ‘output layer to report cell’ logic in
 ### <a name="_toc160202569"></a>Report Layout description in RegDNA
 The first section of the file describes the rows and columns (we will add sheets in future also), we show an example here, the keywords highlighted in red are hopefully  quite clear and simple to understand, we also mention after the **outputLayer** keyword the name of the output layer entity….with tool support for the language this will be validated immediately to see if it is a valid entity, and in fact will usually allow for auto-completion if you type the first few characters
 
-![report_piv](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/report_piv.PNG)
+![report_pic](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/report_pic.PNG)
 
 
 ### <a name="_toc160202570"></a>Report filter and aggregation in RegDNA
