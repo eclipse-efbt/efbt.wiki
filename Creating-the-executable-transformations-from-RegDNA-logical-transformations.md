@@ -41,7 +41,11 @@ Populated datasets will be described by objects (instances of the class) which h
 The fields of the class will be types like int or string for items of the datasets related to the input layer, and will be operations (functions) on the slice or output layer or union dataset.
 
 # What are the datasets? 
-This visual shows a subset of the datasets, populated. (link to be provided)
+This diagram shows a subset of the datasets, populated. For conciseness it only shows a subset of attributes on a subset of input layers (specifically ones that provide data fto the F05.01 finrep report)
+
+![datasets](https://raw.githubusercontent.com/eclipse/efbt/develop/org.eclipse.efbt.wiki_images/spec_images/full_row_lineage.PNG)
+
+Note that inthis picture we havent shown the attribute names , which would make a bit clearer. The red boxes relate to datasets, which conatains a set of rows. The grey lines show dependant datasets. The grey boxes relates to rows which contain iether attributes or operations, the yellow lines show which rows are dependant upon which rows. The green boxes show attribute values, and the yellow boxes show operations (functions) which have been executed to provide a number. We describe this in more detail below.
 
 In total we have a dataset for each entity in the input layer. We have a dataset for each slice, which is to be created by transforming some datasets in the [input layer](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#_toc160202541). We have a dataset per report which ’unions’ or ‘adds together’ the data sets for all slices in that report. We have a dataset for each output layer (so again one for each report template), and this is just a direct copy of the dataset which unioned the slices together. 
 Once we have the output layer data set, we can apply the filters and aggregation from the reports (link to be provided) In RegDNA.
