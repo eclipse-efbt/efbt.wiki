@@ -2,7 +2,7 @@ Using Github CodeSpaces is a super easy way to run the scripts. It opens a versi
 
 Here are the steps to run a script:
 
-To run the generate_generation_transformations.sh script
+To run the generate_generation_transformations_finrep.sh script or generate_generation_transformations_ae.sh script
 Get the required input files from the website as documented at https://github.com/eclipse/efbt/wiki/Downloading-Files-from-the-ECB-website .
 
 To run the create_ldm_and_explode_subtypes.sh
