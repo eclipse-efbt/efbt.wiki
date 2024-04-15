@@ -53,13 +53,13 @@ cube_relationship
 
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
-Simply click Export in the top left, choose CSV as file type (not XLSX), choose the related cube, and choose export.
+Simply click Export in the top left, choose CSV as file type (not XLSX), choose the related cube, and choose export. You should not choose a specific reporting framework, just use the default 'All Metedata' option.
 
 If you have slow/medium speed internet then you might find that larger files like ordinate_item take a longer time to start to download.
 
 Do this for each item mentioned above, after each single file is exported save the file again as "CSV UTF-8"  with the lower case file name as above, such as variable.csv..
 
-**Note** the recent upgrade of the websites export functionality allows us to downloand multiple CSV's at the same time which is great, it appears that these are automatically in UTF format also, so there is no need to sace again as "CSV UTF-8"
+**Note** the recent upgrade of the websites export functionality allows us to downloand multiple CSV's at the same time which is great, it appears that these are automatically in UTF format also, so there is no need to save again as "CSV UTF-8"
 
 This is all the files we need.
 
