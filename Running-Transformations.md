@@ -16,7 +16,7 @@ If you double  click on the XML files you will see their structure as they shoul
 # Creating the empty output layer or report
 Find the  the output layer table that you want to populate (by running transformations) from src/output_tables.xcore or the report cell table that you want to populate from report_cells.xcore . Open the relevant file by double clicking on it and you will see the color coded file, and an outline of its structure in the outline window in the bottom left of the application. 
 
-You can search for the particular cell/table in the file by doing CTRL+F, or you might find it easier to find it in the outline in the bottom left panel, if you click on it in the outline in will show put focus on the create line in the .Xcore file.
+You can search for the particular cell/table in the file by doing CTRL+F, or you might find it easier to find it in the outline in the bottom left panel, if you click on it in the outline in will put focus on the correct line in the .Xcore file.
 For example F05_01_REF_OutputItem_Table or Cell_F_05_01_REF_OutputItem_row_0060_col_0060_Table
  
 ![choose_output_table](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/choose_output_table.png)
