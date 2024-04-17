@@ -1,7 +1,5 @@
 # Overview
 
-Note: We are currently editing this pge to add all the appropriate links and images.
-
 We describe here the process of translating logical transformations written in [RegDNA](https://eclipse.dev/efbt/index.html) into an executable version following RegDNA’s [model of computation](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#platform-model-of-computation). We use generators known as [RegPots](https://eclipse.dev/efbt/regpot.html) to create the executable version for a particular platform. In this case we will show how we generate artefacts in the executable language called [Xcore](https://wiki.eclipse.org/Xcore) to represent the executable version of the logical transformation rules. 
 
 We will show this with reference to full examples.
