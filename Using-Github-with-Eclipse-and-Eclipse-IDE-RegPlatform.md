@@ -1,15 +1,14 @@
-Using Github with Eclipse and Eclipse IDE RegPlatform
-Introduction
+# Introduction
 
 The Eclipse IDE RegPlatform is a plugin for the popular Eclipse IDE, therefore it has lots of re-existing functionality that comes with the Eclipse IDE and its vast set of mature extensions (plug-ins)
 
 One such plugin is for using Git and GitHub with eclipse. When you start The Eclipse IDE RegPlatform , this extension for easy use of Git is automatically available.
 
-What is Git/GitHub
+# What is Git/GitHub
 
 Git is a version control system for looking after  files, there is a specific technical interface for interacting with these files. Github is a  popular place to store these files and has a nice web-based user interface built on top of the Git interface. 
 
-GitHub repository types and access methods
+# GitHub repository types and access methods
 
 A set of files on GitHub representing a project is called a ‘repository’. A repository can be public, so anyone can read it, or private so that access is limited and more controlled. Repositories have one or more owner. 
 
@@ -21,13 +20,13 @@ ssh access requires an extra step where the user to set up a ’key pair’ and 
 
 Repositories will have different ‘branches’ which stores different versions of the repository files.
 
-Using the Eclipse IDE GitHub plugin
+# Using the Eclipse IDE GitHub plugin
 
 First open the Git ‘perspective’ in Eclipse IDE by clicking on the perspective icon on the top left, and choosing the git perspective (later you can do this to change back to another perspective such as the default modelling perspective)
 
  
 
-‘Cloning’ a read only repository to make only local changes.
+# ‘Cloning’ a read only repository to make only local changes.
 
 The simplest and most common way to use GitHub with Eclipse is to make a local copy (a ‘clone’) of a repository and read it and maybe make some local changes that will not be available to anyone else.
 
