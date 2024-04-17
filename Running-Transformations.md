@@ -24,10 +24,12 @@ For example F05_01_REF_OutputItem_Table or Cell_F_05_01_REF_OutputItem_row_0060_
 Right click on its name and choose 'create dynamic instance', 
 
 ![create_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/creat_dynamic_instance.png)
+
   Choose the location as under the same place where you have stored the input data, so or example under datafiles/finrep_example1.
+
 ![save_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sace_dynamic_instance.png)
  
-Not that if that file already existed, then you should delete it before creating the new one.
+Note that if that file already existed, then you should delete it before creating the new one.
 
 # Running the orchestrator
 The orchestrator runs the process to execute the transformation rules, and produces csv files for the input files (that are easier to read and share for use  in Excel or other applications), and the populated output layer or report cells and the intermediate datasets that were required (i.e. the slices and the union of slices).
