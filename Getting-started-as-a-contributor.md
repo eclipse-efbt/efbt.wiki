@@ -104,3 +104,4 @@ see [Creating-the-executable-transformations-from-RegDNA-logical-transformations
 
 # Executing the transformations
 
+https://github.com/eclipse/efbt/wiki/Running-Transformations
