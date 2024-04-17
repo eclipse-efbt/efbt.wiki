@@ -7,7 +7,7 @@ First start the Eclipe IDE RegPlatform. If you have not yet created the Eclipse 
 
 You will need some transformations and input data.
 
-Transformations run using input test data in the input layer. To create test data you can follow the instructions on this [wiki page](https://github.com/eclipse/efbt/wiki/Creating-test-data) or you can use pre-created test data and transformations in this [Github repository](https://github.com/BirdSoftwareSolutions/Finrepherence), the transformations are in the src directory and the input data is in the data_files _directory. You will need to be familiar with Git/Github in Eclipse to open this repository. Note that the data files used as input are in XML/XMI format, running the transformations will give a parallel version of input and output data in CSV files. We will add a wiki page soon on how to create/generate your own transformations.
+Transformations run using input test data in the input layer. To create test data you can follow the instructions on this [wiki page](https://github.com/eclipse/efbt/wiki/Creating-test-data) or you can use pre-created test data and transformations in this [Github repository](https://github.com/BirdSoftwareSolutions/Finrepherence), the transformations are in the src directory and the input data is in the data_files _directory. You will need to be familiar with Git/Github in Eclipse to open this repository, we will make a short tutorial on this wiki about opening Github repositories in Eclipse. Note that the data files used as input are in XML/XMI format, running the transformations will give a parallel version of input and output data in CSV files. We will add a wiki page soon on how to create/generate your own transformations.
 
 The transformations described using Xcore in this [Github repository](https://github.com/BirdSoftwareSolutions/Finrepherence) were generated from the transformation rules  described in RegDNA in the src directory of this [Github repository](https://github.com/regcommunity/BIRDSeed)...if you are interested in the technical details of how they were generated you can read this [wiki page](https://github.com/eclipse/efbt/wiki/Creating-the-executable-transformations-from-RegDNA-logical-transformations).
 
@@ -50,7 +50,8 @@ If this is the first time you run it then you need to set up the configuration ,
 
 ![run_configuration_1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/run_configuration_1.png)
  
-Give the run configuration a name such as run_f05_outputlayer
+Give the run configuration a name such as run_f05_outputlayer.
+
 Make sure that the project name is set to the project with the test data and transformations (e.g. Finrepherence)
 For the main class click search, and you should see org.eclipse.efbt.regpot_desktop.orchestrator.Orchestration in the list, choose this one.
 Then go to the Arguments tab in the run configuration, and add the file location saved earlier e.g.
