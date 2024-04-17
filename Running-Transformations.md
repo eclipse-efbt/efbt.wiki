@@ -14,7 +14,7 @@ The transformations described using Xcore in this [Github repository](https://gi
 If you double  click on the XML files you will see their structure as they should open in the ‘Sample Reflective Ecore Editor’ which is a mature component of the Eclipse Modelling Framework.
 
 # Creating the empty output layer or report
-Find the  the output layer table from src/output_tables.xcore or report cell table that you want to run from report_cells.xcore . Open the relevant file by double clicking on it and you will see the color coded file, and an outline of its structure in the outline window in the bottom left of the applications. 
+Find the  the output layer table that you want to populate from src/output_tables.xcore or report cell table that you want to populate from report_cells.xcore . Open the relevant file by double clicking on it and you will see the color coded file, and an outline of its structure in the outline window in the bottom left of the applications. 
 
 You can search for the particular cell/table in the file by doing CTRL+F, or you might find it easier to find it in the outline in the bottom left panel, if you click on it in the outline in will show put focus on the create line in the .Xcore file.
 For example F05_01_REF_OutputItem_Table or Cell_F_05_01_REF_OutputItem_row_0060_col_0060_Table
