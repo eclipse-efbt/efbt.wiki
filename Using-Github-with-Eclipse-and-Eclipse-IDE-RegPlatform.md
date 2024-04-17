@@ -1,6 +1,6 @@
 # Introduction
 
-The Eclipse IDE RegPlatform is a plugin for the popular Eclipse IDE, therefore it has lots of re-existing functionality that comes with the Eclipse IDE and its vast set of mature extensions (plug-ins)
+The Eclipse IDE RegPlatform is a plugin for the popular Eclipse IDE, therefore it has lots of pre-existing functionality that comes with the Eclipse IDE and its vast set of mature extensions (plug-ins)
 
 One such plugin is for using Git and GitHub with eclipse. When you start The Eclipse IDE RegPlatform , this extension for easy use of Git is automatically available.
 
