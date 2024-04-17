@@ -32,7 +32,7 @@ First open the Git ‘perspective’ in Eclipse IDE by clicking on the perspecti
 
 The simplest and most common way to use GitHub with Eclipse is to make a local copy (a ‘clone’) of a repository and read it and maybe make some local changes that will not be available to anyone else.
 
-Go to the GitHub repository in a web browser , usually you will be provided with a URL tu a GitHub repository if someone asks you to look at it. Type the URL into the browser, for example for the public repository https://github.com/BirdSoftwareSolutions/Finrepherence 
+Go to the GitHub repository in a web browser , usually you will be provided with a URL for a GitHub repository if someone asks you to look at it. Type the URL into the browser, for example for the public repository https://github.com/BirdSoftwareSolutions/Finrepherence 
 
 ![finrepherence_web_page](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/finrepherence_web_page.png)
 
