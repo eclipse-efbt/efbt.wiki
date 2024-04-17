@@ -17,26 +17,34 @@ Find the  the output layer table from src/output_tables.xcore or report cell tab
 You can search for the particular cell/table in the file by doing CTRL+F, or you might find it easier to find it in the outline in the bottom left panel, if you click on it in the outline in will show put focus on the create line in the .Xcore file.
 For example F05_01_REF_OutputItem_Table or Cell_F_05_01_REF_OutputItem_row_0060_col_0060_Table
  
+![choose_output_table](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/choose_output_table.png)
 
 Right click on its name and choose create dynamic instance, 
+
+[create_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/creat_dynamic_instance.png)
   Choose the location as under the same place where you have stored the input data, so or example under datafiles/finrep_example1.
+![save_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sace_dynamic_instance.png)
  
 Not that if that file already existed, then you should delete it before creating the new one.
-Running the orchestrator
+
+# Running the orchestrator
 The orchestrator runs the process to execute the transformation rules, and produces csv files for the input files (that are easier to read and share for use  in Excel or other applications), and the populated output layer or report cells and the intermediate datasets that were required (i.e. the slices and the union of slices).
 If you have already run the orchestrator, then you should delete the CSV files that were created, and the XMI files for intermediate datasets that were created.
 Make sure that there are no other projects open which have the same xcore files (under src or src-gen folders)
 The first time that you run the Ochestrator you need to set up a ‘run configuration’ for this. The run configuration knows what Java code to run, and the location of the output layer or report cell that you want to create.
 
 To get the file location right Click on the XMI file for the output layer or report cell such as Cell_F_05_01_REF_OutputItem_row_0060_col_0060_Table, and choose properties, then copy the location of the file, and keep it somewhere like in notepad 
- 
+![find_file_location_props](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/dind_file_location_props.png)
 
+![file_location](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/file_location.png)
  
+To run/set up the run configuration , right click on the empty output layer or report that you create and choose run As->run configuration:
 
-To run/set up the run configuration
-Then right click on the empty output layer or report that you create and choose run As->run configuration:
+![run_as_configuration](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/run_as_configuration.png)
  
 If this is the first time you run it then you need to set up the configuration , to do this you need to first  Double click on Java Application and you will see a new run configuration
+
+![run_configuration_1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/run_configuration_1.png)
  
 Give the run configuration a name such as run_f05_outputlayer
 Make sure that the project name is set to the project with the test data and transformations (e.g. Finrepherence)
