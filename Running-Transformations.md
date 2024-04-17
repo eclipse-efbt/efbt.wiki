@@ -80,13 +80,13 @@ You can also look a the XMI files, double clicking on them will open them in the
 Not that for any ‘row’ in the table, it shows a link to dependant rows…. The F05_01_Output_item_union_item property shows the name of the row(s) that this row  is dependant upon in a dependant dataset (there will also be an xmi file and a csv file for that dependant datasets, iether as input test data or as a generated intermediate dataset). You might ask ‘where are the columns/cells for that row which I saw in the csv file?’
 
 A subtle thing in Eclipse Free BIRD Tools is that these columns are represented by operations.
-You can look at the opeations by going to window->show_view->other and choosing view ‘Operation Invocation’
+You can look at the operations by going to window->show_view->other and choosing view ‘Operation Invocation’
  
 ![eclipse_show_view](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/eclipse_show_view.png)
 
 ![operation_ivocation_view](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/operation_ivocation_view.png)
 
-Then click on a row in reflective ecore editor , and look in the operation invocation tab, you will see the ‘column’ as a list of operations:
+Then click on a row in reflective ecore editor , and look in the operation invocation tab, you will see the ‘columns’ as a list of operations:
 
 ![operation_invocation_list](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/operation_invocation_list.png)
  
