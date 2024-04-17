@@ -21,9 +21,9 @@ For example F05_01_REF_OutputItem_Table or Cell_F_05_01_REF_OutputItem_row_0060_
  
 ![choose_output_table](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/choose_output_table.png)
 
-Right click on its name and choose create dynamic instance, 
+Right click on its name and choose 'create dynamic instance', 
 
-[create_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/creat_dynamic_instance.png)
+![create_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/creat_dynamic_instance.png)
   Choose the location as under the same place where you have stored the input data, so or example under datafiles/finrep_example1.
 ![save_dynamic_instance](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/sace_dynamic_instance.png)
  
