@@ -15,7 +15,7 @@ If you double  click on the XMI files you will see their structure as they shoul
 
 ![instrument_data](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/spec_images/instrument_data.png)
 
-# Creating the empty output layer or report
+# Creating the empty output layer or report cell
 Find the  the output layer table that you want to populate (by running transformations) from src/output_tables.xcore or the report cell table that you want to populate from report_cells.xcore . Open the relevant file by double clicking on it and you will see the color coded file, and an outline of its structure in the outline window in the bottom left of the application. 
 
 You can search for the particular cell/table in the file by doing CTRL+F, or you might find it easier to find it in the outline in the bottom left panel, if you click on it in the outline in will put focus on the correct line in the .Xcore file.
