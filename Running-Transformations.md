@@ -1,5 +1,5 @@
 # Introduction
-We describe in this document how to run transformations to create either a populated [Output Layer](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#output-layers)  or a populated [report cell](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#output-layer--report-cells) .
+We describe in this document how to run transformations to create either a populated [Output Layer](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#output-layers)  or a populated [report cell](https://github.com/eclipse/efbt/wiki/RegDNA-Specification-%E2%80%93-an-open-standard-for-Regulatory-Models-and-Transformations#output-layer--report-cells).
 We use the [Eclipe IDE RegPlatform](https://eclipse.dev/efbt/regplatforms.html) for this, which stores executable logic in .xcore files and uses the exectable [XCore](https://wiki.eclipse.org/Xcore) standard 
 
 # Prerequisites
