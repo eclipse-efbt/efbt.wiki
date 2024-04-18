@@ -160,7 +160,7 @@ Now HTML is managed by the www consortium, a vendor neutral organization, and ha
 
 Imagine a world where content creators had to make web pages differently for every browser, this is the situation we have now with regulatory data models and logic.
 
-RegDNA is an open standard, accessible to everyone, and governed by the Eclipse Foundation in a vendor neutral way (the Eclipse Foundation oversees over 400 open source projects and specifications, including the Eclipse IDE and the Java Enterprise Edition specification, which are both used by millions of developers.
+RegDNA is an open standard, accessible to everyone, and governed by the Eclipse Foundation in a vendor neutral way. The Eclipse Foundation oversees over 400 open source projects and specifications, including the Eclipse IDE and the Java Enterprise Edition specification, which are both used by millions of developers.
 
 The ‘Eclipse Free BIRD Tools’ project provides a free and open source reference implementation of tools that use the standard, and a platform for running regulatory logic defined in RegDNA.
 
@@ -190,7 +190,7 @@ RegDNA enables the creation of an eco-system of compatible tools, platforms, and
 The open-source Eclipse Free BIRD Tools project ensures that there is always one free and open source example of tools and platforms. The license of this example also lets it be used freely as the foundation for other free or commercial tools and platforms so that vendors do not have to start building tools from scratch if they want.
 ## <a name="_toc160202528"></a>Software-friendly standards
 ### <a name="_toc160202529"></a>Auto-generation of software
-RegDNA not only simplifies the creation of artefacts (regulatory data models and logic, but also enables the creation of artefacts that can be used to automatically generate functional platforms.
+RegDNA not only simplifies the creation of artefacts (regulatory data models and logic), but also enables the creation of artefacts that can be used to automatically generate functional platforms.
 
 Automatic generation of software artefacts from core definitions is the most common method of software engineering today. No longer do we have to manually create database structures, user interface and database communication, and data-aware forms for each domain concept such as a 'loan'. This means that we can automatically generate functional platform prototypes, instead of developing them from scratch, reducing costs, increasing ROI for commercial platforms, and significantly lowering the maintenance burden associated with handwritten solutions...as we say in the software world, 'what you write yourself you must maintain'.
 
