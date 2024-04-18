@@ -3,7 +3,7 @@ We describe in this document how to run transformations to create either a popul
 We use the [Eclipe IDE RegPlatform](https://eclipse.dev/efbt/regplatforms.html) for this, which stores executable logic in .xcore files and uses the exectable [XCore](https://wiki.eclipse.org/Xcore) standard 
 
 # Prerequisites
-First start the Eclipe IDE RegPlatform. If you have not yet created the Eclipse IDE RegPlatform then there currently are 2 options to creating this described [here]( https://github.com/eclipse/efbt/wiki/Install-the-application-as-an-Eclipse-plugin) . The easiest option of theses is to install form the [update site](https://github.com/eclipse/efbt/wiki/Install-the-application-as-an-Eclipse-plugin#install-from-the-update-site )
+First start the Eclipse IDE RegPlatform. If you have not yet created the Eclipse IDE RegPlatform then there currently are 2 options to creating this described [here]( https://github.com/eclipse/efbt/wiki/Install-the-application-as-an-Eclipse-plugin) . The easiest option of theses is to install form the [update site](https://github.com/eclipse/efbt/wiki/Install-the-application-as-an-Eclipse-plugin#install-from-the-update-site )
 
 You will need some transformations and input data.
 
