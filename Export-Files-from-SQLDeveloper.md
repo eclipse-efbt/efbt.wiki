@@ -1,8 +1,6 @@
 ### Steps for Exporting SQLDeveloper files.
 
-You can get the SQLDeveloper version of the BIRD data model from https://github.com/DGSbird/BIRD-data-models.
-
-Choose Code->local-> download as zip, and then Unzip the SQLDeveloper files.
+You can get the SQLDeveloper version of the BIRD Content sectionof the 'About BIRD' page on the BIRD website  https://bird.ecb.europa.eu/projectDefinition. Extract the files fromt the downloaded zip file into  to a local directory.
 
 Download and start the Oracle SQLdeveloper tool.
 
