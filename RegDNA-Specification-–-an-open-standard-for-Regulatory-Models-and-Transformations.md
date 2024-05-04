@@ -767,11 +767,9 @@ After we have executed our transformations
 
 Here the yellow lines link the rows of a dataset according to the example data provided.
 
-Note that there is actually some  slight errors in this image, particularly it is
 
-1.) Made from old data that does not yet have a household counterparty
 
-Also not that the images only shows columns actually used in transformations, otherwise it would be too overwhelming. Also notice it is actually chance that there are the same number of records (4) in the BIRD_PRTY table as the BIRD_INSTR table, it would be quite possible that there is a different number as there is not a 1 to 1 relationship between instruments and parties.
+Note that the images only shows columns actually used in transformations, otherwise it would be too overwhelming. Also notice it is actually chance that there are the same number of records (4) in the BIRD_PRTY table as the BIRD_INSTR table, it would be quite possible that there is a different number as there is not a 1 to 1 relationship between instruments and parties.
 
 ### <a name="_toc160202584"></a>cell lineage
 From the row lineage described above and the attribute lineage of derivation transformation rules we can create a cell lineage, as show here
