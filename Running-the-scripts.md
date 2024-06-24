@@ -44,6 +44,10 @@ or
 
 ./create_ldm_and_explode_subtypes.sh
 
+or 
+
+./create_reports.sh
+
 you can look in the relevant results\ directory directory for results which will be in the same folder as the relevant resources directory...and look at the sub-directories of this results folder.
 
 You can download any of these results files by right clicking and choosing download
