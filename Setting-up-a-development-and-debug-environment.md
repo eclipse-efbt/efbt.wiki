@@ -18,7 +18,7 @@ When saving these files be careful not to accidentally change the file extension
 
 Download the latest Eclipse Installer from https://www.eclipse.org/downloads/packages/
 
-As of April 2024 the latest release is 2024-03
+As of April 2024 the latest release is 2024-06
 
 ![installer](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/eclipse_installer.PNG)
  
@@ -35,7 +35,7 @@ Click on <User Products>. Click on + in the top right, and then choose "browse f
 ![setup1](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/2eclipsesetup.png)
  
 
-You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 17  and ensure bundle_pools tickbox is clicked as follows:
+You should then see freebirdtools Profile added. Choose product version "latest", pick the justJ JRE 21  and ensure bundle_pools tickbox is clicked as follows:
 
 ![jre11](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/setup_dev_env/jre17.PNG)
  
@@ -58,7 +58,7 @@ Choose a local installation directory, and click on "look at all variables".
  
 or you may want to choose git@github.com:eclipse/efbt.git if you will be commiting changes to the repository.
 
-Also  choose your version 17  JDK
+Also  choose your version 21  JDK
 
 Click Next then Finish, Accept the licenses . 
 You may be asked if you accept the unsigned content , you can accept this.
@@ -108,10 +108,10 @@ NB...due to issue https://github.com/eclipse/efbt/issues/1147 the maven script i
 
 After the Java classes are generated, if you wish to make small changes then these could be compiled by running the Maven script again. Alternatively they can be compiled in the IDE automatically if you set up the compiler settings as follows:
 
-Compilation from within the IDE is well tested with JustJ 17,
+Compilation from within the IDE is well tested with JustJ 21,
 
 
-Compilation should be done to compliance level of Java 17 , this should be set automatically  in the windows->preference->Java->Compiler settings as below (with --release option checked)
+Compilation should be done to compliance level of Java 21 , this should be set automatically  in the windows->preference->Java->Compiler settings as below (with --release option checked)
 
 Choose the "build automatically" option from the project dropdown menu to turn on automatic compilation after changes.
 
@@ -125,7 +125,7 @@ Change the name to efbt.
 
 Under 'program to ruin' choose run a product, and select  to org.eclipse.platform.ide from the dropdown.
 
-Chose JavaSE17 as exection environment
+Chose JavaSE21 as exection environment
 
 Then click apply.
 
