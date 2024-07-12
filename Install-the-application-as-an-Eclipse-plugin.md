@@ -28,7 +28,7 @@ Choose the product "Eclipse Platform", Choose "Latest Release",  Select a JRE (J
 
 ![installer_choices](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/install_guide/InstallerChoices.PNG)
 
-**Amendment** You should choose JRE 17  and Latest Release(which is currently **2024-03**)
+**Amendment** You should choose JRE 21  and Latest Release(which is currently **2024-06**)
 
 Click Next, Then Next again, and then choose an installation folder name, by default ide-latest-released is chosen, this is assumed to be under your home directory (e.g. C:\Users\Neil) or root directory (e.g. C:\)
 
