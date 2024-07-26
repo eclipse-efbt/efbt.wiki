@@ -38,7 +38,11 @@ The bottom line of the browser will provide an update on progress of this upload
 
 When the upload is completed, then In the terminal on the bottom right just type the name of the script but with ./ before it, so for example:
 
-./generate_generation_transformations.sh
+./generate_generation_transformations_il.sh
+
+or
+
+./generate_generation_transformations_ldm.sh
 
 or
 
