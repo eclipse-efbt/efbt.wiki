@@ -7,7 +7,6 @@ It should be run from within the transformations window of SQL Developer.
 
 Note that it appears that SQLDeveloper requires Java 11, particularly when running scripts. You can make SQLDeveloper use Java 11 by setting the JAVA_HOME environment variable to point to your Java 11 installation. 
 
-The resulting csv file should be put into the resources directory if you are running the python explode_subtypes or createECoreLDMWithJSON scripts.
 
 ## Steps
 
