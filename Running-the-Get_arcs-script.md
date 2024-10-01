@@ -5,7 +5,7 @@ The Get_arcs script get information about arcs from SQLDeveloper which describes
 
 It should be run from within the transformations window of SQL Developer.
 
-Note that it appears that SQLDeveloper requires Java 11, particularly when running scripts..this is a bit of a pain as Eclipse Free BIRD tools uses Java 17 as default fro running and compiling. You cna make SQLDeveloper use Jav 11 by setting the JAVA_HOME environment variable to point to your Java 11 installation. Later if you compile Eclipse Free BIRD Tools with Maven , you might find you need to change JAVA_HOME back to point to Java 17.  
+Note that it appears that SQLDeveloper requires Java 11, particularly when running scripts. You can make SQLDeveloper use Java 11 by setting the JAVA_HOME environment variable to point to your Java 11 installation. 
 
 The resulting csv file should be put into the resources directory if you are running the python explode_subtypes or createECoreLDMWithJSON scripts.
 
