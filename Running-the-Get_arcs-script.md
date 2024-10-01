@@ -23,7 +23,7 @@ create new script called Get Arcs, save it an run it (click save and then click 
 
 you can get the contents to paste in here at:
 
-[arcs.txt](https://github.com/eclipse/efbt/blob/develop/bird/bird_utilities/ldm_tools/sqldev_scripts/get_arcs.txt)
+[arcs.txt](https://github.com/eclipse/efbt/blob/develop/birds_nest/sqldev_scripts/get_arcs.txt)
 
 Copy the resulting comma separated results from the output log message
 
