@@ -141,7 +141,7 @@ Run through the steps on the website in order -except for the last step of  ‘V
 
 Copy all files from birds_nest\results\generated_html  into birds_nest\pybirdai\templates\pybirdai
 
-Copy all files from birds_nest\results\generated_python into C:\Users\LENOVO\pybirdai\efbt\birds_nest\pybirdai\process_steps\filter_code 
+Copy all files from birds_nest\results\generated_python into birds_nest\pybirdai\process_steps\filter_code 
 
 ## Step 13
 
