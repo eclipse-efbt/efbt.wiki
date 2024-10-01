@@ -135,7 +135,7 @@ http://127.0.0.1:8000/pybirdai (don’t forget the /pybirdai at the end or you w
 
 ## Step 11 
 
-Run through the steps on the website in order -except for the last step of  ‘View Populated Templates’
+Run through the steps on the website in order, except for the last step of  ‘View Populated Templates’ ..For now there is not a good information that a step is running, only rotating dots on the web page tab. It is important for each step to run completely in order, some steps take 30 seconds, one takes ten minutes on a good developement machine. In future we will add a progress window for each step to show it is executing.
 
 ## Step 12
 
