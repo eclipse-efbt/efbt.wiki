@@ -10,7 +10,18 @@ Note that it appears that SQLDeveloper requires Java 11, particularly when runni
 
 ## Steps
 
-open the BIRD LDM within Sqldeveloper 
+You can get the SQLDeveloper version of the BIRD Content sectionof the 'About BIRD' page on the BIRD website  https://bird.ecb.europa.eu/projectDefinition. 
+
+![sqldev_model](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/bird_models_location.png)
+
+Extract the files from the downloaded zip file into  to a local directory.
+
+Download and start the Oracle SQLdeveloper tool from https://www.oracle.com/uk/database/sqldeveloper/
+
+Open the datamodel by choosing file->data modeler->open and choose the dmd file from the unzipped content.
+
+![open_sqldev_model](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/open_sqldev_model.png)
+
 
 Open the transformations dialog
 
