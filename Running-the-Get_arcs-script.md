@@ -1,7 +1,7 @@
 # Running the Get_arcs script
 
 ##  Introduction
-The Get_arcs script get information about arcs from SQLDeveloper which describes disjoint subtypes in the BIRD LDM
+The Get_arcs script get information about arcs from SQLDeveloper which describes disjoint subtypes in the BIRD LDM. You only need to run this if you are working with the Logical Data Model (LDM), if you only use the BIRD Input Layer you do not need to run this script.
 
 It should be run from within the transformations window of SQL Developer.
 
