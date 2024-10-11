@@ -113,6 +113,8 @@ Run the Django scripts to create the db
 
 python manage.py makemigrations pybirdai
 
+If using the ldm  you might see a message complaining about the use of a double underscore in a relationship, name (OTHR_INTNGBL_ASST_NT_TKN_INT_PSSSSN_to__to_Model_Context_specifies_Other_intangible_asset_not_taken_into_possessions) then you can delete the extra underscore in the ldm_models.py file.
+
 python manage.py migrate
 
 you will see some warnings like ‘ SQLite does not support comments on columns (db_comment) ‘ which is fine
