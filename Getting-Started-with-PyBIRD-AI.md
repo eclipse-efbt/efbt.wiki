@@ -75,11 +75,17 @@ DJANGO_SETTINGS_MODULE='birds_nest.settings'
 
 export DJANGO_SETTINGS_MODULE
 
-windows:
+windows powershell or windows VSCode terminal:
 
 $env:DJANGO_SETTINGS_MODULE='birds_nest.settings'
 
-$env:PYTHONPATH='.'       
+$env:PYTHONPATH='.'    
+
+windows cmd command line:
+
+set PYTHONPATH=.
+
+set DJANGO_SETTINGS_MODULE=birds_nest.settings
 
 ## Step 7
 
