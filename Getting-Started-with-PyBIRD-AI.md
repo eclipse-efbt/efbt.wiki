@@ -95,7 +95,7 @@ Delete existing birds_nest\results\models.py and birds_nest\results\admin.py if 
 
 Run ‘python pybirdai/entry_points/create_django_models.py’ (note path separator will be different  in windows/linux)
 
-You will see  a few warning messages like ‘association with cardinality of N does not have an opposite relationship’ which is fine.
+If using the LDM you will see  a few warning messages like ‘association with cardinality of N does not have an opposite relationship’ which is fine.
 
 Look in birds_nest\results directory for the results which is a models.py file and an admin.py file.
 
