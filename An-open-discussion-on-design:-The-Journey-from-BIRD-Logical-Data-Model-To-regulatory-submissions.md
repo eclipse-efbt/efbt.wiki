@@ -112,7 +112,7 @@ Avoiding mutable state.
 
 End result flat structures
 
-	Large flat structures, small flat structures
+Large flat structures, small flat structures
 
 Functions
 
