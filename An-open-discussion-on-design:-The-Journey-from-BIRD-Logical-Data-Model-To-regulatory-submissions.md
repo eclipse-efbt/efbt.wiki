@@ -1,3 +1,4 @@
+# This document is unders constructions, it will be turned into a Github Discussion for easier contribution
 
 # Introduction
 The BIRD Logical Data Model provides a detailed description of financial data described and discussed by the BIRD Data Modelling Group. Read LDM as a superpower of BIRD.
