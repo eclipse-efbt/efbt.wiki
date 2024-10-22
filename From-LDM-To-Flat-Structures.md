@@ -6,7 +6,7 @@ It is not immediatealy obvios how to do this given the use of inheritence in the
 
 However this problem is not new, and there is lots of useul literature and frameworks in the field of Object Relationa Mapping to help us with this task.
 
-Within Eclipse Free BIRD Tools we take the ELDM and create a prodcut specifc 'slice' of an Output LAyer that is specific to a single regualtory report.
+Within Eclipse Free BIRD Tools we take the ELDM and create a prodcut specifc 'slice' of an Output Layer that is specific to a single regualtory report.
 
 THe code to do this is at https://github.com/eclipse/efbt/blob/develop/birds_nest/pybirdai/process_steps/joins_meta_data/ldm_search.py 
 
