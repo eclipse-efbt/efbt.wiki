@@ -14,7 +14,7 @@ Open the datamodel by choosing file->data modeler->open and choose the dmd file 
 
 To export choose file->data modeler-export->CSV.
 
-You can then choose which model you want to export. You should choose the Enriched Input Layer or the Logical Data Model.
+You can then choose which model you want to export. You should choose the  Logical Data Model or the Enriched Input Layer (not 'Enriched Input Layer with full names')
 
 Not all the files are needed for the running the script, the subset we use if using the LDM is as follows:
 
@@ -54,4 +54,4 @@ DM_ForeignKeys.csv
 
 Note that although these are in csv format, they may not all be in csv utf-8 format.
 
-For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format.
+For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format. When ypou open the file you may get a pop-up message asking if you want to convert the format, you should choose 'No'
