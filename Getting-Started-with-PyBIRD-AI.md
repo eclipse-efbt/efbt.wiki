@@ -13,8 +13,6 @@ Currently the process is better tested with the Input Layer and so this is the d
 
 If you are using the LDM you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘ldm’ . You can edit the SQLDeveloper model first if you want to play with a locally edited model (PyBIRD AI enable local edits of anything in BIRD) or get from  branch that you like. Follow the wiki https://github.com/eclipse/efbt/wiki/Export-Files-from-SQLDeveloper
 
-Put these files in the resources director (birds_nest/resources)
-
 If using the input layer put the files in birds_nest/resources/il  if using the LDM put the files in the folder birds_nest/resources/ldm
 
 ## Step 2
