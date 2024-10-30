@@ -12,7 +12,7 @@ Open the datamodel by choosing file->data modeler->open and choose the dmd file 
 
 ![open_sqldev_model](https://github.com/eclipse/efbt/blob/develop/org.eclipse.efbt.wiki_images/open_sqldev_model.png)
 
-To export choose file->data modeler-export->CSV.
+To export choose file->data modeler->export->To CSV.
 
 You can then choose which model you want to export. You should choose the  Logical Data Model or the Enriched Input Layer (not 'Enriched Input Layer with full names')
 
