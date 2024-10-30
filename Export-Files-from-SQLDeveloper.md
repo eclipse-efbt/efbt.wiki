@@ -14,11 +14,13 @@ Open the datamodel by choosing file->data modeler->open and choose the dmd file 
 
 To export choose file->data modeler-export->CSV.
 
-You can then choose which model you want to export. You should choose the Logical Data Model.
+You can then choose which model you want to export. You should choose the Enriched Input Layer or the Logical Data Model.
 
-Not all the files are needed for the running the script, the subset we use is as follows:
+Not all the files are needed for the running the script, the subset we use if using the LDM is as follows:
 
 DM_Domains.csv
+
+DM_AVT.csv
 
 DM_Domain_AVT.csv
 
@@ -31,6 +33,24 @@ DM_Attributes.csv
 DM_Relations.csv
 
 DM_Mapping.csv
+
+the subset we use if using the Enriched Input Layer is as follows:
+
+DM_Domains.csv
+
+DM_AVT.csv
+
+DM_Domain_AVT.csv
+
+DM_Logical_To_Native.csv
+
+DM_Tables.csv
+
+DM_Columns.csv
+
+DM_Constr_Index_Columns.csv
+
+DM_ForeignKeys.csv
 
 Note that although these are in csv format, they may not all be in csv utf-8 format.
 
