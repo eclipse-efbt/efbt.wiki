@@ -31,9 +31,9 @@ Put these in the resources director (birds_nest/resources)
 
 Get or create some configuration information.
 
-Currently there are 4 configuration files, and ready made versions are available at https://github.com/regcommunity/BIRD_Lite
-Theses files are [in_scope_reports_FINREP_REF.csv](https://github.com/regcommunity/BIRD_Lite/blob/main/in_scope_reports_FINREP_REF.csv) , [table_part_ldm_definitions_FINREP_REF.csv](https://github.com/regcommunity/BIRD_Lite/blob/main/table_part_ldm_definitions_FINREP_REF.csv) , 
-And [table_part_to_reference_category_FINREP_REF.csv](https://github.com/regcommunity/BIRD_Lite/blob/main/table_part_to_reference_category_FINREP_REF.csv)
+Currently there are 4 configuration files, and ready made versions are available at https://github.com/regcommunity/FreeBIRD/tree/main/birds_nest/resources
+Theses files are [in_scope_reports_FINREP_REF.csv](https://github.com/regcommunity/FreeBIRD/tree/main/birds_nest/resources/in_scope_reports_FINREP_REF.csv) , [table_part_ldm_definitions_FINREP_REF.csv](https://github.com/regcommunity/FreeBIRD/tree/main/birds_nest/resources/table_part_ldm_definitions_FINREP_REF.csv) , 
+And [table_part_to_reference_category_FINREP_REF.csv](https://github.com/regcommunity/FreeBIRD/tree/main/birds_nest/resources/table_part_to_reference_category_FINREP_REF.csv)
 
 Documentation on creating these is to follow, basically they list the reports in scope, and show which tables in BIRD input layer or LDM are used for each products used in reports (like debt securities used in Finrep) .
 
