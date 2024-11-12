@@ -5,6 +5,18 @@
 We describe the steps below to run PyBIRD AI, they can easily be run in Microsofts Free VSCode editor, or in Github CodeSpaces (VSCode in the cloud) which requires no local install or local execution of code. It is always best to use code from the develop branch of Eclipse Free BIRD Tools.
 Install and run steps
 
+## Step 0
+
+If working on a local machine (instead of github codespaces on the web), download the repository (develop branch) or clone the repository and switch to the develop branch
+
+for example in a command line window or a terminal (such as VSCode terminal ):
+
+git clone https://github.com/eclipse-efbt/efbt.git
+
+git checkout develop
+
+If using Github codespaces you can open the codespace from github for the develop branch
+
 ## Step 1
 
 Get the SQLDeveloper files that you want to use to create the BIRD Input Layer or LDM  information in PyBIRD AI. 
