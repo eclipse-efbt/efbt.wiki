@@ -38,5 +38,13 @@ cd birds_nest
 
 python manage.py runserver
 
+go to the website link shown, add /pybirdai to the link
+
+http://127.0.0.1:8000/pybirdai (don’t forget the /pybirdai at the end or you will see a 404 page not found error)
+
+Go through the steps in order on the webpage.
+
+Note that some steps take longer 2 -10 minutes. It is imprtant to let the step finish and not click on something else in the application while it is running. In futere we will add a progress bar and a pop-up message instructing users to wait.
+
 
 
