@@ -18,9 +18,7 @@ Currently the process is better tested with the Input Layer and so this is the d
 
 If you are using the LDM you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘ldm’
 
-## Step 2
-
-Setup environment:
+## Step 2 - Setup environment
 
 Install Python if not installed
 
