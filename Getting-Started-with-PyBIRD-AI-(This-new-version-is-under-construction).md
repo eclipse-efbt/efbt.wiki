@@ -47,7 +47,7 @@ Not that when there are multiple 'buttons' you should go through them in order.
 
 Note that some steps take longer 2 -10 minutes. It is imprtant to let the step finish and not click on something else in the application while it is running. In futere we will add a progress bar and a pop-up message instructing users to wait.
 
-When steps have completed you will se a message to say it is completed, you should then click 'back' in your browser to go back to see what is the next task to run. If you have run all the taks on a screen (e.g. hit all the buttons in turn) you should go back also. We will try to make this guidance more explicit in the user interface with explicit back buttons/links and breadcrumbs to show location in the flow of steps, and perhaps showing the last step that you run.
+When steps have completed you will see a message to say it is completed, you should then click 'back' in your browser to go back to see what is the next task to run. If you have run all the taks on a screen (e.g. hit all the buttons on a screen in turn) you should go back also. We will try to make this guidance more explicit in the user interface with explicit back buttons/links and breadcrumbs to show location in the flow of steps, and perhaps showing the last step that you run, or next step in the sequence.
 
 
 
