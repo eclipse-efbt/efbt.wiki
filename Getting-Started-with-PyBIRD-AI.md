@@ -11,7 +11,7 @@ git clone https://github.com/eclipse-efbt/efbt.git
 
 git checkout develop
 
-If using Github codespaces you can open the codespace from github for the develop branch
+If using Github codespaces you can open the codespace from github for the develop branch. Use a 4-core 16Gb machine type.
 
 Currently the process is better tested with the Input Layer and so this is the default. We recommend trying the Input Layer first.
 
