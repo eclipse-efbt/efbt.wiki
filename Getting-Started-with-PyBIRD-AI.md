@@ -44,6 +44,6 @@ http://127.0.0.1:8000/pybirdai (don’t forget the /pybirdai at the end or you w
 Go through the steps in order on the webpage.
 Not that when there are multiple 'buttons' you should go through them in order. 
 
-Note that some steps take longer 2 -10 minutes. 
+
 
 
