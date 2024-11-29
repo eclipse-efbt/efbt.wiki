@@ -50,6 +50,16 @@ member_hierarchy_node
 
 cube_relationship
 
+variable_mapping
+
+variable_mapping_item
+
+mapping_definition
+
+mapping_to_cube
+
+
+
 
 We can find this information in the bird website meta data download page at https://bird.ecb.europa.eu/cm
 
