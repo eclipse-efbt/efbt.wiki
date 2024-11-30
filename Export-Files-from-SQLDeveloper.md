@@ -32,7 +32,7 @@ DM_Attributes.csv
 
 DM_Relations.csv
 
-DM_Mapping.csv
+DM_Mappings.csv
 
 the subset we use if using the Enriched Input Layer is as follows:
 
