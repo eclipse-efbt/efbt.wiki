@@ -21,7 +21,7 @@ If you are using the LDM as input as opposed to the Enriched Input Layer (which 
 
 Install Python if not installed
 
-Install an editor (tested with VSCode on windows and Github codespaces which is VSCode on Linux in the cloud in a web-browser)……current paths in the code should work well in Github codespaces Github codespaces  but can be a bit slow compared to a good local development machine.
+Install an editor (tested with VSCode on windows and Github codespaces which is VSCode on Linux in the cloud in a web-browser)
 
 Run these commands in the terminal:
 
