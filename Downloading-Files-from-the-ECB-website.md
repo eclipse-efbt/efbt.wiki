@@ -26,6 +26,8 @@ variable
 
 variable_set_enumeration
 
+member_mapping
+
 member_mapping_item
 
 axis
