@@ -15,7 +15,7 @@ If using Github codespaces you can open the codespace directly from the github p
 
 Currently the process is better tested with the Input Layer and so this is the default. We recommend trying the Input Layer first.
 
-If you are using the LDM you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘ldm’
+If you are using the LDM as input as opposed to the Enriched Input Layer (which is the default) then you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘ldm’
 
 ## Step 2 - Setup environment
 
