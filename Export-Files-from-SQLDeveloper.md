@@ -6,7 +6,7 @@ You can get the SQLDeveloper version of the BIRD Content sectionof the 'About BI
 
 Extract the files from the downloaded zip file into  to a local directory.
 
-Download and start the Oracle SQLdeveloper tool from https://www.oracle.com/uk/database/sqldeveloper/
+Download and start the Oracle SQLdeveloper tool from https://www.oracle.com/uk/database/sqldeveloper/   choose 'download SQLDeveloper' not 'download SQLDeveloper Data Modeler'
 
 Open the datamodel by choosing file->data modeler->open and choose the dmd file from the unzipped content.
 
