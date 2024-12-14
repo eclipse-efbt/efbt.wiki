@@ -22,9 +22,9 @@ Joins can be represented using the SMCubes Information Model with two concepts:
 
 In SMCubes, the concept of "cubes" can be considered analogous to tables, which may be more familiar to some users.
 
-The Input Layer of BIRD, or the Logical Data Model (LDM) of BIRD, is essentially a set of cubes with specific relationships.
+The Input Layer of BIRD, or the Logical Data Model (LDM) of BIRD, is essentially a set of cubes with specific relationships, they can be navigated with the BIRD website.
 
-BIRD also contains a set of Output Layers (e.g., one per FINREP report), which are also considered cubes.
+BIRD also contains a set of Output Layers (e.g., one per FINREP report), which are also considered cubes. For a single report templatye they show the subset of columns that are specifically required as a source for filters for that specific report, for example CARRYNG_AMNT,INSTTNTNL_SCTR,HLD_SL_INDCR and some others are needed for the Finrep F05.01 report.
 
 These cubes are all navigable on the BIRD website and can also be downloaded as CSV files from the Metadata Extracts section of the website. These CSV files adhere to the SMCubes Information Model.
 
@@ -60,13 +60,13 @@ This approach also allows incremental ETL and testing. We can first choose just 
 
 ### **How Do We Visualize Those Joins Pre-Execution?**
 
-Each join has one product and one report associated with it. It is easy to visualize the metadata of this. We implemented this in a previous desktop version of Eclipse Free BIRD Tools written in Java.
+Each join has one product and one report associated with it. It is easy to visualize the metadata of this. We implemented this same methpdodolgy in a previous desktop version of Eclipse Free BIRD Tools written in Java, we show here how it visualised the join for the F05.01 report realted to the non-negotiable bonds product (Non Negotiable Bonds are treated as Loans in Finrep and so required to be treated in the Finrep report F05.01  as 'term loans')
 
 ---
 
 ### **How Do We Visualize Those Joins Post-Execution?**
 
-After executing joins, it is important to visualize and navigate the data lineage of the numbers. This data lineage is crucial for banks, as it helps answer questions like, "Why is the number in this report cell so high?" The ability to show data lineage has always been considered a primary requirement in PyBIRDAI and previous versions of Eclipse Free BIRD Tools. This requirement drives the model of computation. We can visualize both the attribute lineage (pre-runtime) and data lineage (post-execution) as demonstrated in this video. We call the results of each join a "slice" since they are added together. The video is slightly out of date, as it shows one slice for loans and advances, but we now consider it better to split loans and advances into separate products (e.g., credit card debt, financial leases, other term loans).
+After executing joins, it is important to visualize and navigate the data lineage of the numbers. This data lineage is crucial for banks, as it helps answer questions like, "Why is the number in this report cell so high?" The ability to show data lineage has always been considered a primary requirement in PyBIRDAI and previous versions of Eclipse Free BIRD Tools. This requirement drives the model of computation. We can visualize both the attribute lineage (pre-runtime) and data lineage (post-execution) as demonstrated in this video. We call the results of each join a "slice" since they are added together. The video is slightly out of date, as it shows one slice for loans and advances, but we now consider it better to split loans and advances into separate products (e.g., credit card debt, financial leases, other term loans). https://www.youtube.com/watch?v=fN219efkOF4
 
 ---
 
