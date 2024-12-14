@@ -44,7 +44,7 @@ In PyBIRDAI, for template-based reports like FINREP, we make one join per produc
 
 For each template, we look at the products it reports upon. For example, F01.01 reports on loans and advances, debt securities, goodwill, and many other products. In F05.01, we see that loans and advances are broken down into more detailed products like credit card debt, financial leases, other term loans, etc.
 
-For each report, we make one join for each product used in the report. The result of each join follows the strict, concise structure of the output layer of the report, so they can be joined together.
+For each report, we make one join for each product used in the report. The result of each join follows the strict, concise structure of the output layer of the report, so they can be unioned together.
 
 ---
 
