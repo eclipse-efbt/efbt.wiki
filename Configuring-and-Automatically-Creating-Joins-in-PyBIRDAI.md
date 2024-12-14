@@ -1,6 +1,4 @@
-### Tutorial: Configuring and Automatically Creating Joins in PyBIRDAI
-
-#### **Introduction**
+### **Introduction**
 
 In PyBIRDAI, we use a computational model for executable transformations, meaning that we generate actionable steps or procedures from metadata to transform data according to BIRD's specifications. This approach ensures that transformations are consistent, repeatable, and aligned with the structured framework of BIRD.
 
