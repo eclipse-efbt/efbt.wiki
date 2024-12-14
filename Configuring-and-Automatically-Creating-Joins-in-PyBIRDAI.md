@@ -84,7 +84,7 @@ The technical implementation of each join in Python is auto-created for us in th
 
 ### **How Do We Automatically Create Those Joins from Output Layers and Input Layers?**
 
-A process called gap analysis automatically identifies how the items required in the output layers can be found by joining specific items in the input layer (LDM). This automated process achieves about 90% accuracy but requires some checking and revising, which we can do in the PyBIRDAI user interface. This process automatically creates the Cube Links and Cube Structure Item Links.
+PyBIRDAI  has an automated join creation process which automatically identifies how the items required in the output layers can be found by joining specific items in the input layer (LDM). This automated process achieves about 90% accuracy but requires some checking and revising, which we can do in the PyBIRDAI user interface. This process automatically creates the Cube Links and Cube Structure Item Links.
 
 ---
 
