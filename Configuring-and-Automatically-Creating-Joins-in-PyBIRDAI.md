@@ -60,7 +60,7 @@ This approach also allows incremental ETL and testing. We can first choose just 
 
 ### **How Do We Visualize Those Joins Pre-Execution?**
 
-Each join has one product and one report associated with it. It is easy to visualize the metadata of this. We implemented this same methpdodolgy in a previous desktop version of Eclipse Free BIRD Tools written in Java, we show here how it visualised the join for the F05.01 report realted to the non-negotiable bonds product (Non Negotiable Bonds are treated as Loans in Finrep and so required to be treated in the Finrep report F05.01  as 'term loans')
+Each join has one product and one report associated with it. It is easy to visualize the metadata of this. We implemented this same methpdodolgy in a previous desktop version of Eclipse Free BIRD Tools written in Java, we show here how it visualised the join for the F05.01 report realted to the non-negotiable bonds product (Non Negotiable Bonds are treated as Loans in Finrep and so required to be treated in the Finrep report F05.01  as 'term loans'). We see that above it has all the columns from the output layer cube for F05.01 , and displays lines of lineage showing  how to get each of these columns from the BIRD input layer tables.
 
  ![non_negotiable_bonds_attribute_lineage](https://github.com/eclipse-efbt/efbt/blob/develop/org.eclipse.efbt.wiki_images/non_negotiable_bonds_attribute_lineage.jpg)
 
