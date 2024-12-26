@@ -34,6 +34,8 @@ DM_Relations.csv
 
 DM_Mappings.csv
 
+DM_Classification_Types.csv
+
 the subset we use if using the Enriched Input Layer is as follows:
 
 DM_Domains.csv
