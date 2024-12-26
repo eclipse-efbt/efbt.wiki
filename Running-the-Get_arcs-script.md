@@ -43,6 +43,6 @@ Copy the resulting comma separated results from the output log message
 
 Remove the time stamps (It runs so quick that they are mostly the same, so you can do replace in Notepad)
 
-Save this as arcs.csv in the resources directory
+Save this as arcs.csv in the same place as where you stored the LDM csv files exported from SQLDeveloper ( as described here https://github.com/eclipse-efbt/efbt/wiki/Export-Files-from-SQLDeveloper)
 
 
