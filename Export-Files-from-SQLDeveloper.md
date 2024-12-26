@@ -57,3 +57,5 @@ DM_ForeignKeys.csv
 Note that although these are in csv format, they may not all be in csv utf-8 format.
 
 For each file you should open it in Excel and “save as” with the same name, specifically choosing CSV UTF-8 as the file format. When ypou open the file you may get a pop-up message asking if you want to convert the format, you should choose 'No'
+
+After this, if you are using the files to configure PyBIRD AI, and if you are using the LDM files, you will want to get the arcs.csv file describing the disjoint subtypes on BIRD, this can be recieved by following the instructions at https://github.com/eclipse-efbt/efbt/wiki/Running-the-Get_arcs-script
