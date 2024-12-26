@@ -7,6 +7,8 @@ It should be run from within the transformations window of SQL Developer.
 
 Note that it appears that SQLDeveloper requires Java 11, particularly when running scripts. You can make SQLDeveloper use Java 11 by setting the JAVA_HOME environment variable to point to your Java 11 installation. 
 
+Note that the latest version of SQLDeveloper requires Java 17, so to use this script it appears that youmust be running  alsightly older version of SQLDeveloper such as version 23.11 available at https://www.oracle.com/tools/downloads/sqldev-downloads-2311.html
+
 
 ## Steps
 
