@@ -1,6 +1,6 @@
 # Getting Started with PyBIRD AI 
 
-Note that there is also a video tutorial that goes through these steps and further steps guided by the application in order to make a BIRD implementation with a database and executable transformation rules at https://www.youtube.com/playlist?list=PLsfY4jY5qjfanjEzO4Tm5KQCPdn-kHa27 . This tutorial very slightly out of date as it shows using the BIRD input layer, wheras the LDM is the default choice for datamodel currently. otherwise it is still completely relevant.
+Note that there is also a video tutorial that goes through these steps and further steps guided by the application in order to make a BIRD implementation with a database and executable transformation rules at https://www.youtube.com/playlist?list=PLsfY4jY5qjfanjEzO4Tm5KQCPdn-kHa27 . This tutorial is very slightly out of date as it shows using the BIRD input layer, whereas the LDM is the default choice for datamodel currently. Otherwise the tutorial is still completely relevant.
 
 ## Step 1
 
