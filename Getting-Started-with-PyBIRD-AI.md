@@ -1,6 +1,6 @@
 # Getting Started with PyBIRD AI 
 
-Note that there is also a video tutorial that goes through these steps and further steps guided by the application in order to make a BIRD implementation with a database and executable transformation rules at https://www.youtube.com/playlist?list=PLsfY4jY5qjfanjEzO4Tm5KQCPdn-kHa27
+Note that there is also a video tutorial that goes through these steps and further steps guided by the application in order to make a BIRD implementation with a database and executable transformation rules at https://www.youtube.com/playlist?list=PLsfY4jY5qjfanjEzO4Tm5KQCPdn-kHa27 . This tutorial very slightly out of date as it shows using the BIRD input layer, wheras the LDM is the default choice for datamodel currently. otherwise it is still completely relevant.
 
 ## Step 1
 
@@ -14,9 +14,9 @@ git checkout develop
 
 If using Github codespaces you can open the codespace directly from the github page after choosing the develop branch. 
 
-Currently the process is better tested with the Input Layer and so this is the default. We recommend trying the Input Layer first.
+Currently the process is better tested with the BIRD LDM and so this is the default. We recommend trying the BIRD LDM first.
 
-If you are using the LDM as input as opposed to the Enriched Input Layer (which is the default) then you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘ldm’
+If you are using the Enriched Input Layer as opposed to the BIRD LDM  (which is the default) then you should change the variable ldm_or_il  in the file birds_nest\pybirdai\context\context.py  to equal ‘il’
 
 ## Step 2 - Setup environment
 
