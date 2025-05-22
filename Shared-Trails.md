@@ -116,30 +116,31 @@ AORTA is a format for defining tests or worked examples that trace cell-level li
 To illustrate  trails work, we condsider an examle of tests as trails, but the anlogy applies to all uses of trials.
 imagine a sinlge trail as mapping a simple walking route through a park, or driving through a city:
 
-1.	Define the Path
+### 1.	Define the Path
 
 You start at the main entrance (Point A) and follow a series of signs, paths, and landmarks until you exit at the park gate (Point B).
 
 ![a_frankfurt_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frankfurt_trail.png)
 
-o	Each step—turn at the fountain, follow the riverbank, cross the bridge—acts like one calculation/function in a data trail.
+Each step—turn at the fountain, follow the riverbank, cross the bridge—acts like one calculation/function in a data trail.
 You could imagine also navigating one simple path from a to b in a city with many many streets like follows:
  
-2.	Record Each Step
+###  2.	Record Each Step
 
 By noting down each instruction in order—"From the entrance, walk 200 m to the fountain; turn right and follow the river for 150 m; cross the bridge and exit at the gate"—you create a test that anyone can follow and verify.
 
-3.	Isolate Local Knowledge
+### 3.	Isolate Local Knowledge
 
 The route encapsulates the local details (park layout, landmarks) without requiring you to know the entire city. Similarly, a data trail test captures the specific calculation logic without exposing every formula in the full report.
 
-4.	Enable Shared Understanding
+### 4.	Enable Shared Understanding
 
-o	Like a detailed map, tests serve as a common reference for analysts, developers, and auditors.
+Like a detailed map, tests serve as a common reference for analysts, developers, and auditors.
 
-o	They focus discussions on a single, well-defined scenario—just as you’d discuss one path through the park rather than the whole city’s roads.
+They focus discussions on a single, well-defined scenario—just as you’d discuss one path through the park rather than the whole city’s roads.
 
-5.	Combine into a Roadmap
+### 5.	Combine into a Roadmap
+
 If every expert shared their favorite park route, you’d build a comprehensive network of paths. In Shared Trails, each test contributes to a library of examples (AORTA files) that together form a complete roadmap of calculation scenarios linked to regulatory requirements. 
 
 Consider for example that a cyclist made this by turning GPS on during his bike journeys. 
@@ -150,13 +151,13 @@ Imagine if every regulatory expert in London mapped their daily commute (probabl
 
 
 
-6.	Support Collaboration and Automation
+### 6.	Support Collaboration and Automation
 
-o	Analysts define tests in AORTA format.
+Analysts define tests in AORTA format.
 
-o	Developers implement code to satisfy those tests following the practices of CoCaLiMo, 
+Developers implement code to satisfy those tests following the practices of CoCaLiMo, 
 
-o	Auditors and regulators can compare resulting trails to expected ones to tests to confirm compliance.
+Auditors and regulators can compare resulting trails to expected ones to tests to confirm compliance.
 
 This travel-comparison analogy shows how Shared Trails turns complex calculations into clear, executable tests, fostering transparency, consistency, and teamwork.
 
