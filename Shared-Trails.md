@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Eclipse Free BIRD Tool follows an approach we call the ‘shared trails’ approach whioch produces exceptional lineage
+Eclipse Free BIRD Tools follows an approach we call the ‘shared trails’ approach whioch produces exceptional lineage
 
 The Shared Trails approach offers a clear, interactive way to trace how data and metadata flow through calculations—from input tables all the way to the final report. By treating each calculation path as a “trail,” users can zoom in on individual steps for debugging, validation, or compliance checks.
 To enforce the shared trail approach we use a methodology we call CaCaLiMo (Collaborative Calculation Lineage Model)
