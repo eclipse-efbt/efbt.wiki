@@ -83,9 +83,11 @@ A high-level process map groups related calculation functions into subprocesses.
 
 ![a_bpmn_frrtb](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_bpmn_frrtb.png)
 
-Note that we can link hee from any box (including the high level processes) to a section of regulation.
+Note that we can link here from any box (including the high level processes) to a section of regulation such as the CRR.
 
-Note that this process/subprocess diagram does not drive the calculation flow but rather it gives an overview of the functions grouped into useful groupings to aid understanding and allow users to compare the processes to their understanding of regulation. Complex regulations like COREP are normally  understood and described as  a sub process model. For example  credit risk is a sub process of Corep, standard approach to credit risk is a subset of credit risk, simplified approach to credit risk is a subset of the standard approach to credit risk,  risk weigh substitution process is a subset of credit risk simplified approach etc. 
+Note that this process/subprocess diagram does not drive the calculation flow but rather it gives an overview of the functions grouped into useful groupings to aid understanding and allow users to compare the processes to their understanding of regulation. 
+
+Complex regulations like COREP are normally  understood and described as  a sub process model. For example  credit risk is a sub process of Corep, standard approach to credit risk is a subset of credit risk, simplified approach to credit risk is a subset of the standard approach to credit risk,  risk weigh substitution process is a subset of credit risk simplified approach etc. 
 
 ## Standards and Models
 
@@ -160,7 +162,7 @@ This travel-comparison analogy shows how Shared Trails turns complex calculation
 
 ## Change Management
 
-When we consider a system as superposition of man trails, we can then compare two releases and find that 95% of the trials are the same and then focus on which changed.
+When we consider a system as superposition of trails, we can then compare two releases and find that 95% of the trials are the same and then focus on which changed.
 
 ## Avoiding Entanglement
 
