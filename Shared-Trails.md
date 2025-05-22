@@ -149,7 +149,7 @@ Consider for example that a cyclist made this by turning GPS on during his bike 
 
 ![a_london_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_london_trail.png)
 
-Imagine if every regulatory expert in London mapped their daily commute (probably to the Square Mile) or their daily commute, or  through there daily commute throught complex regulatory processing then the result would be a roadmap which contains the full complexity of the roadmap between points of interest (report cells and data) but is still decomposable to simple individual journeys that can be discussed in isolation.
+Imagine if every regulatory expert in London mapped their daily commute , or their daily commute  through complex regulatory processing, then the result would be a roadmap which contains the full complexity of the roadmap between points of interest (report cells and data) but is still decomposable to simple individual journeys that can be discussed in isolation.
 
 
 
