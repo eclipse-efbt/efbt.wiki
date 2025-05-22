@@ -52,7 +52,7 @@ full view - data trail (best seen in the video)
 and also a side view which shows row lineage:
  
 
-!https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_row_lineage.png
+![a_frtb_row_lineage.](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_row_lineage.png)
 
 ## Key Benefits
 
