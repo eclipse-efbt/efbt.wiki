@@ -115,8 +115,8 @@ AORTA is a format for defining tests or worked examples that trace cell-level li
 
 ## A Travel Analogy for Trails
 
-To illustrate  trails work, we condsider an examle of tests as trails, but the anlogy applies to all uses of trials.
-imagine a sinlge trail as mapping a simple walking route through a park, or driving through a city:
+To illustrate how trails work, we consider an example of tests as trails, but the anlogy applies to all uses of trials.
+imagine a singee trail as mapping a simple walking route through a park, or driving through a city:
 
 ### 1.	Define the Path
 
