@@ -16,11 +16,11 @@ A trail represents the lineage of a single calculation or data point. It can tak
 Metadata trails detail the dependencies among functions and their inputs used to compute a report cell, much like excel formulas specify their inputs. 
 We show an example here of  a made-up process, Each box at the bottom represents a regulatory report cell linked to input data at the top through metadata trails.  
 
-[a_meta_data_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_meta_data_trail.png)
+![a_meta_data_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_meta_data_trail.png)
 
 Below we show a  focused view of one trail showing step-by-step dependencies for a single data point, it is found by just following all the lines from the datapoint.
 
-[a_meta_data_trail_greyed](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_meta_data_trail_greyed.png)
+![a_meta_data_trail_greyed](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_meta_data_trail_greyed.png)
  
 Because Shared Trails treats transformations as pure functions under CoCaLiMo, you can extract this trail as executable code—ideal for targeted debugging and validation. 
 
@@ -30,29 +30,29 @@ We still show all the information from other trails here greyed out, highlightin
 
 Data trails record the actual values produced at each step of a calculation when the system is populated with real data. We show 2 examples below  from COREP, and highlight the similarity to Excel processing by showing the excel formula link arrows. These data trails can be output from a  working system, or can be provided by business experts as expected results to guide implementations, thay re paricularly useful for multistep processes like those we see in market risk (e.g FRTB) or credit risk processing :   
 
-[a_frtb_excel](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_excel.png)
+![a_frtb_excel](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_excel.png)
 
 
-[a_frtb_credit_risk](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_credit_risk.png)
+![a_frtb_credit_risk](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_credit_risk.png)
 
 We also note that in a 3D visualisation we can show both meta data trails and data trails at the same time, we show here one for Finrep
  
-[afinrep1](afinrep1)
+![afinrep1](afinrep1)
 
 with a videp link here: https://youtu.be/PeBMP-O_uvc
 
 and one for FRTB , the full video is here https://www.youtube.com/watch?v=ZN3Cvrv6T8U , and below we show the top view (meta data trail)
  
-[a_frtb_meta_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_meta_data_lineage.png)
+![a_frtb_meta_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_meta_data_lineage.png)
 
 full view - data trail (best seen in the video)
 
-[a_ffrtb_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_ffrtb_data_lineage.png)
+![a_ffrtb_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_ffrtb_data_lineage.png)
 
 and also a side view which shows row lineage:
  
 
-https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_row_lineage.png
+!https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_row_lineage.png
 
 ## Key Benefits
 
@@ -84,7 +84,7 @@ This hierarchical approach helps regulatory analysts move smoothly from an overv
 
 A high-level process map groups related calculation functions into subprocesses. From here, analysts can drill down into any subprocess to view its metadata trail, sub processes and super processes can be linked linked to regulatory requirements, so we can link to high level part of regulation like 'Risk Class Processing' or low level like 'GIRR delta risk weight'. Fro example:
 
-[a_bpmn_frrtb](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_bpmn_frrtb.png)
+![a_bpmn_frrtb](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_bpmn_frrtb.png)
 
 
 Noe that this process/subprocess diagram does not drive the calculation bit rather gives an overview of the functions grouped into useful groupings to aid understanding and allow users to compare the processes to their understanding of regulation which normally is understood and described as  a sub process model. For example  credit risk is a sub process of Corep, standard approach to credit risk is a subset of credit risk, simplified approach to credit risk is a subset of the standard approach to credit risk,  risk weigh substitution process is a subset of credit risk simplified approach etc. 
@@ -122,7 +122,7 @@ To illustrate how tests as trails work, imagine mapping a simple walking route t
 
 You start at the main entrance (Point A) and follow a series of signs, paths, and landmarks until you exit at the park gate (Point B).
 
-[a_frankfurt_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frankfurt_trail.png)
+![a_frankfurt_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frankfurt_trail.png)
 
 o	Each step—turn at the fountain, follow the riverbank, cross the bridge—acts like one calculation/function in a data trail.
 You could imagine also navigating one simple path from a to b in a city with many many streets like follows:
@@ -146,7 +146,7 @@ If every expert shared their favorite park route, you’d build a comprehensive 
 
 Consider for example that a cyclist made this by turning GPS on during his bike journeys. 
 
-[a_london_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_london_trail.png)
+![a_london_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_london_trail.png)
 
 Imagine if every regulatory expert in London mapped their daily commute (probably to the Square Mile) or their daily commute, or  through there daily commute throught complex regulatory processing then the result would be a roadmap which contains the full complexity of the roadmap between points of interest (report cells and data) but is still decomposable to simple individual journeys that can be discussed in isolation.
 
