@@ -4,7 +4,7 @@
 
 Eclipse Free BIRD Tools follows an approach we call the ‘shared trails’ approach whioch produces exceptional lineage
 
-The Shared Trails approach offers a clear, interactive way to trace how data and metadata flow through calculations—from input tables all the way to the final report. By treating each calculation path as a “trail,” users can zoom in on individual steps for debugging, validation, or compliance checks.
+The Shared Trails approach offers a clear, interactive way to trace how data and metadata flow through calculations—from input tables all the way to the final report. By treating each calculation path as a “trail” users can zoom in on individual steps for debugging, validation, or compliance checks.
 To enforce the shared trail approach we use a methodology we call CaCaLiMo (Collaborative Calculation Lineage Model)
 
 ## What Is a Trail?
@@ -14,7 +14,7 @@ A trail represents the lineage of a single calculation or data point. It can tak
 ### Metadata trails
 
 Metadata trails detail the dependencies among functions and their inputs used to compute a report cell, much like excel formulas specify their inputs. 
-We show an example here of  a made-up process, Each box at the bottom represents a regulatory report cell linked to input data at the top through metadata trails.  
+We show an example here of  a made-up process, each box at the bottom represents a regulatory report cell linked to input data at the top through metadata trails.  
 
 ![a_meta_data_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_meta_data_trail.png)
 
@@ -28,24 +28,21 @@ We still show all the information from other trails here greyed out, highlightin
 
 ### Data trails
 
-Data trails record the actual values produced at each step of a calculation when the system is populated with real data. We show 2 examples below  from COREP, and highlight the similarity to Excel processing by showing the excel formula link arrows. These data trails can be output from a  working system, or can be provided by business experts as expected results to guide implementations, thay re paricularly useful for multistep processes like those we see in market risk (e.g FRTB) or credit risk processing :   
+Data trails record the actual values produced at each step of a calculation when the system is populated with real data. We show an  examples below  from COREP for one part of FRTB MArket Risk, and highlight the similarity to Excel processing by showing the excel formula link arrows. These data trails can be output from a  working system, or can be provided by business experts as expected results to guide implementations, thay are paricularly useful for multistep processes like those we see in market risk (e.g FRTB) or credit risk processing :   
 
 ![a_frtb_excel](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_excel.png)
-
-
-![a_frtb_credit_risk](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_credit_risk.png)
 
 We also note that in a 3D visualisation we can show both meta data trails and data trails at the same time, we show here one for Finrep
  
 ![finrep_1](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/finrep_1.png)
 
-with a videp link here: https://youtu.be/PeBMP-O_uvc
+with a video link here: https://youtu.be/PeBMP-O_uvc
 
-and one for FRTB , the full video is here https://www.youtube.com/watch?v=ZN3Cvrv6T8U , and below we show the top view (meta data trail)
+and we also show one for FRTB , the full video is here https://www.youtube.com/watch?v=ZN3Cvrv6T8U , and below we show the top view (meta data trail)
  
 ![a_frtb_meta_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frtb_meta_data_lineage.png)
 
-full view - data trail (best seen in the video)
+a full view - data trail (best seen in the video)
 
 ![a_ffrtb_data_lineage](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_ffrtb_data_lineage.png)
 
@@ -82,15 +79,13 @@ Shared Trails also links calculation functions to regulatory text or business re
 
 This hierarchical approach helps regulatory analysts move smoothly from an overview to granular details.
 
-A high-level process map groups related calculation functions into subprocesses. From here, analysts can drill down into any subprocess to view its metadata trail, sub processes and super processes can be linked linked to regulatory requirements, so we can link to high level part of regulation like 'Risk Class Processing' or low level like 'GIRR delta risk weight'. Fro example:
+A high-level process map groups related calculation functions into subprocesses. From here, analysts can drill down into any subprocess to view its metadata trail, sub processes and super processes can be linked linked to regulatory requirements, so we can link to high level part of regulation like 'Risk Class Processing' or low level like 'GIRR delta risk weight'. For example:
 
 ![a_bpmn_frrtb](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_bpmn_frrtb.png)
 
+Note that we can link hee from any box (including the high level processes) to a section of regulation.
 
-Noe that this process/subprocess diagram does not drive the calculation bit rather gives an overview of the functions grouped into useful groupings to aid understanding and allow users to compare the processes to their understanding of regulation which normally is understood and described as  a sub process model. For example  credit risk is a sub process of Corep, standard approach to credit risk is a subset of credit risk, simplified approach to credit risk is a subset of the standard approach to credit risk,  risk weigh substitution process is a subset of credit risk simplified approach etc. 
-
-
-
+Note that this process/subprocess diagram does not drive the calculation flow but rather it gives an overview of the functions grouped into useful groupings to aid understanding and allow users to compare the processes to their understanding of regulation. Complex regulations like COREP are normally  understood and described as  a sub process model. For example  credit risk is a sub process of Corep, standard approach to credit risk is a subset of credit risk, simplified approach to credit risk is a subset of the standard approach to credit risk,  risk weigh substitution process is a subset of credit risk simplified approach etc. 
 
 ## Standards and Models
 
@@ -102,7 +97,7 @@ CoCaLiMo  is a functional, data-transformation framework inspired by functional 
 
 CoCaLiMo enforces a standardized trail structure and  treats transformations as pure data-set–to–data-set functions (similar to Apache Spark or Python Pandas).
 
-Code that follows this pattern can be run by a simple Orchestrator such as the 100 line Python Orchestrator here https://github.com/eclipse-efbt/efbt/blob/develop/birds_nest/pybirdai/process_steps/pybird/orchestration.py
+Code that follows this pattern can be run by a simple Orchestrator such as the 100 line Python Orchestrator here at https://github.com/eclipse-efbt/efbt/blob/develop/birds_nest/pybirdai/process_steps/pybird/orchestration.py
 
 ### RPMN (regulatory Process Modelling Notation)
 
@@ -112,11 +107,12 @@ RPMN is a small subset of the BPMN standard (called BPMN Lite) with a small exte
 
 ### AORTA (An Open Regulatory Testing Architecture)
 
-AORTA is a format for defining tests or worked examples that trace cell-level lineage. Programs follwing the CoCaLiMo approach can export worked examples in AORTA format. Simlarly we can tranlsate from Excel tests as requirements in a standard format and create AORTA files 
+AORTA is a format for defining tests or worked examples that trace cell-level lineage. Programs following the CoCaLiMo approach can export worked examples in AORTA format. Simlarly we can tranlsate from Excel tests as requirements in a standard format and create AORTA files 
 
-## A Travel-Comparison Analogy for Trails
+## A Travel Analogy for Trails
 
-To illustrate how tests as trails work, imagine mapping a simple walking route through a park, or driving through a city:
+To illustrate  trails work, we condsider an examle of tests as trails, but the anlogy applies to all uses of trials.
+imagine a sinlge trail as mapping a simple walking route through a park, or driving through a city:
 
 1.	Define the Path
 
