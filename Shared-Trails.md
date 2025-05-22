@@ -37,7 +37,7 @@ Data trails record the actual values produced at each step of a calculation when
 
 We also note that in a 3D visualisation we can show both meta data trails and data trails at the same time, we show here one for Finrep
  
-![afinrep1](afinrep1)
+![finrep_1](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/finrep_1.png)
 
 with a videp link here: https://youtu.be/PeBMP-O_uvc
 
