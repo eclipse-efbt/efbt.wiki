@@ -177,7 +177,7 @@ By isolating calculations into independent trails, with only essential points of
 
 ## Conclusion
 
-By modelling calculations as Shared Trails, organizations gain transparent, testable, and maintainable lineage for both metadata and data which can be broken doen into bitesized concise trails. 
+By modelling calculations as Shared Trails, organizations gain transparent, testable, and maintainable lineage for both metadata and data which can be broken down into bitesized concise trails. 
 
 This approach enhances debugging, compliance, and collaboration across business analysts, developers, testers and regulators.
 
