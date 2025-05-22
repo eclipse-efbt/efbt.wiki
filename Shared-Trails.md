@@ -122,10 +122,10 @@ imagine a singee trail as mapping a simple walking route through a park, or driv
 
 You start at the main entrance (Point A) and follow a series of signs, paths, and landmarks until you exit at the park gate (Point B).
 
-![a_frankfurt_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frankfurt_trail.png)
-
 Each step—turn at the fountain, follow the riverbank, cross the bridge—acts like one calculation/function in a data trail.
-You could imagine also navigating one simple path from a to b in a city with many many streets like follows:
+You could imagine also navigating one simple path from A to B in a city with many many streets like follows:
+
+![a_frankfurt_trail](https://github.com/eclipse-efbt/efbt/blob/master/org.eclipse.efbt.wiki_images/a_frankfurt_trail.png)
  
 ###  2.	Record Each Step
 
