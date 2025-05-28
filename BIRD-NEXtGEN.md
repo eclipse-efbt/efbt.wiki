@@ -6,7 +6,7 @@
 
 ## 1. Introduction
 
-BIRD NEXtGen streamlines the creation of BIRD generation rules—those that convert data from the Enriched Logical Data Model (ELDM) or the Enriched Input Layer (EIL) into:
+BIRD NEXtGEN streamlines the creation of BIRD generation rules—those that convert data from the Enriched Logical Data Model (ELDM) or the Enriched Input Layer (EIL) into:
 
 - Populated report cells (e.g., FINREP templates).
 - Submission-ready datasets (e.g., AnaCredit/IREF).
