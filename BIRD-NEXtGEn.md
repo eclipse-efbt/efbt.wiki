@@ -58,8 +58,8 @@ Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD T
 
 ## 5. Output Artifacts
 
-- **SMCubes Output Layer Cubes** with structure items ready for cell-level refinement.
 - **SMCubes Combinations** per datapoint—template datapoints expressed in SDD terms.
+- **SMCubes Output Layer Cubes** with structure items ready to be used by the generated combinations.
 - **SMCubes Cube Links** mapping cubes to ELDM/EIL tables (lineage overview).
 - **SMCubes Item Links** mapping cube columns to ELDM/EIL attributes (detailed lineage).
 - **Join Specifications** for ELDM/EIL tables, ready for final optimization.
@@ -69,7 +69,7 @@ Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD T
 ## 6. Benefits and Flexibility
 
 - **High Quality Lineage:** Leveraging ELDM’s detailed semantics yields precise links and code.
-- **Fallback to EIL:** Automatically translate ELDM-based mappings to work on EIL when needed.
+- **LDM to EIL tranlation:** Can Automatically translate ELDM-based mappings to work on EIL.
 - **Reduced Manual Effort:** Accelerates development by generating the bulk of transformation logic, while keeping the process transparent and customizable.
 
 ---
