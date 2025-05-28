@@ -23,7 +23,8 @@ By automating template analysis, attribute matching, and join definition, BIRD N
 4. **SDD hierarchies:** parent/child relationships of SDD members.
 5. **Join configuration:** high-level definitions for target products (e.g., credit card debt).
 
-Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD Tools, giving maximum flexibilty.
+Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD Tools, giving maximum flexibilty to contribute your requirments and fixes, while still using the official formats of BIRD.
+
 ---
 
 ## 3. Core Concepts: SMCubes as BIRD’s Language
