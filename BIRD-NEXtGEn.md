@@ -44,7 +44,7 @@ Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD T
 
 2. **Attribute Matching**
 
-   - For each `cube_structure_item` in an output layer cube (e.g., FINREP F01.01), BIRD NEXtGen scans ELDM/EIL attributes with matching domains and compatible value sets (SDD subdomains). It selects the most accurate attribute per product and flags any duplicates for review.
+   - For each cube structure item in an output layer cube (e.g., FINREP F01.01), BIRD NEXtGen scans ELDM/EIL attributes with matching domains and compatible value sets (SDD subdomains). It selects the most accurate attribute per product and flags any duplicates for review.
 
 3. **Join Definition**
 
