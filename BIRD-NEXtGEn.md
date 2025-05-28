@@ -17,12 +17,13 @@ By automating template analysis, attribute matching, and join definition, BIRD N
 
 ## 2. Inputs to BIRD NEXtGen
 
-1. **BIRD ELDM or Enriched Input Layer** (EIL), built on the SDD dictionary.
+1. **BIRD ELDM or Enriched Input Layer** (EIL), as exports from the SQLDeveloper modelling tool.
 2. **EBA-annotated templates** in SMCubes format.
 3. **Dimension mappings:** links between EBA dimensions/members and SDD dimensions/members.
 4. **SDD hierarchies:** parent/child relationships of SDD members.
 5. **Join configuration:** high-level definitions for target products (e.g., credit card debt).
 
+Note that all these inputs are editable with SQLDeveloper or Eclipse Free BIRD Tools, giving maximum flexibilty.
 ---
 
 ## 3. Core Concepts: SMCubes as BIRD’s Language
