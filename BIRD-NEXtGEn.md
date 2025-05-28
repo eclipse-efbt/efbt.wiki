@@ -11,7 +11,7 @@ BIRD NEXtGen streamlines the creation of BIRD generation rules—those that conv
 - Populated report cells (e.g., FINREP templates).
 - Submission-ready datasets (e.g., AnaCredit/IREF).
 
-By automating template analysis, attribute matching, and join definition, BIRD NEXtGen delivers approximately 95% of the required Python code—highlighting only a handful of areas for minor, user-guided tweaks.
+By automating template analysis, attribute matching, and join definition, BIRD NEXtGen delivers approximately 98% of the required Python code—highlighting only a handful of areas for minor, user-guided tweaks.
 
 ---
 
