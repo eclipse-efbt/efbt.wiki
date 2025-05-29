@@ -1,6 +1,6 @@
 # BIRD NEXtGEN – Automated Generation of BIRD Transformation Rules
 
-**BIRD NEXtGen** (Next Generation Executable Generator) automatically transforms EBA-annotated templates into Python code that runs on the BIRD data model. It generates executable transformation rules that map input data to report-ready cells.
+**BIRD NEXtGEN** (a generator of  **Ex**ecutable **Gen**eration Transformation rules) automatically transforms EBA-annotated templates into Python code that runs on the BIRD data model. It generates executable transformation rules that map input data to report-ready cells.
 
 ---
 
