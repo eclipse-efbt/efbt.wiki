@@ -11,7 +11,7 @@ To streamline this process, we use the **Eclipse Free BIRD Tools** with our [NEx
 The input to this process consists of:
 
 - **EBA-annotated templates** — providing clear, EBA-driven report requirements broken down into dimensions and members.
-- A **mapping** between EBA members/dimensions and those of the **ECB’s Single Data Dictionary (SDD)** — a mature dictionary already used in **AnaCredit**.
+- A **mapping** between EBA members/dimensions and those of the **ECB’s Single Data Dictionary (SDD)** — a mature dictionary at the core of BIRD already used in **AnaCredit**.
 
 ## The Two-Phase NextGen Process
 
