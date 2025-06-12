@@ -4,7 +4,7 @@ In the BIRD transformation rules for **FINREP**, we currently manage around **15
 
 However, the vast majority of the work lies in creating the **generation rules** — the detailed transformation logic that drives how each report is constructed. In fact, these generation rules make up approximately **98% of the full transformation effort**.
 
-To streamline this process, we use the **Eclipse Free BIRD Tools** with our **NextGen** automation engine — designed to emulate the rule creation process with high precision.
+To streamline this process, we use the **Eclipse Free BIRD Tools** with our [NExtGEN](https://github.com/eclipse-efbt/efbt/wiki/BIRD-NEXtGEN) automation engine — which executes the rule creation process with high precision.
 
 ## How It Works
 
