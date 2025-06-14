@@ -17,7 +17,7 @@ The input to this process consists of:
 
 ### Phase 1
 
-NextGen generates transformation rules in **SMCubes format**. These are about **98% complete** and require only minor adjustments in well-specified areas. Our tooling supports this tuning step, guided by a comprehensive **gap analysis** between the BIRD Logical Data Model (LDM) and the target output.
+NextGen generates transformation rules in **SMCubes format**. These are about **98% complete** and require only minor adjustments in well-specified areas. Our tooling supports this tuning step, guided by a comprehensive **gap analysis** between the BIRD Logical Data Model (LDM) and/or the BIRD Ecnriched Input Layer and the target output.
 
 ### Phase 2
 
