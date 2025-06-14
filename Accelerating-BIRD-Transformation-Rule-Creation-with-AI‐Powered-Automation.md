@@ -42,10 +42,10 @@ This is a key step in our vision for a **next-generation, automated BIRD transfo
 
 We consider 2 styles of approach, and we can use a mixture of the two
 
-# pattern recognition
+# Pattern recognition
 
 We have a lot of existing mappings for Finrep and Asset Encumberance in BIRD, and these contain a lot of details of the relationship between EBA and SDD dictionaries already. We also have textual descriptions of all dictionary members. AI is great at pattern matching on large data sets. We can consider extracting  patterns and then applying these to new templates (such as COREP), we may find that this solution can also suggest some new SDD dictionary items if we do not already have candidaes for these for COREP, or that we can first introduce the candidates using work already done on making a candidate input layer for COREP.
 
-# evolution of artefacts, to match verifyable results
+# Evolution of artefacts, to match verifyable results
 
 AI is getting better and better at evolving candidate solution (programs) and matching them to verifyable results. Googles Alpha Evolve is a key example of this. Still it is better with smaller code bases (like matrix multiplication) since there are so many possible combinations of possible source code. The mappings between EBA and SDD dictionaries have a strict structure well defined by the SMCubes standard,  and this limits the 'search space' of possible combinations to a more managable set. The creation of verifyable results requires some work and potentially business expertise. A mixture of pattern matching and evolution of possible mappings to meet a goal can be promising in exteding the mappings for existing EBA templates to ones not yet covered in BIRD (E.g COREP) 
