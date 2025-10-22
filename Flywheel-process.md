@@ -11,7 +11,6 @@ Below are the set of steps to extend BIRD with a new report (or part of a report
 * Add those to the SQLDeveloper LDM model
 * Forward engineer to Input Layer, export   to CSV as described [here](https://github.com/eclipse-efbt/efbt/wiki/Export-Files-from-SQLDeveloper)
 * Store SQLDeveloper version   (LDM and IL) and its CSV export  in the   GitHub repository
-* Store CSV export in GitHub   repository
 * Get selected BIRD technical   export from BIRD website (mostly non reference info about existing templates) as described [here](https://github.com/eclipse-efbt/efbt/wiki/Downloading-Files-from-the-ECB-website)
 * Put these files into your GitHub   repository
 * Create a joins configuration   file (reuse  an existing one such as [this one](https://github.com/regcommunity/FreeBIRD_IL/blob/main/joins_configuration/join_for_product_il_definitions_FINREP_REF.csv) and amend if amendments are needed), put this in the GitHub repository  
