@@ -189,15 +189,17 @@ The row below shows a Reference Output Layer cube structure using some of the sa
 
 ![Reference Output Layer cube structure items.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/reference-output-layer-columns.png)
 
-In am implemetation such as Eclipse Free BIRD Tool, Combinations can be converted into filters and aggregations that act upon the reference output layer structure. Member hierarchies are important in this step because non-leaf members, such as `TYP_INSTRMNT_114` or `SBJCT_IMPRMNT_-1`, may need to be expanded into the leaf members that appear in the relevant input subdomain, such as `TYP_INSTRMNT_1022`, `SBJCT_IMPRMNT_1`, and `SBJCT_IMPRMNT_2`.
+*Figure: Reference Output Layer cube structure items.*
+
+Some variables may appear in mappings but not in the official ROL if no cube links are created for them. In that case, the variables are redundant for constructing the ROL and can be removed from the mapping without changing the ROL result.
+
+In an implemetation such as Eclipse Free BIRD Tool, Combinations can be converted into filters and aggregations that act upon the reference output layer structure. Member hierarchies are important in this step because non-leaf members, such as `TYP_INSTRMNT_114` or `SBJCT_IMPRMNT_-1`, may need to be expanded into the leaf members that appear in the relevant input subdomain, such as `TYP_INSTRMNT_1022`, `SBJCT_IMPRMNT_1`, and `SBJCT_IMPRMNT_2`.
 
 ![Example of deriving filters and aggregations from a combination.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/combination-filter-aggregation-pseudocode.png)
 
 *Figure: Example of deriving filters and aggregations from a combination.*
 
-*Figure: Reference Output Layer cube structure items.*
 
-Some variables may appear in mappings but not in the official ROL if no cube links are created for them. In that case, the variables are redundant for constructing the ROL and can be removed from the mapping without changing the ROL result.
 
 ## Data definition package artefacts: input and enriched input layers
 
