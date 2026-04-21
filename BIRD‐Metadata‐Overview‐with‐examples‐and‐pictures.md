@@ -213,7 +213,7 @@ The example below shows metadata for the **INSTRMNT** cube in the Enriched Input
 
 ## Data definition package artefacts: cube links
 
-Cube links connect cube structure items in the input or enriched input layers to cube structure items in the Reference Output Layer. Both sides use the SDD reference dictionary, so many cube links can be generated automatically through gap analysis.
+Cube links connect cube structure items in the enriched input layers to cube structure items in the Reference Output Layer (EIL->ROL). Both sides use the SDD reference dictionary, so cube links can be generated automatically through the gap analysis.
 
 In EFBT, cube links are normally interpreted in the context of a financial product. For example, the `CRRYNG_AMNT` item needed for **Other loans** in FINREP F 05.01 is linked to `CRRYNG_AMNT` in the `INSTRMNT_RL` enriched input cube. The same `CRRYNG_AMNT` item needed for **non-negotiable bonds** is linked to a different security-related enriched input cube.
 
