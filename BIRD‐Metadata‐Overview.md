@@ -1,7 +1,7 @@
 
 # BIRD Metadata Overview
 
-This page describes the main BIRD metadata artefacts and how they are used by [Eclipse Free BIRD Tools (EFBT)](https://github.com/eclipse-efbt/efbt). It uses examples from the [BIRD website](https://bird.ecb.europa.eu/) and visualisations from the EFBT project.
+This page describes the main BIRD metadata artefacts . It uses examples from the [BIRD website](https://bird.ecb.europa.eu/) and visualisations from the  [Eclipse Free BIRD Tools (EFBT)](https://github.com/eclipse-efbt/efbt) project
 
 ## At a glance
 
@@ -275,12 +275,3 @@ EFBT can also visualise the data lineage for derivation rules.
 
 *Figure: EFBT lineage view for a derivation rule.*
 
-## Suggested follow-up pages
-
-This overview is a starting point. It can be extended with deeper pages on:
-
-- how EFBT applies mappings to create reference annotated templates;
-- how gap analysis generates cube links;
-- how combinations are converted into filters and aggregations;
-- how product-specific joins are generated for report production; and
-- how derivation rules are converted from BIRD pseudocode into executable transformations.
