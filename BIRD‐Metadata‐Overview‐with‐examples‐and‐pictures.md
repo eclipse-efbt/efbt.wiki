@@ -157,7 +157,7 @@ After applying the relevant mappings to an EBA annotated template, BIRD can prod
 
 ## Data definition package artefacts: Reference Output Layer
 
-The SMCubes data definition package describes cube structures and combinations.
+The SMCubes data definition package describes cube structures and combinations and cube links
 
 ### Combinations
 
