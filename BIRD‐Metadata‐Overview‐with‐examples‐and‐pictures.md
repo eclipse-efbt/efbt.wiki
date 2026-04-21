@@ -243,7 +243,7 @@ The column lineage below corresponds directly to the cube links.
 
 The lines between the report datapoint and the Reference Output Layer represent the filters and aggregations derived from the combination for that datapoint.
 
-## Member links
+## Data definition package artefacts: Member links
 
 Member links are also part of the data definition package. They are useful for dataset-style regulatory submissions such as AnaCredit, and potentially IReF, where output layers already use the SDD dictionary but allowed values may differ between output and input cube structure items.
 
