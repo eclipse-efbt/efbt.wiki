@@ -33,7 +33,7 @@ The product-mapping configuration links that condition to the debt-securities co
 |---|---|---|
 | `TYP_INSTRMNT=TYP_INSTRMNT_210` | Debt securities | Debt securities |
 
-![Product-mapping configuration excerpt](images/fig3-product-mapping-config.png)
+![Product-mapping configuration excerpt](docs/wiki/images/gap_analysis/fig3-product-mapping-config.png)
 
 Although this example uses a single condition (`TYP_INSTRMNT=TYP_INSTRMNT_210`), the same mechanism can support multiple filters when needed.
 
