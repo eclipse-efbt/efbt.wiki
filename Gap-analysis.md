@@ -15,13 +15,13 @@ The analysis is contextual. It does not simply ask whether a variable exists som
 
 To understand which financial products a variable is required for, use the combination associated with the relevant data point.
 
-![F 04.01 excerpt showing 11086_REF and 11088_REF](images/fig1-f0401-reference-data-points.png)
+![F 04.01 excerpt showing 11086_REF and 11088_REF](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig1-f0401-reference-data-points.png)
 
 ## Example: 11086_REF
 
 For `11086_REF`, the combination shows how the metric and product context are identified.
 
-![Combination for 11086_REF](images/fig2-combination-11086-ref.png)
+![Combination for 11086_REF](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig2-combination-11086-ref.png)
 
 The `MTRCS` variable is a special case in this combination. It represents the metric for which we need a corresponding input-layer variable. In this example, the metric is `CRRYNG_AMNT`.
 
@@ -33,7 +33,7 @@ The product-mapping configuration links that condition to the debt-securities co
 |---|---|---|
 | `TYP_INSTRMNT=TYP_INSTRMNT_210` | Debt securities | Debt securities |
 
-![Product-mapping configuration excerpt](docs/wiki/images/gap_analysis/fig3-product-mapping-config.png)
+![Product-mapping configuration excerpt](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig3-product-mapping-config.png)
 
 Although this example uses a single condition (`TYP_INSTRMNT=TYP_INSTRMNT_210`), the same mechanism can support multiple filters when needed.
 
@@ -43,7 +43,7 @@ The table-mapping configuration then identifies the input tables for the debt-se
 |---|---|---|---|
 | Debt securities | `LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT` | `SCRTY_PSTN` | `SCRTY_ENTTY_RL_ASSGNMNT`<br>`ENTTY_RL`<br>`SCRTY_EXCHNG_TRDBL_DRVTV`<br>`LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT`<br>`LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN`<br>`BLNC_SHT_RCGNSD_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN`<br>`SCRTY_PSTN`<br>`SCRTY_EXCHNG_TRDBL_DRVTV`<br>`PRTY` |
 
-![Table-mapping configuration excerpt](images/fig4-table-mapping-config.png)
+![Table-mapping configuration excerpt](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig4-table-mapping-config.png)
 
 ## Different data points can use different contexts
 
