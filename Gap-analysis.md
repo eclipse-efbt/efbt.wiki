@@ -1,8 +1,8 @@
 # Gap Analysis
 
-The gap analysis process checks that the variables used in each BIRD  Reference Output Layer (ROL) cube have a corresponding variables available in the BIRD enriched Input Layer cubes.  For EBA Finrep regulation there will be one reference output layer per report.
+The gap analysis process checks that each variable used in each BIRD  [Reference Output Layer (ROL) cube](https://github.com/eclipse-efbt/efbt/wiki/BIRD%E2%80%90Metadata%E2%80%90Overview%E2%80%90with%E2%80%90examples%E2%80%90and%E2%80%90pictures#reference-output-layer-cube-structures)  has a corresponding variable available in the BIRD [Enriched Input Layer cubes](https://github.com/eclipse-efbt/efbt/wiki/BIRD%E2%80%90Metadata%E2%80%90Overview%E2%80%90with%E2%80%90examples%E2%80%90and%E2%80%90pictures#data-definition-package-artefacts-input-and-enriched-input-layers).  For EBA Finrep regulation there will be one reference output layer cube per report.
 
-The ROL is derived from the EBA Annotated Templates by applying the EBA-to-SDD mappings, so we know it truly reflects regulatory requirements.
+The ROL cube is derived from the EBA Annotated Templates by applying the  [EBA-to-SDD mappings](https://github.com/eclipse-efbt/efbt/wiki/BIRD%E2%80%90Metadata%E2%80%90Overview%E2%80%90with%E2%80%90examples%E2%80%90and%E2%80%90pictures#mapping-package-artefacts-semantic-integration), so we know that it truly reflects regulatory requirements.
 
 The Gap analysis process answers three questions:
 
