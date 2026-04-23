@@ -6,14 +6,15 @@ The ROL cube is derived from the EBA Annotated Templates by applying the  [EBA-t
 
 The Gap analysis process answers three questions:
 
-1.	For each cube_structure_item in the ROL, does a corresponding item exist in the input layer, or is there a gap?
-2.	For each variable in the ROL, which financial products can it be linked to?
-3.	For each variable and financial-product combination, where is the corresponding item in the input-layer cubes?
-The analysis is contextual. It does not simply ask whether a variable exists somewhere in the input layer. It asks whether the variable exists in the correct product context. For example, CRRYNG_AMNT for other loans may be found in INSTRMNT_RL, while CRRYNG_AMNT for non-negotiable securities may be found in a different part of the input model.
+1.	For each cube_structure_item in each ROL cube, does a corresponding item exist in the input layer, or is there a gap?
+2.	For each cube_structure_item in each ROL cube, which financial products can it be linked to?
+3.	For each cube_structure_item in each ROL cube and its relevant financial-products, where is the corresponding item in the input-layer cubes?
+
+The analysis is contextual. It does not simply ask whether a variable exists somewhere in the input layer. It asks whether the variable exists in the correct product context. For example, CRRYNG_AMNT for other loans may be found in INSTRMNT_RL, while CRRYNG_AMNT for non-negotiable securities may be found in a different part of the input model realtd to securities.
 
 ## Determining the product context
 
-To understand which financial products a variable is required for, use the combination associated with the relevant data point.
+To understand which financial products a variable is required for, the gap anlysis the [combination](https://github.com/eclipse-efbt/efbt/wiki/BIRD%E2%80%90Metadata%E2%80%90Overview%E2%80%90with%E2%80%90examples%E2%80%90and%E2%80%90pictures#combinations) associated with the relevant data point.
 
 ![F 04.01 excerpt showing 11086_REF and 11088_REF](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig1-f0401-reference-data-points.png)
 
