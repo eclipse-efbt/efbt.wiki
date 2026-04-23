@@ -136,9 +136,9 @@ The following entry illustrates the same configuration pattern for an equity-ins
 |---|---|---|---|
 | Equity instruments security | `SCRTY_EXCHNG_TRDBL_DRVTV` | `EQTY_FND_SCRTY` | `PRTY`<br>`LNG_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT`<br>`SCRTY_PSTN`<br>`SCRTY_ENTTY_RL_ASSGNMNT` |
 
-Visualising the cube links in EFBT:
+## Visualising the cube links in EFBT:
 
-In EFBT, cube links are normally interpreted in the context of a financial product. For example, the `CRRYNG_AMNT` item needed for **Other loans** in FINREP F 05.01 is linked to `CRRYNG_AMNT` in the `INSTRMNT_RL` enriched input cube. The same `CRRYNG_AMNT` item needed for **non-negotiable bonds** is linked to a different security-related enriched input cube.
+A mentioned, In EFBT, cube links are normally interpreted in the context of a financial product. For example, the `CRRYNG_AMNT` item needed for **Other loans** in FINREP F 05.01 is linked to `CRRYNG_AMNT` in the `INSTRMNT_RL` enriched input cube. The same `CRRYNG_AMNT` item needed for **non-negotiable bonds** is linked to a different security-related enriched input cube.
 
 ![Cube links for the Other loans product context.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/cube-link-other-loans.png)
 
