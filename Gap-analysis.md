@@ -135,3 +135,36 @@ The following entry illustrates the same configuration pattern for an equity-ins
 | Product / slice | Main table | Filter | Related tables |
 |---|---|---|---|
 | Equity instruments security | `SCRTY_EXCHNG_TRDBL_DRVTV` | `EQTY_FND_SCRTY` | `PRTY`<br>`LNG_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT`<br>`SCRTY_PSTN`<br>`SCRTY_ENTTY_RL_ASSGNMNT` |
+
+Visualising the cube links in EFBT:
+
+In EFBT, cube links are normally interpreted in the context of a financial product. For example, the `CRRYNG_AMNT` item needed for **Other loans** in FINREP F 05.01 is linked to `CRRYNG_AMNT` in the `INSTRMNT_RL` enriched input cube. The same `CRRYNG_AMNT` item needed for **non-negotiable bonds** is linked to a different security-related enriched input cube.
+
+![Cube links for the Other loans product context.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/cube-link-other-loans.png)
+
+*Figure: Cube links for the Other loans product context.*
+
+![Cube links for the non-negotiable bonds product context.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/cube-link-non-negotiable-bonds.png)
+
+*Figure: Cube links for the non-negotiable bonds product context.*
+
+The wider view below shows that a FINREP F 05.01 Reference Output Layer may need information from multiple cubes. A working BIRD implementation must join those cubes to build a flat structure for the report.
+
+![A report template may require data from multiple input/enriched input cubes.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/reference-output-layer-multiple-cubes.png)
+
+*Figure: A report template may require data from multiple input/enriched input cubes.*
+
+EFBT performs those joins. In the example below, separate joins are created for **Other loans** and **non-negotiable debt securities**. The purple box represents report cell **152589** in FINREP F 05.01. The cyan boxes are product-specific Reference Output Layer instances for the report. The green tables are Input Layer or Enriched Input Layer cubes.
+
+![EFBT product-specific joins for FINREP F 05.01.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/f0501-product-joins-overview.png)
+
+*Figure: EFBT product-specific joins for FINREP F 05.01.*
+
+The column lineage below corresponds directly to the cube links.
+
+![Column lineage corresponding to cube links.](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/f0501-column-lineage.png)
+
+*Figure: Column lineage corresponding to cube links.*
+
+The lines between the report datapoint and the Reference Output Layer represent the filters and aggregations derived from the combination for that datapoint.
+
