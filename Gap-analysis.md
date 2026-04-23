@@ -1,6 +1,6 @@
 # Gap Analysis
 
-The gap analysis process checks that the variables used in each BIRD  Reference Output Layer (ROL) have a corresponding variables available in the BIRD enriched Input Layer cubes.  For EBA Finrep regulation there will be one reference output layer per report.
+The gap analysis process checks that the variables used in each BIRD  Reference Output Layer (ROL) cube have a corresponding variables available in the BIRD enriched Input Layer cubes.  For EBA Finrep regulation there will be one reference output layer per report.
 
 The ROL is derived from the EBA Annotated Templates by applying the EBA-to-SDD mappings, so we know it truly reflects regulatory requirements.
 
