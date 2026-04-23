@@ -26,9 +26,13 @@ For `11086_REF`, the combination shows how the metric and product context are id
 
 The `MTRCS` variable is a special case in this combination. It represents the metric for which we need a corresponding input-layer variable. In this example, the metric is `CRRYNG_AMNT`.
 
-The `TYP_INSTRMNT` variable in the same combination has the member `Debt securities (210)`. This tells us to search for `CRRYNG_AMNT` in the input tables associated with debt securities.
+he `TYP_INSTRMNT` variable in the same combination has the member `Debt securities (210)`. This tells us that we need to search for `CRRYNG_AMNT` in the input tables associated with debt securities.
 
-The product-mapping configuration links that condition to the debt-securities context:
+## Configuration files
+
+The gap analysis uses two configuration files to turn a product condition into a concrete search path through the input model.
+
+The first configuration file maps product conditions to a product category and slice. For example, the debt-securities condition is mapped as follows:
 
 | Condition | Main category | Slice name |
 |---|---|---|
@@ -36,15 +40,18 @@ The product-mapping configuration links that condition to the debt-securities co
 
 ![Product-mapping configuration excerpt](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig3-product-mapping-config.png)
 
-Although this example uses a single condition (`TYP_INSTRMNT=TYP_INSTRMNT_210`), the same mechanism can support multiple filters when needed.
-
-The table-mapping configuration then identifies the input tables for the debt-securities context:
+The second configuration file maps each product or slice to the relevant input tables:
 
 | Product / slice | Main table | Filter | Related tables |
 |---|---|---|---|
 | Debt securities | `LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT` | `SCRTY_PSTN` | `SCRTY_ENTTY_RL_ASSGNMNT`<br>`ENTTY_RL`<br>`SCRTY_EXCHNG_TRDBL_DRVTV`<br>`LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ASSGNMNT`<br>`LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN`<br>`BLNC_SHT_RCGNSD_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN`<br>`SCRTY_PSTN`<br>`SCRTY_EXCHNG_TRDBL_DRVTV`<br>`PRTY` |
 
 ![Table-mapping configuration excerpt](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/gap_analysis/fig4-table-mapping-config.png)
+
+Although this example uses a single condition (`TYP_INSTRMNT=TYP_INSTRMNT_210`), the same mechanism can support multiple filters when needed.
+
+The first version of these configuration files was provided by the banks involved in the BIRD working group on FINREP transformations.
+
 
 ## Different data points can use different contexts
 
