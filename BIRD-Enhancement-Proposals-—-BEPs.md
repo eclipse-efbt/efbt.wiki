@@ -24,22 +24,22 @@ BEPs help Free BIRD Tools stay open, transparent, and collaborative. They give c
 
 A good BEP should be:
 
-**Clear** — easy to understand.
-**Focused** — about one major idea or decision.
-**Practical** — specific enough to guide implementation.
-**Open** — discussed in public.
-**Recorded** — kept as part of the project’s long-term memory.
+* **Clear** — easy to understand.
+* **Focused** — about one major idea or decision.
+* **Practical** — specific enough to guide implementation.
+* **Open** — discussed in public.
+* **Recorded** — kept as part of the project’s long-term memory.
 
 ## Typical BEP lifecycle
 
 A BEP may move through the following stages:
 
-**Draft** — an idea is being shaped.
-**Discussion** — the community is reviewing and improving it.
-**Accepted** — the proposal has been agreed.
-**Implemented** — the proposal has been delivered.
-**Rejected** — the proposal was considered but not adopted.
-**Superseded** — a later BEP has replaced it.
+* **Draft** — an idea is being shaped.
+* **Discussion** — the community is reviewing and improving it.
+* **Accepted** — the proposal has been agreed.
+* **Implemented** — the proposal has been delivered.
+* **Rejected** — the proposal was considered but not adopted.
+* **Superseded** — a later BEP has replaced it.
 
 ## Suggested BEP numbering
 
