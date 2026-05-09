@@ -134,6 +134,14 @@ The corresponding metadata can be navigated in the BIRD metadata viewer.
 
 Mappings provide semantic integration between non-reference dictionaries, such as the EBA dictionary, and the SDD reference dictionary.
 
+Note that the official bird diagrams can lead to a confusion of what the EBA<>SDD mappings are, as it links together the mappings in a  diagram that is about data flow (IL->EIL->ROL) ,
+ 
+![bird_amppings_pic](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/bird_amppings_pic.png)
+ 
+Mappings really have nothing to do with data flow, their purpose is purely to create the structure of the ROL as shown below:
+
+![mappings_confusion](https://raw.githubusercontent.com/eclipse-efbt/efbt/master/docs/wiki/images/bird-metadata-overview/mappings_confusion.png)
+
 Those mappings can be applied to an EBA annotated template to produce an SDD annotated template. That SDD annotated template can then be used to create a Reference Output Layer as the target for BIRD transformations.
 
 The example below shows a mapping used when creating the reference annotated template for FINREP F 05.01. The same mapping can be useful for multiple templates. It links these EBA members:
